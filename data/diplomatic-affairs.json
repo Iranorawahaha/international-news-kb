@@ -1,12 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-11-28T09:30:00+08:00",
-    "window_start": "2026-11-25",
-    "window_end": "2026-11-28",
+    "generated": "2026-11-30T09:22:34.010741+08:00",
+    "window_start": "2026-11-27",
+    "window_end": "2026-11-30",
     "collection_method": "auto + agent",
-    "candidate_count": 10,
-    "agent_review": "2026-11-28T09:30:00+08:00"
+    "candidate_count": 1
   },
   "modules": {
     "personnel": {
@@ -3572,6 +3571,23 @@
               "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html"
             }
           ]
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-11-30",
+          "description": "外交部副部长马朝旭会见努赛贝（2026-11-30）",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202611/t20261130_12069196.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "0532f166a193"
         }
       ]
     },
@@ -4780,7 +4796,7 @@
   "data_summary": {
     "外交代表人事变化": "18项",
     "驻沪穗总领事人事": "14项",
-    "高级官员访华": "73项",
+    "高级官员访华": "74项",
     "中美互动": "21项"
   },
   "supplementary_notes": [
