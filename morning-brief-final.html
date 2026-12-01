@@ -7,19 +7,70 @@
 <meta name="x-apple-disable-message-reformatting">
 <!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/></o:OfficeDocumentSettings></xml></noscript><![endif]-->
 <title>信息日报 · 每日早报</title>
+<style type="text/css">
+/* === V3.3.1 iOS Outlook 强撑满 + 移动端响应式 === */
+/* iOS Outlook 不解析 @media，但会应用 inline !important；
+   iOS Mail / Apple Mail / WebKit 客户端完整支持 media query */
+.m-outer { width: 100% !important; }
+.m-mast        { padding: 18px 14px 10px !important; }
+.m-mast-title  { font-size: 26px !important; letter-spacing: 5px !important; }
+.m-mast-sub    { font-size: 11px !important; letter-spacing: 2.5px !important; }
+.m-mast-day    { font-size: 15px !important; padding: 2px 9px !important; }
+.m-mast-date   { font-size: 16px !important; letter-spacing: 1.5px !important; }
+.m-mast-vol    { font-size: 11px !important; }
+.m-sec         { font-size: 16px !important; padding-bottom: 7px !important; }
+.m-sec-count   { font-size: 11px !important; }
+.m-card-pad    { padding: 14px 14px 16px !important; }
+.m-num         { font-size: 13px !important; padding: 4px 7px !important; }
+.m-chip        { font-size: 13px !important; padding: 3px 8px !important; }
+.m-chip-gap    { width: 8px !important; }
+.m-eng         { font-size: 12px !important; }
+.m-title       { font-size: 17px !important; line-height: 1.5 !important; }
+.m-summary     { font-size: 16px !important; line-height: 1.75 !important; }
+.m-link        { font-size: 14px !important; line-height: 1.6 !important; }
+@media only screen and (max-width: 600px) {
+  .m-outer { width: 100% !important; }
+  .m-mast        { padding: 18px 14px 10px !important; }
+  .m-mast-title  { font-size: 26px !important; letter-spacing: 5px !important; }
+  .m-mast-sub    { font-size: 11px !important; }
+  .m-mast-day    { font-size: 15px !important; }
+  .m-mast-date   { font-size: 16px !important; }
+  .m-mast-vol    { font-size: 11px !important; }
+  .m-sec         { font-size: 16px !important; }
+  .m-card-pad    { padding: 14px 14px 16px !important; }
+  .m-num         { font-size: 13px !important; }
+  .m-chip        { font-size: 13px !important; }
+  .m-eng         { font-size: 12px !important; }
+  .m-title       { font-size: 17px !important; }
+  .m-summary     { font-size: 16px !important; }
+  .m-link        { font-size: 14px !important; }
+}
+@media only screen and (max-width: 414px) {
+  .m-mast        { padding: 16px 12px 8px !important; }
+  .m-mast-title  { font-size: 22px !important; letter-spacing: 4px !important; }
+  .m-mast-day    { font-size: 14px !important; padding: 2px 8px !important; }
+  .m-mast-date   { font-size: 15px !important; letter-spacing: 1px !important; }
+  .m-card-pad    { padding: 12px 12px 14px !important; }
+  .m-title       { font-size: 16px !important; }
+  .m-summary     { font-size: 15px !important; }
+  .m-link        { font-size: 13.5px !important; }
+  .m-chip        { font-size: 12.5px !important; }
+  .m-num         { font-size: 12.5px !important; }
+}
+</style>
 </head>
 <body style="margin:0; padding:0; background:#f5f4f0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;">
-<!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="700" align="center"><tr><td><![endif]-->
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:700px; margin:0 auto; background:#f5f4f0;">
+<!-- V3.3.3: 移除 mso ghost 700px 包裹——iOS Outlook 若解析 mso 条件注释会按 700px 渲染导致移动端缩放 -->
+<table role="presentation" class="m-outer" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100% !important; margin:0 auto; background:#f5f4f0;">
 
   <!-- ===== 顶部 报纸刊头 masthead ===== -->
   <tr>
-    <td style="padding:32px 28px 18px; background:#ffffff;">
+    <td class="m-mast" style="padding:22px 16px 14px; background:#ffffff;">
       <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
-        <td align="center" style="font-family:'Songti SC','STSong','SimSun',Georgia,'Times New Roman',serif; font-size:34px; font-weight:700; color:#1a1a2e; letter-spacing:8px; line-height:1.25;">信息日报</td>
+        <td class="m-mast-title" align="center" style="font-family:'Songti SC','STSong','SimSun',Georgia,'Times New Roman',serif; font-size:28px; font-weight:700; color:#1a1a2e; letter-spacing:6px; line-height:1.25;">信息日报</td>
       </tr></table>
       <table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:5px;"><tr>
-        <td align="center" style="font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:10.5px; color:#9aa0ac; letter-spacing:3px;">DAILY INFORMATION BRIEF</td>
+        <td class="m-mast-sub" align="center" style="font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:11px; color:#9aa0ac; letter-spacing:2.5px;">DAILY INFORMATION BRIEF</td>
       </tr></table>
       <table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:18px;"><tr>
         <td style="height:3px; font-size:0; line-height:3px; background:#c8102e;">&nbsp;</td>
@@ -30,45 +81,37 @@
       <table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:16px;"><tr>
         <td align="center">
           <table cellpadding="0" cellspacing="0" border="0" align="center"><tr>
-            <td style="background:#c8102e; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:15px; font-weight:700; padding:2px 10px; border-radius:4px;">29</td>
-            <td style="padding-left:10px; font-family:'Songti SC','STSong','SimSun',Georgia,'Times New Roman',serif; font-size:18px; font-weight:700; color:#1a1a2e; letter-spacing:2px;">2026 年 8 月 29 日 &middot; 星期六</td>
+            <td class="m-mast-day" style="background:#c8102e; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:15px; font-weight:700; padding:2px 10px; border-radius:4px;">01</td>
+            <td class="m-mast-date" style="padding-left:10px; font-family:'Songti SC','STSong','SimSun',Georgia,'Times New Roman',serif; font-size:16px; font-weight:700; color:#1a1a2e; letter-spacing:1.5px;">2026 年 12 月 1 日 &middot; 星期二</td>
           </tr></table>
         </td>
       </tr></table>
       <table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:6px;"><tr>
-        <td align="center" style="font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:11px; color:#9aa0ac; letter-spacing:1px;">Vol. 8 &middot; No. 29 &middot; 29 条精选</td>
+        <td class="m-mast-vol" align="center" style="font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:11px; color:#9aa0ac; letter-spacing:1px;">Vol. 12 &middot; No. 1 &middot; 26 条精选</td>
       </tr></table>
     </td>
   </tr>
   <tr><td style="height:18px; line-height:18px; font-size:0; background:#f5f4f0;">&nbsp;</td></tr>
 
-  <!-- ===== 引语 ===== -->
-  <tr>
-    <td style="padding:20px 28px 6px; background:#ffffff; border-left:3px solid #c8102e;">
-      <p style="margin:0 0 8px 0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; color:#8a8f9a; letter-spacing:0.5px;">点击标题可跳转原文 &middot; 底部入口进入信息看板</p>
-      <p style="margin:0; font-size:13.5px; color:#374151; line-height:1.85;">每日追踪<b style="color:#c8102e;">中美关系</b>、<b style="color:#c8102e;">地缘政治</b>、<b style="color:#c8102e;">经贸制裁</b>、<b style="color:#c8102e;">AI 科技</b>等国际国内重大动向。以下为今日较高重要性新闻速览。</p>
-    </td>
-  </tr>
-
   <!-- ===== 国际要闻 ===== -->
   <tr>
-    <td style="padding:30px 28px 14px; background:#ffffff;">
+    <td style="padding:20px 16px 12px; background:#ffffff;">
       <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
-        <td style="border-bottom:2px solid #1e3a8a; padding-bottom:9px; font-size:19px; font-weight:700; color:#1e3a8a; letter-spacing:0.5px;">国际要闻</td>
-        <td align="right" style="border-bottom:2px solid #1e3a8a; padding-bottom:9px; font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:12px; color:#9aa0ac; white-space:nowrap;">12 stories</td>
+        <td class="m-sec" style="border-bottom:2px solid #1e3a8a; padding-bottom:7px; font-size:17px; font-weight:700; color:#1e3a8a; letter-spacing:0.5px;">国际要闻</td>
+        <td class="m-sec-count" align="right" style="border-bottom:2px solid #1e3a8a; padding-bottom:7px; font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:11px; color:#9aa0ac;">12 stories</td>
       </tr></table>
       <table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:16px; border-top:1px solid #ecebe6;">
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">01</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">01</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美关系</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">南华早报</td>
+              <td class="m-chip" style="background:#1E3A8A; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美博弈</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">综合</td>
             </tr></table>
           </td>
         </tr></table>
@@ -76,37 +119,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Xi-Trump summit plans, Nepal disaster, SCO summit</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">US Issues China Business Advisory Naming Six State Council Decrees</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">SCMP周报：习近平可能率商业代表团访美签署贸易休战延期，下周出席上合峰会</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">美方发布对华商务警示：点名六项国务院条例，指在华合规风险显著上升</p>
       </td>
     </tr>
+    <tr><td style="padding-bottom:10px;"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="background:#F6F7FA; border-left:3px solid #1e3a8a; padding:9px 12px;"><p style="margin:0 0 5px; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; color:#6b7280; letter-spacing:0.3px;">本条综合以下报道</p><p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:13.5px; color:#374151; line-height:1.85;"><span style="color:#1e3a8a; font-weight:700;">美国国务院</span>&nbsp;&nbsp;United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China（联合警示）<br><span style="color:#1e3a8a; font-weight:700;">美国国务院</span>&nbsp;&nbsp;China Business Advisory: Recent China State Council Decrees Represent Heightened Risks（警示全文）<br><span style="color:#1e3a8a; font-weight:700;">南华早报</span>&nbsp;&nbsp;Trump administration warns China could punish firms for complying with US laws<br><span style="color:#1e3a8a; font-weight:700;">金融时报</span>&nbsp;&nbsp;US warns American companies of 'heightened' business risks in China<br><span style="color:#1e3a8a; font-weight:700;">彭博社</span>&nbsp;&nbsp;US Issues Business Advisory on China as New Rules Reshape Supply Chains<br><span style="color:#1e3a8a; font-weight:700;">华盛顿邮报</span>&nbsp;&nbsp;Trump administration issues warning about dangers of doing business in China<br><span style="color:#1e3a8a; font-weight:700;">半岛电视台</span>&nbsp;&nbsp;US warns of 'significant deterioration in China's investment climate'</p></td></tr></table></td></tr>
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">本周回顾指出，中国国家主席习近平可能带领中国商业代表团访问美国，并与特朗普总统签署贸易战停火协议延期。下周展望包括习近平出席上合组织峰会、Shein在长期推迟的IPO后开始交易，以及8月PMI数据可能显示工厂活动放缓。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">美国国务院、国土安全部与贸易代表办公室11月30日联合发布对华商务警示，称中国国务院在特朗普5月访华前开始颁布的一系列条例“已从根本上改变了格局”，构成投资环境显著恶化，并首次系统列出六项国务院令的风险敞口：834号《产业链供应链安全规定》将尽职调查、审计与去单一供应商化纳入处罚范围；835号《反对外国不当域外管辖办法》禁止配合外国“不当”法规，可对遵守美国制裁与出口管制的企业处罚、列入恶意实体清单并冻结资产，北京已于5月15日认定欧盟对同方威视调查不当、8月19日认定对京东调查不当；837号《对外投资规定》要求技术、商业数据与人才出境事前审批；839号《矿产资源法实施细则》对战略矿产加严国安管控；841号《出入境管理规定》可拒签拒入境并对违反出口管制的中国公民实施出境限制；842号《集成电路布图设计保护条例》为外国半导体布图设计创设无效宣告与非自愿许可路径。美方要求企业重估合规敞口与赴华行程。外媒普遍注意到时点：距特朗普拟在迈阿密接待习近平约两周，也是10月底双方达成阶段性安排后华盛顿首次系统性亮出对华合规风险清单。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.scmp.com/plus/news/china/diplomacy/article/3365584/xi-trump-summit-plans-nepal-disaster-sco-summit" style="color:#1e3a8a; text-decoration:underline;">https://www.scmp.com/plus/news/china/diplomacy/article/3365584/xi-trump-summit-plans-nepal-disaster-sco-summit</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/</a><br><a href="https://www.scmp.com/news/china/diplomacy/article/3376351/trump-administration-warns-china-could-punish-firms-complying-us-laws" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.scmp.com/news/china/diplomacy/article/3376351/trump-administration-warns-china-could-punish-firms-complying-us-laws</a><br><a href="https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1</a><br><a href="https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains</a><br><a href="https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china/" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china/</a><br><a href="https://www.washingtonpost.com/national-security/2026/11/30/trump-administration-issues-warning-about-dangers-doing-business-china/" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.washingtonpost.com/national-security/2026/11/30/trump-administration-issues-warning-about-dangers-doing-business-china/</a><br><a href="https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">02</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">02</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">地缘政治</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">路透社</td>
+              <td class="m-chip" style="background:#1E3A8A; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美博弈</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">综合</td>
             </tr></table>
           </td>
         </tr></table>
@@ -114,37 +159,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Trump says US is taking partial control of Venezuela's vast oil reserves</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">China Imposes Export Controls on Legged Robots, Citing Military End-Use</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">特朗普宣布美国取得委内瑞拉650亿桶石油储备的部分控制权</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">中方对腿式机器人实施出口管制：军民两用门槛明确，12月29日起实施</p>
       </td>
     </tr>
+    <tr><td style="padding-bottom:10px;"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="background:#F6F7FA; border-left:3px solid #1e3a8a; padding:9px 12px;"><p style="margin:0 0 5px; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; color:#6b7280; letter-spacing:0.3px;">本条综合以下报道</p><p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:13.5px; color:#374151; line-height:1.85;"><span style="color:#1e3a8a; font-weight:700;">南华早报</span>&nbsp;&nbsp;China imposes new robot export controls as tech rivalry with US intensifies<br><span style="color:#1e3a8a; font-weight:700;">金融时报</span>&nbsp;&nbsp;China controls export of 'legged' robots with possible military use</p></td></tr></table></td></tr>
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">特朗普8-28宣布美国与委内瑞拉达成石油协议，将取得该国庞大石油储备的部分控制权。此前有报道称美方拟在委内瑞拉17个油气田直接持股，委内瑞拉临时总统罗德里格斯称该协议对国家复兴意义重大。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">商务部、海关总署11月30日发布2026年第63号公告，依据《出口管制法》对部分腿式机器人及相关软件、技术实施出口管制，自12月29日起正式实施，此前已向建立出口管制对话机制的有关国家和地区通报。管制门槛写得很具体：满载总重不低于80公斤，或能在55摄氏度以上、零下30摄氏度以下稳定工作，具备电台或卫星通讯能力、最大速度不低于20公里每小时的足式机器人纳入清单，轮足式门槛为25公里每小时、续航25公里；一体化关节、灵巧手、专用软件与十类技术同步受限。商务部新闻发言人表示，相关物项可用于侦察、排爆，军民两用属性明显。金融时报将其读作北京在先进技术领域「构建卡点」的最新动作，南华早报则把它放进中美技术竞争持续升温的线索里，视之为北京在先进制造领域新增的一处管制节点。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.reuters.com/business/energy/us-enters-into-oil-agreement-with-venezuela-trump-says-2026-08-28/" style="color:#1e3a8a; text-decoration:underline;">https://www.reuters.com/business/energy/us-enters-into-oil-agreement-with-venezuela-trump-says-2026-08-28/</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies</a><br><a href="https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">03</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">03</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">科技</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">路透社</td>
+              <td class="m-chip" style="background:#1E3A8A; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美博弈</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">综合</td>
             </tr></table>
           </td>
         </tr></table>
@@ -152,37 +199,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">CXMT sues Pentagon over inclusion on list of companies tied to China's military</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Nvidia Rolls Out New Compliance Measures Ahead of Huang's Congressional Testimony</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">长鑫存储起诉美国国防部：要求撤销1260H'中国军事企业清单'认定</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">英伟达在黄仁勋作证前推出合规新举措：核验算力买家身份，全球适用数据中心许可规则</p>
       </td>
     </tr>
+    <tr><td style="padding-bottom:10px;"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="background:#F6F7FA; border-left:3px solid #1e3a8a; padding:9px 12px;"><p style="margin:0 0 5px; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; color:#6b7280; letter-spacing:0.3px;">本条综合以下报道</p><p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:13.5px; color:#374151; line-height:1.85;"><span style="color:#1e3a8a; font-weight:700;">金融时报</span>&nbsp;&nbsp;Nvidia launches new measures to better comply with US export controls<br><span style="color:#1e3a8a; font-weight:700;">BBC</span>&nbsp;&nbsp;Three questions facing Nvidia's Jensen Huang as he appears before Congress<br><span style="color:#1e3a8a; font-weight:700;">半岛电视台</span>&nbsp;&nbsp;Nvidia touts new export control as Huang readies for US Congress hearings<br><span style="color:#1e3a8a; font-weight:700;">华盛顿邮报</span>&nbsp;&nbsp;Nvidia is hiring a top executive to be its in-house export cop</p></td></tr></table></td></tr>
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">路透社8-28报道：中国最大DRAM存储芯片厂商长鑫存储（CXMT）在哥伦比亚特区地区法院起诉美国国防部，要求撤销其被列入'中国军事企业清单'（1260H清单）的认定。CXMT在诉状中称'与中国军方不存在关联，公司设计、生产并销售的DRAM芯片均用于民用与商业领域'。该公司6月8日被重新列入该名单（2月曾被短暂移除），此前长江存储（YMTC，2025年12月）、药明康德与阿里巴巴（2026年6月）也已采取类似诉讼。该名单虽不直接禁止私营交易，但会限制美国政府机构及国防承包商与上榜企业合作，并造成声誉损害。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">英伟达11月30日宣布一揽子「国家安全与出口管制合规计划」，赶在首席执行官黄仁勋赴国会作证前一天落地。措施包括：要求转售算力的新型云服务商使用专用工具核验先进芯片最终用户的身份与所在地；把美国商务部针对受限国家（含中国）数据中心的许可规则扩展适用于全球；支持国会立法限定可出口至「受关注国家」的芯片种类与数量；并新设合规与安全高级岗位，其中一名高管专司内部出口管制，统筹芯片流向追踪。黄仁勋定于12月1日出席众议院外交事务委员会、中共问题特别委员会与情报特别委员会的闭门听证，周四还将出席参议院银行委员会的公开听证。BBC 归纳的三条主线是：他与新加坡 Megaspeed 前负责人此前因私人关系受到美方审查关注，而 Megaspeed 是英伟达在东南亚最大的芯片买家，是否存在转运风险、是否危及国家安全；公司治理与企业文化；以及这家市值巨头为何没有清晰的继任安排。半岛电视台指出，黄仁勋长期游说放宽对华芯片销售，此番转向合规强硬立场，是在丑闻与国会审查压力下的重大转变。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.reuters.com/world/cxmt-sues-pentagon-over-inclusion-list-companies-tied-chinas-military-2026-08-29/" style="color:#1e3a8a; text-decoration:underline;">https://www.reuters.com/world/cxmt-sues-pentagon-over-inclusion-list-companies-tied-chinas-military-2026-08-29/</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1</a><br><a href="https://www.bbc.com/news/articles/c6174w90yr4eo" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bbc.com/news/articles/c6174w90yr4eo</a><br><a href="https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings</a><br><a href="https://www.washingtonpost.com/technology/2026/11/30/nvidia-is-hiring-top-executive-be-its-in-house-export-cop/" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.washingtonpost.com/technology/2026/11/30/nvidia-is-hiring-top-executive-be-its-in-house-export-cop/</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">04</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">04</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">经贸制裁</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">南华早报</td>
+              <td class="m-chip" style="background:#1E3A8A; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美博弈</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">南华早报</td>
             </tr></table>
           </td>
         </tr></table>
@@ -190,37 +239,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">US Treasury sanctions Hong Kong-based firm over Iran money laundering ties</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Lame-duck US Congress racing to pass China-related bills before Democrats take control</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">美财政部制裁香港公司Kameng Trading（涉伊朗洗钱）</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">美国跛脚鸭国会抢推涉华法案</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">美国财政部对香港公司Kameng Trading Ltd实施制裁，指控其充当伊朗Pedram Pirouzan Exchange House进入国际金融体系的前台公司。这是财长贝森特宣布的'经济放逐行动'（Operation Economic Outcast）的一部分，扩大对支持伊朗司法管辖区的次级制裁。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">美国国会议员11月30日返回华盛顿，跛脚鸭会期面临倒计时——民主党将于明年1月3日接管参众两院。国防授权法案必须在12月31日前过关，而联邦拨款12月11日即告用尽。共和党领袖仍掌握议程，试图在仅剩的几个工作日内锁定优先事项，其中包括多项涉华经贸与科技安全条款。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.scmp.com/news/china/diplomacy/article/3365670/us-treasury-sanctions-hong-kong-based-firm-over-iran-money-laundering-ties" style="color:#1e3a8a; text-decoration:underline;">https://www.scmp.com/news/china/diplomacy/article/3365670/us-treasury-sanctions-hong-kong-based-firm-over-iran-money-laundering-ties</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.scmp.com/news/china/diplomacy/article/3376309/lame-duck-us-congress-racing-pass-china-related-bills-democrats-take-control" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.scmp.com/news/china/diplomacy/article/3376309/lame-duck-us-congress-racing-pass-china-related-bills-democrats-take-control</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">05</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">05</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">科技</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">The Information</td>
+              <td class="m-chip" style="background:#1E3A8A; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美博弈</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">彭博社</td>
             </tr></table>
           </td>
         </tr></table>
@@ -228,37 +279,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Trump administration weighs new AI export rule to curb China's remote access to US AI chips</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Trump’s new tariffs</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">The Information：特朗普政府起草新AI出口管制规则，堵中国经第三国远程获取美芯片算力</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">特朗普新关税将美国平均有效关税税率推高至13.3%</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">The Information 8-28报道：特朗普政府正在起草新出口管制规则，旨在堵住中国AI企业通过泰国、新加坡等第三国数据中心远程租用美国先进AI芯片算力的漏洞——现行管制只覆盖物理芯片本身、不覆盖远程访问算力。该规则由商务部工业安全局（BIS）起草，最早9月向AI企业等利益相关方征求意见，将取代拜登时代已废止的AI扩散规则（AI Diffusion Rule）。触发背景：白宫科技政策办公室主任克拉齐奥斯7月指控月之暗面（Moonshot AI）利用泰国GB300服务器蒸馏Anthropic模型训练Kimi K3；卡内基报告披露上海INF Tech等中企经印尼数据中心租用数千块Blackwell芯片，阿里、字节、腾讯亦被指通过东南亚/日本数据中心使用英伟达算力。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">彭博经济研究测算，特朗普政府新加征的关税将把美国平均有效关税税率推高至13.3%。这一水平显著高于其第一任期，关税成本正逐步向进口商与消费者传导，也成为美联储评估通胀路径的重要变量。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.tomshardware.com/tech-industry/policy/new-us-export-controls-reportedly-target-chinese-access-to-remote-ai-servers-trump-admins-cut-down-ai-diffusion-rule-could-be-shared-with-industry-as-soon-as-september" style="color:#1e3a8a; text-decoration:underline;">https://www.tomshardware.com/tech-industry/policy/new-us-export-controls-reportedly-target-chinese-access-to-remote-ai-servers-trump-admins-cut-down-ai-diffusion-rule-could-be-shared-with-industry-as-soon-as-september</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">06</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">06</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">科技</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">美联社</td>
+              <td class="m-chip" style="background:#6D28D9; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">AI·科技</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">综合</td>
             </tr></table>
           </td>
         </tr></table>
@@ -266,37 +319,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Judge says Pentagon's measures against Anthropic were 'illegal and baseless'</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Anthropic Delays Next Model as AI Chiefs Urge Congress to Slow Frontier Development</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">法官裁定五角大楼对Anthropic的供应链风险措施'非法且毫无根据'</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">Anthropic 推迟下一代模型发布，两家头部实验室掌门人同声呼吁给前沿 AI 设「速度上限」</p>
       </td>
     </tr>
+    <tr><td style="padding-bottom:10px;"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="background:#F6F7FA; border-left:3px solid #1e3a8a; padding:9px 12px;"><p style="margin:0 0 5px; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; color:#6b7280; letter-spacing:0.3px;">本条综合以下报道</p><p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:13.5px; color:#374151; line-height:1.85;"><span style="color:#1e3a8a; font-weight:700;">华盛顿邮报</span>&nbsp;&nbsp;Anthropic CEO says Congress should act to slow down self-improving AI<br><span style="color:#1e3a8a; font-weight:700;">金融时报</span>&nbsp;&nbsp;Anthropic delays next model to improve safety<br><span style="color:#1e3a8a; font-weight:700;">彭博社</span>&nbsp;&nbsp;Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems<br><span style="color:#1e3a8a; font-weight:700;">半岛电视台</span>&nbsp;&nbsp;Anthropic delays AI model release to focus on safer technology</p></td></tr></table></td></tr>
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">美国法官裁定五角大楼将AI公司Anthropic列为'供应链风险'并禁止其政府工作的做法'非法且毫无根据'，这是AI企业与美国国家安全审查之间的一次标志性司法对决。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">Anthropic 11月30日宣布把下一代模型的发布「至少」推迟六周，理由是安全评估与红队测试尚未完成；同一天，公司首席执行官达里奥·阿莫代在华盛顿呼吁国会为自我改进型 AI 立法，建议设定某种开发「速度上限」，防止模型过快构建自身后继系统。彭博社报道，OpenAI 掌门人同日发出方向一致的呼吁，主张为前沿模型开发设定节奏与安全门槛——两家最直接竞争对手在监管议题上罕见同调。这一组合动作发生在业界对 AI 能力跃升的争论升温之际：一方面算力与资本开支持续膨胀，另一方面头部实验室开始公开承认能力边界与风险不可控部分，主动把节奏交出一部分给立法程序。对产业界而言，短期影响是新模型迭代时间表的不确定性；对政策面而言，则是「实验室自律」能否替代强制监管这一老问题被再次摆上桌面。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://apnews.com/article/anthropic-pentagon-lawsuit-supply-chain-risk-f15e3c30186385e73e72bee82d85b05c" style="color:#1e3a8a; text-decoration:underline;">https://apnews.com/article/anthropic-pentagon-lawsuit-supply-chain-risk-f15e3c30186385e73e72bee82d85b05c</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/</a><br><a href="https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1</a><br><a href="https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development</a><br><a href="https://www.aljazeera.com/news/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.aljazeera.com/news/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">07</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">07</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中美关系</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">路透社</td>
+              <td class="m-chip" style="background:#6D28D9; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">AI·科技</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">彭博社</td>
             </tr></table>
           </td>
         </tr></table>
@@ -304,37 +359,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">US officials backpedal claims that government agencies were hacked by Chinese, now say they were targets</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">美官员收回'政府机构遭中国黑客攻击'说法，改称只是'目标'</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">苹果指控OpenAI窃取481项商业机密</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">美国司法部周五修改声明：参议院、美联储、NASA等机构此前被指遭中国黑客入侵，现改为'属于QTFY中国间谍平台的攻击目标'，只有部分机构被攻破。司法部称此前的8月26日版本'将所有机构描述为受害者，而宣誓书明确所有机构都是目标、仅部分被入侵'。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">彭博社报道，苹果指控OpenAI窃取481项商业秘密，称这只是「冰山一角」，并点名OpenAI硬件业务负责人。诉讼围绕离职员工带走的技术资料与产品设计方案展开，涉及双方在AI硬件领域的直接竞争。此案是硅谷两大巨头围绕AI终端主导权爆发的最激烈法律冲突之一。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.yahoo.com/news/articles/us-officials-backpedal-claims-government-193539966.html" style="color:#1e3a8a; text-decoration:underline;">https://www.yahoo.com/news/articles/us-officials-backpedal-claims-government-193539966.html</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">08</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">08</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">科技</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">南华早报</td>
+              <td class="m-chip" style="background:#6D28D9; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">AI·科技</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">彭博社</td>
             </tr></table>
           </td>
         </tr></table>
@@ -342,37 +399,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Uzbekistan tests US-China AI rift with bid to join rival tech bloc</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">With Trainium4 Chips, Amazon Hopes to Compete With Nvidia</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">乌兹别克斯坦寻求加入'Pax Silica'技术联盟，试探中美AI阵营分歧</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">亚马逊以Trainium4芯片挑战英伟达</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">乌兹别克斯坦正寻求加入'Pax Silica'技术联盟，试探中美在AI领域的分歧。中亚国家正面临在华盛顿和北京之间选边站队的压力，但普遍希望避免被迫做出选择。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">彭博社报道，亚马逊希望凭借自研Trainium4芯片在AI算力市场与英伟达展开竞争。随着AI训练与推理成本压力上升，云厂商自研加速卡的性价比优势成为争夺客户的关键，也牵动英伟达在数据中心GPU市场的份额。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.scmp.com/news/china/diplomacy/article/3365645/uzbekistan-tests-us-china-ai-rift-bid-join-rival-tech-bloc" style="color:#1e3a8a; text-decoration:underline;">https://www.scmp.com/news/china/diplomacy/article/3365645/uzbekistan-tests-us-china-ai-rift-bid-join-rival-tech-bloc</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">09</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">09</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">科技</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">华盛顿邮报</td>
+              <td class="m-chip" style="background:#0E7490; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中国外交</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">综合</td>
             </tr></table>
           </td>
         </tr></table>
@@ -380,37 +439,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">UAE views Trump as key partner in push to become AI powerhouse</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Kim Jong Un in China for State Visit at Xi's Invitation</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">阿联酋视特朗普为关键伙伴，谋求成为中东AI强国</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">金正恩访华：国事访问启动，外媒聚焦会谈议程与 G20 前的中朝对表</p>
       </td>
     </tr>
+    <tr><td style="padding-bottom:10px;"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="background:#F6F7FA; border-left:3px solid #1e3a8a; padding:9px 12px;"><p style="margin:0 0 5px; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; color:#6b7280; letter-spacing:0.3px;">本条综合以下报道</p><p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:13.5px; color:#374151; line-height:1.85;"><span style="color:#1e3a8a; font-weight:700;">金融时报</span>&nbsp;&nbsp;North Korea's Kim Jong Un in China for talks with Xi Jinping<br><span style="color:#1e3a8a; font-weight:700;">彭博社</span>&nbsp;&nbsp;Kim Jong Un Heads to China for State Visit at Xi's Invite<br><span style="color:#1e3a8a; font-weight:700;">南华早报 · 时机解读</span>&nbsp;&nbsp;Is North Korean leader Kim Jong-un's China trip linked to the Xi-Trump summit?<br><span style="color:#1e3a8a; font-weight:700;">纽约时报</span>&nbsp;&nbsp;North Korean Leader Kim Jong Un to Visit China<br><span style="color:#1e3a8a; font-weight:700;">纽约时报 · 议程解读</span>&nbsp;&nbsp;Why Is Kim Jong-un Going to China, and What's in It for Xi?</p></td></tr></table></td></tr>
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">阿联酋将特朗普视为其成为中东AI强国的关键合作伙伴，正积极寻求与特朗普政府达成协议，以推动本国人工智能产业发展。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">中联部11月30日宣布，应习近平总书记邀请，朝鲜劳动党总书记、国务委员长金正恩将对中国进行国事访问；外交部发言人郭嘉昆同日介绍安排：两党总书记将举行会谈，就中朝关系及共同关心的问题交换意见，中方还将举行欢迎仪式和欢迎宴会，具体情况将及时发布。金融时报12月1日报道金正恩已抵华与习近平会谈，中方尚未发布会谈消息。外媒把此访读作一次时机明确的战略对表：南华早报指出，行程夹在11月深圳中俄美三方峰会与12月迈阿密G20之间，为双方都提供了杠杆——金正恩在拒绝特朗普面对面会晤提议数周后转向北京，既可对齐口径，也可试探华盛顿底线；纽约时报的分析则从习近平一侧切入，认为这既是展示对朝影响力的机会，也在G20前增加了对美谈判筹码，而朝方在对美关系冻结期寻求的是经济与安全支撑。此访紧接金正恩10月访问丹东之后，中方在记者会上被问及频次问题时仅重申「山水相连的社会主义友好邻邦」定位。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.washingtonpost.com/world/2026/08/28/uae-sees-deal-with-trump-key-becoming-middle-east-ai-powerhouse/" style="color:#1e3a8a; text-decoration:underline;">https://www.washingtonpost.com/world/2026/08/28/uae-sees-deal-with-trump-key-becoming-middle-east-ai-powerhouse/</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706</a><br><a href="https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation</a><br><a href="https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit</a><br><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html</a><br><a href="https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">10</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">10</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中国</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">BBC</td>
+              <td class="m-chip" style="background:#2563EB; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">中欧与盟友</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">南华早报</td>
             </tr></table>
           </td>
         </tr></table>
@@ -418,37 +479,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Footage of Tibet floods isn't being shown in China - and we know little about victims there</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">EU backs Netherlands in fight over US curbs on ASML's China business</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">BBC：西藏洪水画面在中国未获展示，外界对遇难者知之甚少</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">欧盟力挺荷兰反对美国MATCH法案限制ASML对华业务</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">报道指出，尼泊尔-西藏边界致命山洪中一些最令人震撼的画面在中国被屏蔽，外界对中国西藏一侧受灾情况与遇难者信息了解甚少。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">欧盟贸易部长11月30日在布鲁塞尔开会，与美国贸易代表格里尔视频讨论《MATCH法案》（硬件技术管制多边协调法案）。欧盟贸易执委谢夫乔维奇会后表态「盟友之间的管制必须是协商达成的，不能强加」，并称欧盟对现有法案文本「严重关切」，强调欧盟及成员国已有有效出口管制、不存在技术外泄。荷兰贸易大臣舍尔茨玛表示欧盟官员支持荷方立场，「我们不要这项法案」。法国、德国、葡萄牙、瑞典亦在会上表达担忧。该法案要求荷兰、日本等盟友限期同步收紧对华半导体设备（含DUV光刻机及已售设备维保）出口，否则美方单边限制，最快可能12月随国防授权法案表决。摩根大通估算若生效ASML 2028年营收将比预期低约10%，中国今年约占其销售额20%。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.bbc.com/news/articles/cx2z415w2gpo" style="color:#1e3a8a; text-decoration:underline;">https://www.bbc.com/news/articles/cx2z415w2gpo</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">11</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">11</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">欧洲</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">华盛顿邮报</td>
+              <td class="m-chip" style="background:#475569; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">美国内政</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">纽约时报</td>
             </tr></table>
           </td>
         </tr></table>
@@ -456,37 +519,39 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">Trump's grab for Greenland rattles Iceland, which considers joining E.U.</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Trump Family's Ties to Nvidia Draw Questions and Criticism</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">特朗普觊觎格陵兰震动冰岛，冰岛考虑加入欧盟</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">特朗普家族与英伟达的关系引发质疑</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">特朗普对格陵兰的野心引发冰岛不安，冰岛于周六举行公投决定是否重启加入欧盟的谈判，此举被视为冰岛对特朗普扩张主义倾向的直接回应。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">纽约时报报道，特朗普家族投资了多家与英伟达存在合作关系的AI与数据中心企业，形成新的利益冲突关切。在英伟达对华出口政策、黄仁勋国会作证等敏感议题交织之际，家族商业版图与政策制定边界的重叠受到批评。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.washingtonpost.com/world/2026/08/28/iceland-will-vote-restarting-negotiations-join-european-union/" style="color:#1e3a8a; text-decoration:underline;">https://www.washingtonpost.com/world/2026/08/28/iceland-will-vote-restarting-negotiations-join-european-union/</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #1e3a8a; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">12</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#1e3a8a; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">12</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#1e3a8a; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">欧洲</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">路透社</td>
+              <td class="m-chip" style="background:#334155; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">全球多边</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#E3E8F0; color:#185FA5; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">彭博社</td>
             </tr></table>
           </td>
         </tr></table>
@@ -494,22 +559,24 @@
     </tr>
     <tr>
       <td style="padding-bottom:5px;">
-        <p style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:11.5px; font-style:italic; color:#9aa0ac; line-height:1.45;">King Harald V, Norway's reform-minded head of state, dies at 89</p>
+        <p class="m-eng" style="margin:0; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-style:italic; color:#9aa0ac; line-height:1.45;">Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks</p>
       </td>
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">挪威国王哈拉尔五世逝世，享年89岁</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">穆迪：万亿美元AI支出热潮推升放贷机构风险</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">挪威国王哈拉尔五世（King Harald V）8-28逝世，享年89岁。作为改革派国家元首，他在位期间深受民众爱戴，其子哈康王储将继位成为哈康八世。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">彭博社报道，穆迪警告万亿美元级的AI基础设施支出热潮正在推升放贷机构风险。数据中心与算力项目的融资规模快速膨胀、回收周期长，若AI商业化进度不及预期，债务偿付压力可能向银行与私募信贷机构传导。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.reuters.com/world/asia-pacific/king-harald-v-norways-reform-minded-head-state-dies-89-2026-08-28/" style="color:#1e3a8a; text-decoration:underline;">https://www.reuters.com/world/asia-pacific/king-harald-v-norways-reform-minded-head-state-dies-89-2026-08-28/</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.6; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：
+        <a href="https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks" style="color:#1e3a8a; text-decoration:underline; word-break:break-all;">https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks</a></p>
       </td>
     </tr></table>
   </td>
@@ -520,23 +587,23 @@
 
   <!-- ===== 国内要闻 ===== -->
   <tr>
-    <td style="padding:30px 28px 14px; background:#ffffff;">
+    <td style="padding:20px 16px 12px; background:#ffffff;">
       <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
-        <td style="border-bottom:2px solid #A32D2D; padding-bottom:9px; font-size:19px; font-weight:700; color:#A32D2D; letter-spacing:0.5px;">国内要闻</td>
-        <td align="right" style="border-bottom:2px solid #A32D2D; padding-bottom:9px; font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:12px; color:#9aa0ac; white-space:nowrap;">17 stories</td>
+        <td class="m-sec" style="border-bottom:2px solid #A32D2D; padding-bottom:7px; font-size:17px; font-weight:700; color:#A32D2D; letter-spacing:0.5px;">国内要闻</td>
+        <td class="m-sec-count" align="right" style="border-bottom:2px solid #A32D2D; padding-bottom:7px; font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:11px; color:#9aa0ac;">14 stories</td>
       </tr></table>
       <table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:16px; border-top:1px solid #ecebe6;">
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">01</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">01</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#A32D2D; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网·要闻</td>
             </tr></table>
           </td>
         </tr></table>
@@ -544,32 +611,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">中共中央政治局召开会议 研究部署西藏日喀则市吉隆县泥石流灾害抢险救援工作 中共中央总书记习近平主持会议</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">习近平向联合国教科文组织第21届非遗大会致贺信</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">中共中央政治局8月28日召开会议，研究部署西藏日喀则市吉隆县泥石流灾害抢险救援工作。中共中央总书记习近平主持会议。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">11月30日，国家主席习近平向联合国教科文组织第21届非物质文化遗产大会致贺信。习近平指出，非物质文化遗产是文明绵延赓续的重要见证，是人类文化多样性和创造力的生动体现。中国认真履行《保护非物质文化遗产公约》，不断加强系统性保护，促进非物质文化遗产融入现代生活、焕发时代光彩。习近平强调，中国愿同联合国教科文组织密切合作，与各国携手践行全球文明倡议，保护好、传承好、利用好非物质文化遗产，推动不同文明在交流互鉴中和合共生、美美与共。本届大会在福建厦门开幕，是这一全球非遗领域最高规格会议首次在中国举办。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTIwp4QIUMqPA6h7iGeeeYP260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTIwp4QIUMqPA6h7iGeeeYP260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.gov.cn/yaowen/liebiao/202611/content_7087591.htm" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.gov.cn/yaowen/liebiao/202611/content_7087591.htm</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">02</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">02</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#A32D2D; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网·要闻</td>
             </tr></table>
           </td>
         </tr></table>
@@ -577,32 +645,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">习近平在吉尔吉斯斯坦媒体发表署名文章</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">8月28日，在赴比什凯克对吉尔吉斯斯坦进行国事访问并出席2026年上海合作组织峰会前夕，国家主席习近平在《吉尔吉斯斯坦言论报》、“卡巴尔”国家通讯社发表题为《携手开创中吉关系高质量发展新局面》的署名文…</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">12月1日出版的《求是》杂志发表中共中央总书记习近平的重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》。文章指出，互联网已经成为意识形态斗争的主战场、最前沿，过不了互联网这一关就过不了长期执政这一关。要坚持正能量是总要求、管得住是硬道理、用得好是真本事，加强网络内容建设，依法加强网络空间治理，对网络乱象敢于亮剑、重拳出击，使互联网成为思想引领、道德培育、文化传承的重要阵地。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTIIprJYCZAU64NJQWba5UV260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTIIprJYCZAU64NJQWba5UV260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.gov.cn/yaowen/liebiao/202611/content_7087614.htm" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.gov.cn/yaowen/liebiao/202611/content_7087614.htm</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">03</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">03</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#A32D2D; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网·要闻</td>
             </tr></table>
           </td>
         </tr></table>
@@ -610,32 +679,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">习近平就尼泊尔遭受泥石流灾害向尼泊尔总统鲍德尔致慰问电</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">习近平对法治宣传教育工作作出重要指示强调 弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围 赵乐际出席全国法治宣传教育大会并讲话</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">8月28日，国家主席习近平就尼泊尔遭受泥石流灾害向尼泊尔总统鲍德尔致慰问电。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">中共中央总书记、国家主席、中央军委主席习近平近日对法治宣传教育工作作出重要指示，强调要注意总结全民普法经验，坚持和加强党的领导，弘扬社会主义法治精神，深入实施法治宣传教育法，落实普法责任制，讲好新时代中国法治故事，推进公民终身法治教育，持续提升领导干部依法办事能力水平和公民法治素养，努力形成全社会尊法学法守法用法的良好氛围，推动建设更高水平的社会主义法治国家。全国法治宣传教育大会11月30日在京召开，赵乐际出席并讲话。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTI1Kvi0ebG88eGhYHTjPrf260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTI1Kvi0ebG88eGhYHTjPrf260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.gov.cn/yaowen/liebiao/202611/content_7087633.htm" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.gov.cn/yaowen/liebiao/202611/content_7087633.htm</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">04</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">04</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#C2410C; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">高层动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">外交部</td>
             </tr></table>
           </td>
         </tr></table>
@@ -643,32 +713,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">习近平签署国家主席令</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">彭丽媛向世卫组织2026年世界艾滋病日高级别纪念活动发表书面致辞</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">国家主席习近平8月28日签署第八十号、第八十一号、第八十二号、第八十三号、第八十四号、第八十五号主席令。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">11月30日，国家主席夫人彭丽媛向世界卫生组织2026年世界艾滋病日高级别纪念活动发表书面致辞。彭丽媛作为世卫组织结核病和艾滋病防治亲善大使，在致辞中回顾全球防艾进展与挑战，呼吁国际社会加强团结合作，重点关注妇女儿童和青少年等脆弱群体，推动实现联合国2030年终结艾滋病流行的可持续发展目标，并介绍了中国在艾滋病防治、母婴阻断和关爱救助等方面的工作成效。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTINEj6kYogW5JUAE9UXRh1260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTINEj6kYogW5JUAE9UXRh1260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202611/t20261130_12070098.shtml" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202611/t20261130_12070098.shtml</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">05</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">05</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#C2410C; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">高层动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网·要闻</td>
             </tr></table>
           </td>
         </tr></table>
@@ -676,32 +747,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">国家主席习近平任免驻外大使</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">国际刑警组织第94届全体大会在香港开幕 王小洪出席并致辞</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">中华人民共和国主席习近平根据全国人民代表大会常务委员会的决定任免下列驻外大使。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">国际刑警组织第94届全体大会11月30日在香港开幕，中共中央政治局委员、中央书记处书记、公安部部长王小洪出席并致辞。大会是国际刑警组织最高权力机构会议，各成员国执法机构代表就打击跨国有组织犯罪、网络犯罪、恐怖主义等议题开展磋商，并商定下一阶段全球警务合作重点方向。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTIR61jWURNWe252FPDSUOc260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTIR61jWURNWe252FPDSUOc260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.gov.cn/yaowen/liebiao/202611/content_7087666.htm" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.gov.cn/yaowen/liebiao/202611/content_7087666.htm</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">06</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">06</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">元首动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#C2410C; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">高层动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">人民日报</td>
             </tr></table>
           </td>
         </tr></table>
@@ -709,32 +781,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">陈武同志遗体在京火化 习近平等到八宝山革命公墓送别</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">王沪宁主持召开全国政协主席会议</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">中国共产党的优秀党员，忠诚的共产主义战士，我国民族工作和经济建设战线的杰出领导人，中国人民政治协商会议第十四届全国委员会副主席陈武同志的遗体，28日在北京八宝山革命公墓火化</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">全国政协主席王沪宁11月30日主持召开政协第十四届全国委员会第五十八次主席会议并发表讲话。会议研究部署全国政协近期重点工作，审议有关工作方案，就围绕党和国家中心任务开展协商议政、加强专门协商机构建设等作出安排。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTILuK4c1JL1c6spMmQ12nt260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTILuK4c1JL1c6spMmQ12nt260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194016.html" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194016.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">07</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">07</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">高层动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">人民日报</td>
+              <td class="m-chip" style="background:#92400E; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">人事任免</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">综合</td>
             </tr></table>
           </td>
         </tr></table>
@@ -742,32 +815,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">十四届全国人大常委会第二十四次会议在京闭幕</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">内蒙古、广西两自治区党委换届：王伟中、陈刚分别当选党委书记</p>
       </td>
     </tr>
+    <tr><td style="padding-bottom:10px;"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="background:#FCF6F6; border-left:3px solid #A32D2D; padding:9px 12px;"><p style="margin:0 0 5px; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; color:#6b7280; letter-spacing:0.3px;">本条综合以下报道</p><p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:13.5px; color:#374151; line-height:1.85;"><span style="color:#A32D2D; font-weight:700;">人民日报</span>&nbsp;&nbsp;王伟中当选中共内蒙古自治区委员会书记<br><span style="color:#A32D2D; font-weight:700;">人民日报</span>&nbsp;&nbsp;陈刚当选中共广西壮族自治区委员会书记</p></td></tr></table></td></tr>
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">本报北京8月28日电&amp;nbsp;&amp;nbsp;（记者彭波）十四届全国人大常委会第二十四次会议28日下午在北京人民大会堂闭幕。会议经表决，通过了医疗保障法、耕地保护和质量提升法、新修订的农业法、新修订的国…</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">中共内蒙古自治区第十二届委员会第一次全体会议与广西壮族自治区第十三届委员会第一次全体会议均于11月30日举行，分别选举王伟中、陈刚为自治区党委书记。内蒙古方面，包钢（蒙古族）、时光辉当选自治区党委副书记，自治区党委常委还包括王子联、包献华、于会文（满族）、隋青（女）等；广西方面，韦韬（壮族）、王心富当选自治区党委副书记，常委还包括蔡允革、苗庆旺、谭丕创、廖志伟（壮族）、张冬云、刘艳红（女）、曹志强等。两自治区换届同日落定，延续了本月省级党委换届密集完成的节奏。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="http://paper.people.com.cn/rmrb/pc/content/202608/29/content_30177919.html" style="color:#A32D2D; text-decoration:underline;">http://paper.people.com.cn/rmrb/pc/content/202608/29/content_30177919.html</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194045.html" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194045.html</a><br><a href="http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194046.html" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194046.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">08</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">08</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">高层动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">人民日报</td>
+              <td class="m-chip" style="background:#BE123C; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">商务部</td>
             </tr></table>
           </td>
         </tr></table>
@@ -775,32 +849,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">李强在西藏吉隆指导抢险救援和应急处置工作</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">商务部就对部分腿式机器人相关物项实施出口管制答记者问（12月29日起实施）</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">新华社西藏吉隆8月28日电&amp;nbsp;&amp;nbsp;受习近平总书记委托，中共中央政治局常委、国务院总理李强8月27日赴西藏日喀则市吉隆县指导吉隆口岸泥石流灾害抢险救援和应急处置工作。他强调，习近平总书记…</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">商务部会同相关部门11月30日发布公告，依据《出口管制法》对部分腿式机器人相关物项实施出口管制，相关措施自12月29日起正式实施，此前已向建立出口管制对话机制的有关国家和地区通报。商务部新闻发言人表示，此次措施涉及物项可用于侦察、排爆等军事领域，军民两用属性明显，实施出口管制符合国际通行做法，目的是维护国家安全和利益、履行防扩散等国际义务；中方将依法依规审查相关出口许可申请，对符合规定的予以批准，并愿通过双边出口管制对话机制与相关方沟通，促进合规贸易。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="http://paper.people.com.cn/rmrb/pc/content/202608/29/content_30177918.html" style="color:#A32D2D; text-decoration:underline;">http://paper.people.com.cn/rmrb/pc/content/202608/29/content_30177918.html</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">09</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">09</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">人事任免</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">联合早报</td>
+              <td class="m-chip" style="background:#BE123C; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">外交部</td>
             </tr></table>
           </td>
         </tr></table>
@@ -808,32 +883,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">深圳市原市长覃伟中履新广东省人大常委会领导</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">外交部就金正恩访华、西班牙大选、中国卫星涉印说法等答记者问</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">中国官方披露，本周初宣布因工作岗位变动而辞去深圳市市长的覃伟中，目前已履新广东省人大常委会领导。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">外交部发言人郭嘉昆11月30日主持例行记者会。关于朝鲜劳动党总书记、国务委员长金正恩将对华进行国事访问，郭嘉昆介绍，习近平总书记将同金正恩总书记举行会谈，就中朝关系及共同关心的问题交换意见，并为金正恩总书记举行欢迎仪式和欢迎宴会，具体情况将及时发布。谈及西班牙大选，他表示中西关系保持良好发展势头，中方愿同西班牙方面共同推动中西全面战略伙伴关系稳定发展。就印度企业所称中国卫星在帕哈尔加姆恐袭前后异常变轨，他回应称该说法纯属捕风捉影、别有用心，中方反对一切形式的恐怖主义，支持开展公正调查。另有记者问及台湾地区选举，他强调台湾是中国的一个省，没有什么“总统选举”。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.zaobao.com/news/china/story20260828-9592603" style="color:#A32D2D; text-decoration:underline;">https://www.zaobao.com/news/china/story20260828-9592603</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261130_12069903.shtml" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261130_12069903.shtml</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">10</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">10</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">人事任免</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#BE123C; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
             </tr></table>
           </td>
         </tr></table>
@@ -841,32 +917,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">全国人民代表大会常务委员会决定免职的名单</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">外交部：台湾是中国的一个省，没有什么“总统选举”</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">免去张又侠的中华人民共和国中央军事委员会副主席职务。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">外交部发言人郭嘉昆11月30日在例行记者会上回应涉台问题时表示，台湾是中国的一个省，没有什么“总统选举”，有关问题不是外交问题，国台办发言人已就此作出回应。此前国台办已就台湾地区“九合一”地方选举结果发表评论。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTI2G0cV8u9qVAG4LvjK2wr260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTI2G0cV8u9qVAG4LvjK2wr260828.shtml</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://news.cctv.com/2026/11/30/ARTIooiIHW5ymTpCpNDvqIfE261130.shtml" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://news.cctv.com/2026/11/30/ARTIooiIHW5ymTpCpNDvqIfE261130.shtml</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">11</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">11</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">人事任免</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">联合早报</td>
+              <td class="m-chip" style="background:#854D0E; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">经贸动向</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">商务部</td>
             </tr></table>
           </td>
         </tr></table>
@@ -874,32 +951,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">刘桂平任中国市场监管总局党组书记</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">商务部对日美韩马进口聚苯硫醚继续征收反倾销税 为期5年</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">自称“金融界老人”的刘桂平履新中国国家市场监督管理总局中共党组书记。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">商务部11月30日发布2026年第62号公告，公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定。商务部裁定，如果终止反倾销措施，上述四国进口聚苯硫醚对中国的倾销可能继续或再度发生，对中国产业造成的损害亦可能继续或再度发生。经向国务院关税税则委员会建议，决定自2026年12月1日起继续征收反倾销税，实施期限5年，税率与原措施一致，为23.3%—220.9%（日本公司25.2%—69.1%，美国公司214.1%—220.9%，韩国公司26.4%—46.8%，马来西亚公司23.3%—40.5%）。公告同时确认株式会社大赛璐、大赛璐工程塑料马来西亚公司、世索科特种聚合物美国公司分别继承原企业适用税率。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.zaobao.com/news/china/story20260828-9591372" style="color:#A32D2D; text-decoration:underline;">https://www.zaobao.com/news/china/story20260828-9591372</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://trb.mofcom.gov.cn/myjjdc/art/2026/art_830c3917499a4c338ae335cc87784f2f.html" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://trb.mofcom.gov.cn/myjjdc/art/2026/art_830c3917499a4c338ae335cc87784f2f.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">12</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">12</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">重要会议</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">国家发改委</td>
+              <td class="m-chip" style="background:#9F1239; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">政策发布</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">教育部</td>
             </tr></table>
           </td>
         </tr></table>
@@ -907,32 +985,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">国家发展改革委举行8月份新闻发布会</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">教育部印发《中小学生人工智能素养框架（2026年版）》 四维度12项指标</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">国家发展改革委举行8月份新闻发布会，新闻发言人介绍宏观经济运行情况，并就集成电路产业高质量发展、具身智能实训场建设、&quot;六张网&quot;投融资、物流网建设等热点问题回答记者提问。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">教育部办公厅近日印发《中小学生人工智能素养框架（2026年版）》，以“人机协同中的人类主导”为核心理念，构建价值观、知识、技能、思维4个维度共12项指标的素养体系。框架按小学、初中、高中三个学段分层设置目标：小学注重感知体验，初中注重理解应用，高中注重综合创新。要求各地将学生人工智能素养纳入教育质量评估体系和综合素质评价体系，建立分学段、分层级的常态化监测机制，避免人工智能技术误用滥用，并加强师资培训与资源建设，防止把素养框架窄化为技能培训清单或变成新的应试指标。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407257.html" style="color:#A32D2D; text-decoration:underline;">https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407257.html</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">13</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">13</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">重要会议</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">国家发改委</td>
+              <td class="m-chip" style="background:#9F1239; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">政策发布</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网</td>
             </tr></table>
           </td>
         </tr></table>
@@ -940,32 +1019,33 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">国家发展改革委召开全国投资工作推进会议</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">四部门印发《生物制造产业发展“十五五”规划》 2030年产值力争较“十四五”末翻番</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">国家发展改革委召开全国投资工作推进会议，部署下一阶段投资工作，强调用好政策性资金、加快推进重大项目建设，发挥有效投资对稳增长的关键作用。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">工业和信息化部、国家发展改革委、教育部、中国科学院四部门11月30日对外发布《生物制造产业发展“十五五”规划》，提出到2030年我国生物制造产值规模力争较“十四五”末翻一番，重点生产企业研发投入强度达5%，非粮原料生产使用量占比超15%，形成一批在全球率先产业化并实现10亿元产值的创新型产品；培育10个年营业收入超500亿元、20个超百亿元的特色产业集聚区，制修订20项以上基础通用标准、100项以上产品标准。这是国家层面出台的首个生物制造产业五年规划，围绕夯实技术创新基础、推动生产提质升级、深化人工智能融合等6方面部署19项主要任务。目前产业产值规模已突破1.1万亿元。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407266.html" style="color:#A32D2D; text-decoration:underline;">https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407266.html</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.gov.cn/lianbo/202611/content_7087658.htm" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.gov.cn/lianbo/202611/content_7087658.htm</a></p>
       </td>
     </tr></table>
   </td>
 </tr>
 <tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
+  <td class="m-card-pad" style="padding:14px 14px 16px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="padding-bottom:10px;">
         <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">14</td>
-          <td style="padding-left:14px;">
+          <td class="m-num" align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:13px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">14</td>
+          <td style="padding-left:12px;">
             <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
+              <td class="m-chip" style="background:#9F1239; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">政策发布</td>
+              <td class="m-chip-gap" style="width:8px; font-size:0; line-height:0;">&nbsp;</td>
+              <td class="m-chip" style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网·要闻</td>
             </tr></table>
           </td>
         </tr></table>
@@ -973,116 +1053,18 @@
     </tr>
     <tr>
       <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">“全链条协同”，跃升！前7个月集成电路产业投资扩产驶上“快车道”</p>
+        <p class="m-title" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:17px; font-weight:700; line-height:1.5; color:#1a1a2e;">《跨境赌博防治条例》公布施行：明确资金账户与出入境管控</p>
       </td>
     </tr>
+    
     <tr>
       <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">记者从国家发展改革委28日举行的新闻发布会上了解到，今年前7个月，我国集成电路产业快速发展，全行业投资扩产同步提速。</p>
+        <p class="m-summary" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:16px; color:#4b5563; line-height:1.75;">国务院总理李强11月30日签署国务院令，公布《跨境赌博防治条例》，自公布之日起施行。条例旨在防范和惩治跨境赌博活动，维护国家经济安全和社会稳定，明确了跨境赌博的界定、防范治理机制、部门职责分工、资金与账户管控措施、出入境管理措施以及法律责任，对组织、招揽、参与跨境赌博和为跨境赌博提供资金结算、技术支持、推广引流等行为规定了相应处罚，并强化对跨境赌博关联黑灰产业的综合治理。</p>
       </td>
     </tr>
     <tr>
       <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTI5PH9fRX2nigzR8As4xMl260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTI5PH9fRX2nigzR8As4xMl260828.shtml</a></p>
-      </td>
-    </tr></table>
-  </td>
-</tr>
-<tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
-    <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
-      <td style="padding-bottom:10px;">
-        <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">15</td>
-          <td style="padding-left:14px;">
-            <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">央视新闻</td>
-            </tr></table>
-          </td>
-        </tr></table>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">外交部：中尼专家研判此次泥石流灾害由尼境内高位冰川崩塌引发</p>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">8月28日，外交部发言人林剑主持例行记者会。有记者就西藏日喀则市吉隆县遭受泥石流灾害相关问题提问。</p>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://news.cctv.com/2026/08/28/ARTIGJpAPGnMbDcA6oJqgDmF260828.shtml" style="color:#A32D2D; text-decoration:underline;">https://news.cctv.com/2026/08/28/ARTIGJpAPGnMbDcA6oJqgDmF260828.shtml</a></p>
-      </td>
-    </tr></table>
-  </td>
-</tr>
-<tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
-    <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
-      <td style="padding-bottom:10px;">
-        <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">16</td>
-          <td style="padding-left:14px;">
-            <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国新闻网</td>
-            </tr></table>
-          </td>
-        </tr></table>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">工信部公开曝光2025年度新能源汽车产品生产一致性监督检查典型案例</p>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">工信部装备工业一司组织开展2025年度新能源汽车产品生产一致性监督检查，公开曝光一批典型案例：中联重科、广西汽车集团样车未配备说明书或参数与《公告》不一致；浙江豪情（吉利星愿）轴距、河北洪春整车高度超差；比亚迪秦L DM-i电量保持模式油耗超标；佛山飞驰应急窗净面积、四川南骏侧后防护不符合国家标准。工信部已责令整改、暂停或撤销相关产品《公告》并暂停合格证电子信息传送。</p>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://m.chinanews.com/wap/detail/cht/zw/10685998.shtml" style="color:#A32D2D; text-decoration:underline;">https://m.chinanews.com/wap/detail/cht/zw/10685998.shtml</a></p>
-      </td>
-    </tr></table>
-  </td>
-</tr>
-<tr>
-  <td style="padding:18px 22px 20px; border-bottom:1px solid #f2f1ec; border-left:4px solid #A32D2D; background:#ffffff;">
-    <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
-      <td style="padding-bottom:10px;">
-        <table cellpadding="0" cellspacing="0" border="0"><tr>
-          <td align="center" style="background:#C25B5B; color:#ffffff; font-family:Georgia,'Times New Roman',serif; font-size:12px; font-weight:700; letter-spacing:0.5px; padding:4px 8px;">17</td>
-          <td style="padding-left:14px;">
-            <table cellpadding="0" cellspacing="0" border="0"><tr>
-              <td style="background:#C25B5B; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.5px; padding:3px 9px; border-radius:3px;">部委动态</td>
-              <td style="width:10px; font-size:0; line-height:0;">&nbsp;</td>
-              <td style="background:#FBE3E3; color:#A32D2D; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.3px; padding:3px 10px; border-radius:9px;">中国政府网</td>
-            </tr></table>
-          </td>
-        </tr></table>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding-bottom:8px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:15.5px; font-weight:700; line-height:1.5; color:#1a1a2e;">多方力量向西藏吉隆县救灾一线集结 最大限度争取救援主动</p>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding-bottom:6px;">
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','SimHei',sans-serif; font-size:13px; color:#4b5563; line-height:1.8;">西藏日喀则市吉隆县泥石流灾害发生后，应急管理、公安、消防、卫健等各方救援力量迅速向救灾一线集结，开展人员搜救、伤员救治和群众安置，最大限度争取救援主动。</p>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <p style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:11px; line-height:1.5; word-break:break-all;">🔗 原文链接：<a href="https://www.gov.cn/lianbo/202608/content_7079342.htm" style="color:#A32D2D; text-decoration:underline;">https://www.gov.cn/lianbo/202608/content_7079342.htm</a></p>
+        <p class="m-link" style="margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; font-size:14px; line-height:1.5; word-break:break-all; overflow-wrap:break-word;">🔗 原文链接：<a href="https://www.gov.cn/zhengce/content/202611/content_7087643.htm" style="color:#A32D2D; text-decoration:underline; word-break:break-all;">https://www.gov.cn/zhengce/content/202611/content_7087643.htm</a></p>
       </td>
     </tr></table>
   </td>
@@ -1138,6 +1120,5 @@
     </td>
   </tr>
 </table>
-<!--[if mso]></td></tr></table><![endif]-->
 </body>
 </html>
