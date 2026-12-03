@@ -1,208 +1,181 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "skip_diplo": true,
   "intl_include": [
-    "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-    "https://www.scmp.com/news/china/diplomacy/article/3376309/lame-duck-us-congress-racing-pass-china-related-bills-democrats-take-control",
-    "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
-    "https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs",
-    "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks"
+    "https://www.mlex.com/mlex/trade/articles/2562030/us-makes-affirmative-antidumping-determination-for-chinese-tin-mill-products",
+    "https://www.ft.com/content/4773cec0-58ed-45bf-b656-30a035578ff1",
+    "https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/"
   ],
   "intl_exclude_urls": [
-    "https://www.scmp.com/news/china/military/article/3376324/pla-daily-slams-japans-push-accelerate-military-expansion-near-taiwan",
-    "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
-    "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing",
-    "https://www.bloomberg.com/news/articles/2026-11-30/spacex-other-firms-cut-from-golden-dome-space-missile-defense",
-    "https://www.bloomberg.com/news/articles/2026-12-01/uk-minister-s-trip-to-china-hong-kong-risks-friction-with-eu",
-    "https://www.bloomberg.com/news/features/2026-11-30/singapore-ai-firms-anthropic-mistral-asia-expansion",
-    "https://www.bloomberg.com/news/articles/2026-11-30/china-cracks-down-on-cross-border-betting-to-curb-capital-flight",
-    "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/",
-    "https://www.scmp.com/week-asia/politics/article/3376334/why-singapore-talking-tough-us-tariffs",
-    "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support",
-    "https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups",
-    "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-    "https://www.bloomberg.com/news/articles/2026-11-30/us-paid-over-3-000-energy-department-employees-235-million-to-stay-home",
-    "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-    "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-firms-boost-spending-as-takaichi-pushes-investment-drive",
-    "https://www.bloomberg.com/news/articles/2026-12-01/white-house-appoints-brenner-as-acting-fda-commissioner",
-    "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
-    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
-    "https://www.bloomberg.com/news/articles/2026-11-30/summit-soars-after-cancer-drug-beats-keytruda-in-phase-3-study",
-    "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
-    "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-    "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
-    "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
-    "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
-    "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-    "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-    "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
-    "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
-    "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
-    "https://www.bbc.com/news/articles/c6174w90yr4eo",
-    "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings",
-    "https://www.washingtonpost.com/technology/2026/11/30/nvidia-is-hiring-top-executive-be-its-in-house-export-cop/",
-    "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
-    "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
-    "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
-    "https://www.aljazeera.com/news/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+    "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+    "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0",
+    "https://www.bbc.com/news/articles/ckjrej1x8zdno",
+    "https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says",
+    "https://www.bloomberg.com/news/articles/2026-12-02/lutnick-to-be-interviewed-on-nvidia-by-senate-panel-on-dec-17",
+    "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-chip-controversy-sees-dayone-cut-links-to-megaspeed",
+    "https://www.bloomberg.com/news/articles/2026-12-03/kim-jong-un-heads-home-with-xi-s-backing-as-nuclear-rift-lingers",
+    "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+    "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031",
+    "https://www.scmp.com/news/us/diplomacy/article/3376634/rubio-claims-trump-not-desperate-schedule-meeting-kim-jong-un",
+    "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+    "https://www.bloomberg.com/news/articles/2026-12-02/china-holds-air-patrols-in-east-china-sea-in-response-to-japan",
+    "https://www.bloomberg.com/news/articles/2026-12-02/wait-continues-for-jensen-huang-s-11-hour-interview-transcript",
+    "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
+    "https://www.bbc.com/news/articles/cqzjr0mk9g1do",
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+    "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b"
   ],
   "intl_custom": [
     {
-      "title": "金正恩访华：国事访问启动，外媒聚焦会谈议程与 G20 前的中朝对表",
-      "title_en": "Kim Jong Un in China for State Visit at Xi's Invitation",
+      "title": "综合：黄仁勋赴参院听证前改口“查清到底”，总法律顾问证词与之矛盾",
+      "title_en": "Nvidia's Huang vows to 'get to the bottom' of chip diversion as counsel's testimony contradicts him",
+      "category": "中美博弈",
+      "source": "综合",
+      "priority_score": 1000,
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+        "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0",
+        "https://www.bbc.com/news/articles/ckjrej1x8zdno",
+        "https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says",
+        "https://www.bloomberg.com/news/articles/2026-12-02/lutnick-to-be-interviewed-on-nvidia-by-senate-panel-on-dec-17"
+      ],
+      "items": [
+        {
+          "media": "海峡时报 · 听证口径变化",
+          "title": "黄仁勋改口称要“查清”芯片转运，总法律顾问证词与之矛盾"
+        },
+        {
+          "media": "金融时报 · 总法闭门取证",
+          "title": "英伟达总法律顾问作证与黄仁勋说法矛盾，议员批“令人震惊的无知”"
+        },
+        {
+          "media": "BBC · 国会反应",
+          "title": "共和党人称黄仁勋在涉华间谍风波中作证回避，存在“蓄意视而不见”"
+        },
+        {
+          "media": "彭博社 · 人事牵连",
+          "title": "议员称：被怀疑为中国情报人员者曾向黄仁勋求职英伟达"
+        },
+        {
+          "media": "彭博社 · 后续质询",
+          "title": "美参院将于12月17日就英伟达问题公开质询卢特尼克"
+        }
+      ],
+      "summary": "英伟达首席执行官黄仁勋在12月3日出席参议院银行委员会公开听证前发布书面声明，一改此前口径，称公司“想要查清到底”——即关键亚洲客户是否将受管制芯片转运至中国，并表示将继续调查、配合任何针对Megaspeed的政府问询。12月1日众议院外交事务委员会与中国问题特别委员会闭门听证开场时，他仍称“据我所知Megaspeed没有向中国转运芯片”，此次改为“我当时不相信Megaspeed在向中国转运芯片”，并承认已看到相关媒体报道。12月2日，公司总法律顾问蒂姆·泰特就同一问题接受上述委员会闭门取证，据参与问询的议员转述，其证词与黄仁勋前一日说法存在多处矛盾，有议员批评泰特对关键细节“令人震惊地一无所知”，认为公司对先进AI芯片是否经新加坡等地流向中国的审查存在系统性盲区。争议另一焦点是前Megaspeed高管爱丽丝·黄：议员披露她曾向黄仁勋请求在英伟达谋职，众议院外交事务委员会主席马斯特称黄仁勋承认曾将自己的电子设备留在她处；黄仁勋在预备声明中称从未向她提供任何敏感或机密信息，也不认为她是情报人员。国会追责仍在延伸，参议院已定于12月17日就英伟达问题公开质询商务部长卢特尼克。"
+    },
+    {
+      "title": "综合：近400台受管制英伟达服务器流入三家中企，供应链合作方开始切割",
+      "title_en": "Nearly 400 Nvidia servers with restricted AI chips found at Chinese firms linked to Alice Huang",
+      "category": "中美博弈",
+      "source": "综合",
+      "priority_score": 1000,
+      "urls": [
+        "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+        "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-chip-controversy-sees-dayone-cut-links-to-megaspeed"
+      ],
+      "items": [
+        {
+          "media": "纽约时报 · 文件证据",
+          "title": "近400台英伟达高端AI服务器流入与黄乐关联的三家中国企业，含28台Blackwell"
+        },
+        {
+          "media": "彭博社 · 供应链切割",
+          "title": "与爱丽丝·黄有关联：DayOne切断与Megaspeed的业务往来"
+        }
+      ],
+      "summary": "《纽约时报》查阅中国境内企业登记与央行备案文件发现，近400台搭载英伟达H100、H200芯片的服务器最终流入内蒙古、上海、安徽三家公司，均与因与黄仁勋的私人关系受到美方审查关注的前Megaspeed高管黄乐及其家属存在关联；其中28台搭载Blackwell处理器的服务器经中间供应商宜兴智汇信息科技，以约1500万美元售予江苏利通电子，而美国从未批准Blackwell对华出口。相关文件多在中国人民银行登记，时间早于2025年12月特朗普应黄仁勋游说允许H200对华销售的时点；服务器由超微电脑与台湾技嘉制造，技嘉保修记录显示多数H100、H200服务器的保修自2024年3月至2025年8月启动。合规压力正向产业链外溢：数据中心运营商DayOne已切断与新加坡云服务商Megaspeed的业务往来，后者因涉嫌将受管制芯片转运中国，正接受美国商务部与司法部调查。"
+    },
+    {
+      "title": "综合：金正恩结束首次对华国事访问，中朝重申“首要战略任务”但核分歧未解",
+      "title_en": "Kim Jong Un ends China state visit with Xi's backing as nuclear rift lingers",
       "category": "中国外交",
       "source": "综合",
       "priority_score": 1000,
       "urls": [
-        "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
-        "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
-        "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
-        "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-        "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+        "https://www.bloomberg.com/news/articles/2026-12-03/kim-jong-un-heads-home-with-xi-s-backing-as-nuclear-rift-lingers",
+        "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+        "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031",
+        "https://www.scmp.com/news/us/diplomacy/article/3376634/rubio-claims-trump-not-desperate-schedule-meeting-kim-jong-un"
       ],
       "items": [
         {
-          "media": "金融时报",
-          "title": "North Korea's Kim Jong Un in China for talks with Xi Jinping"
+          "media": "彭博社 · 访问收官",
+          "title": "金正恩带着习近平的支持回国，核裂痕仍在"
         },
         {
-          "media": "彭博社",
-          "title": "Kim Jong Un Heads to China for State Visit at Xi's Invite"
+          "media": "南华早报 · 天津行程",
+          "title": "金正恩结束对华国事访问，最后一站天津"
         },
         {
-          "media": "南华早报 · 时机解读",
-          "title": "Is North Korean leader Kim Jong-un's China trip linked to the Xi-Trump summit?"
+          "media": "金融时报 · 礼宾规格",
+          "title": "习近平以与特朗普同等的红毯规格接待金正恩"
         },
         {
-          "media": "纽约时报",
-          "title": "North Korean Leader Kim Jong Un to Visit China"
-        },
-        {
-          "media": "纽约时报 · 议程解读",
-          "title": "Why Is Kim Jong-un Going to China, and What's in It for Xi?"
+          "media": "南华早报 · 美方反应",
+          "title": "鲁比奥：特朗普“并不急于”与金正恩会晤"
         }
       ],
-      "summary": "中联部11月30日宣布，应习近平总书记邀请，朝鲜劳动党总书记、国务委员长金正恩将对中国进行国事访问；外交部发言人郭嘉昆同日介绍安排：两党总书记将举行会谈，就中朝关系及共同关心的问题交换意见，中方还将举行欢迎仪式和欢迎宴会，具体情况将及时发布。金融时报12月1日报道金正恩已抵华与习近平会谈，中方尚未发布会谈消息。外媒把此访读作一次时机明确的战略对表：南华早报指出，行程夹在11月深圳中俄美三方峰会与12月迈阿密G20之间，为双方都提供了杠杆——金正恩在拒绝特朗普面对面会晤提议数周后转向北京，既可对齐口径，也可试探华盛顿底线；纽约时报的分析则从习近平一侧切入，认为这既是展示对朝影响力的机会，也在G20前增加了对美谈判筹码，而朝方在对美关系冻结期寻求的是经济与安全支撑。此访紧接金正恩10月访问丹东之后，中方在记者会上被问及频次问题时仅重申「山水相连的社会主义友好邻邦」定位。"
+      "summary": "朝鲜领导人金正恩12月2日在天津结束其首次对华国事访问。访华期间，他把发展对华关系称为朝鲜的“首要战略任务”；2日上午习近平在中南海与其茶叙，承诺加强中朝党际交流，彭丽媛与金正恩夫人李雪主共同出席，茶叙后设午宴，蔡奇、王毅参加。天津行程包括参观港口与产业设施，显示双方在经济与物流合作上的关注；据韩联社援引多方消息，金正恩已于周三晚间在天津登上专列启程回国。礼宾层面，北京以与特朗普访华相当的规格接待金正恩，分析认为意在强化半岛议题上的伙伴关系与对美筹码。美方保持观望，国务卿鲁比奥2日称特朗普“并不急于”与金正恩会晤，但若有机会并不排斥。双方在朝鲜核武地位表述上仍有保留，加之俄朝军事合作因素，中朝在“无核化”上的实际共识内容尚待观察。"
     },
     {
-      "title": "中方对腿式机器人实施出口管制：军民两用门槛明确，12月29日起实施",
-      "title_en": "China Imposes Export Controls on Legged Robots, Citing Military End-Use",
-      "category": "中美博弈",
+      "title": "综合：解放军东部战区在东海开展战备巡航，日方称“不可接受”",
+      "title_en": "PLA mounts East China Sea combat-readiness air patrols in response to Japan",
+      "category": "中欧与盟友",
       "source": "综合",
       "priority_score": 1000,
       "urls": [
-        "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
-        "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1"
+        "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+        "https://www.bloomberg.com/news/articles/2026-12-02/china-holds-air-patrols-in-east-china-sea-in-response-to-japan"
       ],
       "items": [
         {
-          "media": "南华早报",
-          "title": "China imposes new robot export controls as tech rivalry with US intensifies"
+          "media": "南华早报 · 巡航与日方回应",
+          "title": "解放军在东海开展战备空中巡航，回应日方“挑衅”"
         },
         {
-          "media": "金融时报",
-          "title": "China controls export of 'legged' robots with possible military use"
+          "media": "彭博社 · 中方表态",
+          "title": "解放军近期在东海上空战备巡航，回应日本“挑衅”"
         }
       ],
-      "summary": "商务部、海关总署11月30日发布2026年第63号公告，依据《出口管制法》对部分腿式机器人及相关软件、技术实施出口管制，自12月29日起正式实施，此前已向建立出口管制对话机制的有关国家和地区通报。管制门槛写得很具体：满载总重不低于80公斤，或能在55摄氏度以上、零下30摄氏度以下稳定工作，具备电台或卫星通讯能力、最大速度不低于20公里每小时的足式机器人纳入清单，轮足式门槛为25公里每小时、续航25公里；一体化关节、灵巧手、专用软件与十类技术同步受限。商务部新闻发言人表示，相关物项可用于侦察、排爆，军民两用属性明显。金融时报将其读作北京在先进技术领域「构建卡点」的最新动作，南华早报则把它放进中美技术竞争持续升温的线索里，视之为北京在先进制造领域新增的一处管制节点。"
-    },
-    {
-      "title": "英伟达在黄仁勋作证前推出合规新举措：核验算力买家身份，全球适用数据中心许可规则",
-      "title_en": "Nvidia Rolls Out New Compliance Measures Ahead of Huang's Congressional Testimony",
-      "category": "中美博弈",
-      "source": "综合",
-      "priority_score": 1000,
-      "urls": [
-        "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
-        "https://www.bbc.com/news/articles/c6174w90yr4eo",
-        "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings",
-        "https://www.washingtonpost.com/technology/2026/11/30/nvidia-is-hiring-top-executive-be-its-in-house-export-cop/"
-      ],
-      "items": [
-        {
-          "media": "金融时报",
-          "title": "Nvidia launches new measures to better comply with US export controls"
-        },
-        {
-          "media": "BBC",
-          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress"
-        },
-        {
-          "media": "半岛电视台",
-          "title": "Nvidia touts new export control as Huang readies for US Congress hearings"
-        },
-        {
-          "media": "华盛顿邮报",
-          "title": "Nvidia is hiring a top executive to be its in-house export cop"
-        }
-      ],
-      "summary": "英伟达11月30日宣布一揽子「国家安全与出口管制合规计划」，赶在首席执行官黄仁勋赴国会作证前一天落地。措施包括：要求转售算力的新型云服务商使用专用工具核验先进芯片最终用户的身份与所在地；把美国商务部针对受限国家（含中国）数据中心的许可规则扩展适用于全球；支持国会立法限定可出口至「受关注国家」的芯片种类与数量；并新设合规与安全高级岗位，其中一名高管专司内部出口管制，统筹芯片流向追踪。黄仁勋定于12月1日出席众议院外交事务委员会、中共问题特别委员会与情报特别委员会的闭门听证，周四还将出席参议院银行委员会的公开听证。BBC 归纳的三条主线是：他与新加坡 Megaspeed 前负责人此前因私人关系受到美方审查关注，而 Megaspeed 是英伟达在东南亚最大的芯片买家，是否存在转运风险、是否危及国家安全；公司治理与企业文化；以及这家市值巨头为何没有清晰的继任安排。半岛电视台指出，黄仁勋长期游说放宽对华芯片销售，此番转向合规强硬立场，是在丑闻与国会审查压力下的重大转变。"
-    },
-    {
-      "title": "Anthropic 推迟下一代模型发布，两家头部实验室掌门人同声呼吁给前沿 AI 设「速度上限」",
-      "title_en": "Anthropic Delays Next Model as AI Chiefs Urge Congress to Slow Frontier Development",
-      "category": "AI·科技",
-      "source": "综合",
-      "priority_score": 1000,
-      "urls": [
-        "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
-        "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
-        "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
-        "https://www.aljazeera.com/news/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
-      ],
-      "items": [
-        {
-          "media": "华盛顿邮报",
-          "title": "Anthropic CEO says Congress should act to slow down self-improving AI"
-        },
-        {
-          "media": "金融时报",
-          "title": "Anthropic delays next model to improve safety"
-        },
-        {
-          "media": "彭博社",
-          "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems"
-        },
-        {
-          "media": "半岛电视台",
-          "title": "Anthropic delays AI model release to focus on safer technology"
-        }
-      ],
-      "summary": "Anthropic 11月30日宣布把下一代模型的发布「至少」推迟六周，理由是安全评估与红队测试尚未完成；同一天，公司首席执行官达里奥·阿莫代在华盛顿呼吁国会为自我改进型 AI 立法，建议设定某种开发「速度上限」，防止模型过快构建自身后继系统。彭博社报道，OpenAI 掌门人同日发出方向一致的呼吁，主张为前沿模型开发设定节奏与安全门槛——两家最直接竞争对手在监管议题上罕见同调。这一组合动作发生在业界对 AI 能力跃升的争论升温之际：一方面算力与资本开支持续膨胀，另一方面头部实验室开始公开承认能力边界与风险不可控部分，主动把节奏交出一部分给立法程序。对产业界而言，短期影响是新模型迭代时间表的不确定性；对政策面而言，则是「实验室自律」能否替代强制监管这一老问题被再次摆上桌面。"
+      "summary": "解放军东部战区12月2日宣布组织军机在东海相关空域开展战备巡航，发言人徐承华称这是“对日方近期一系列侵权挑衅活动的必要回应”，战区部队“时刻保持高度戒备”。据日方联合参谋部，上月多日发现中国Y-9情报机与TB-001侦察打击一体无人机在东海活动，包括11月25日的协同飞行；巡航多位于九州以北男女群岛至冲绳本岛走廊的平行空域；周二另有三舰编队（055型拉萨舰、052D型西宁舰、054A型盐城舰）经对马海峡由日本海进入东海。此次表态紧随11月26日中国海警在钓鱼岛海域驱离日本渔船引发的35小时对峙，中方已向日方提出正式外交抗议。日方12月3日回应称中方说法“不可接受”，内阁官房长官木原稔表示日本将保持警惕以确保国家安全，但未明确是否提出抗议。日本正推进修改三份防务文件，拟五年内将防务开支提升至近60万亿日元。"
     }
-  ],
-  "dom_exclude_urls": [
-    "https://www.gov.cn/yaowen/liebiao/202611/content_7087587.htm",
-    "https://www.nea.gov.cn/20261126/e31e25a7929e472aaf8ac7b83eec2d78/c.html",
-    "https://www.gov.cn/yaowen/liebiao/202612/content_7087692.htm",
-    "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=17371172617151902345&channelId=1119",
-    "https://news.cctv.com/2026/12/01/ARTIb3P5QSn5tdgM8Ax0DJoE261201.shtml",
-    "http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194045.html",
-    "http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194046.html"
   ],
   "dom_custom": [
     {
-      "title": "内蒙古、广西两自治区党委换届：王伟中、陈刚分别当选党委书记",
-      "category": "人事任免",
+      "title": "李强在厦门举行“1+10”对话会，并会见世行、IMF、WTO负责人",
+      "category": "高层动态",
       "source": "综合",
       "urls": [
-        "http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194045.html",
-        "http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194046.html"
+        "https://www.gov.cn/yaowen/liebiao/202612/content_7087805.htm",
+        "https://www.gov.cn/yaowen/liebiao/202612/content_7087843.htm"
       ],
       "items": [
         {
-          "media": "人民日报",
-          "title": "王伟中当选中共内蒙古自治区委员会书记"
+          "media": "中国政府网 · 对话会",
+          "title": "李强同主要国际经济组织负责人举行“1+10”对话会"
         },
         {
-          "media": "人民日报",
-          "title": "陈刚当选中共广西壮族自治区委员会书记"
+          "media": "中国政府网 · 双边会见",
+          "title": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人"
         }
       ],
-      "summary": "中共内蒙古自治区第十二届委员会第一次全体会议与广西壮族自治区第十三届委员会第一次全体会议均于11月30日举行，分别选举王伟中、陈刚为自治区党委书记。内蒙古方面，包钢（蒙古族）、时光辉当选自治区党委副书记，自治区党委常委还包括王子联、包献华、于会文（满族）、隋青（女）等；广西方面，韦韬（壮族）、王心富当选自治区党委副书记，常委还包括蔡允革、苗庆旺、谭丕创、廖志伟（壮族）、张冬云、刘艳红（女）、曹志强等。两自治区换届同日落定，延续了本月省级党委换届密集完成的节奏。"
+      "summary": "12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会，新开发银行、世界银行、国际货币基金组织、世贸组织、联合国贸发会议、国际劳工组织、经合组织、国际清算银行、金融稳定理事会和亚投行负责人出席。今年是中国与主要国际经济组织对话机制建立10周年，本届主题为“以创新推动持续增长，以开放促进共同发展”。李强指出，中国对世界经济的贡献正从“规模与数量”向“质量与效益”跃升：作为超级买家不断拓展全球贸易市场空间，作为超级卖家在全球产供链出现“断链”风险时积极补上缺口，作为创新大国坚持推进开源路线、降低全球产业转型升级的技术门槛和成本。同日，李强分别会见世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世贸组织总干事伊维拉，表示中方愿同各国际经济组织加强沟通协调，共同维护多边主义和自由贸易，推动完善全球经济治理；各方高度评价中国对世界经济增长的重要贡献，愿深化在减贫发展、宏观政策协调、维护多边贸易体制等领域的合作。"
     }
   ],
+  "dom_exclude_urls": [
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087805.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087843.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087807.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087788.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087827.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087833.htm",
+    "https://www.gov.cn/lianbo/202612/content_7087797.htm",
+    "https://www.mohrss.gov.cn/rlzyscs/rlzyldgls_gzdt/202612/t20261202_601983.html",
+    "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=13702841386956624153&channelId=1119",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087826.htm"
+  ],
   "dom_order": [
-    "http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30194045.html"
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7087805.htm"
   ]
 }
