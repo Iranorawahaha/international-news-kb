@@ -6451,7 +6451,8 @@
         "collection_method": "legacy",
         "column": "美国",
         "is_official": null,
-        "body_en": null
+        "body_en": null,
+        "repost_from": "MLex"
       },
       {
         "id": "wf1203_a06",
@@ -6681,7 +6682,7 @@
         "title_zh": "美国贸易代表办公室：农业界与制造业界支持对结构性产能过剩经济体提出的关税方案",
         "summary": "[官方信源] USTR 发布：American Farmers, Manufacturers, and Producers Praise the Trump Administration's Proposed Tariff Action",
         "summary_en": null,
-        "summary_zh": "美国贸易代表办公室12月2日汇总发布农业、钢铁、水泥、林纸、乳业等行业协会与工会对格里尔上周所作301产能过剩调查裁定的支持表态。格里尔认定多个贸易伙伴通过产业补贴、压低工资与出口导向政策制造结构性产能过剩，属\"不合理\"并负担或限制美国商业，据此提出应对措施。多家协会在表态中直接点名中国产能过剩，钢铁工人联合会称此举\"早该到来\"。方案设公众评议期，最终税率须待听证与终裁后生效。",
+        "summary_zh": "美国商务部12月1日就对华镀锡板（Tin Mill Products）作出反倾销与反补贴终裁：反倾销中国全国统一倾销幅度136.52%，因涉案企业退出应诉，美方以\"不利可得事实\"推定裁决，抵扣补贴后现金保证金率130.17%；反补贴方面首钢控股贸易（香港）、首钢京唐钢铁联合及中国其他生产商/出口商税率均为199.11%。涉案产品覆盖7210.11.0000等8个税号，2025年美国自华相关税目进口约13.36万吨、1.29亿美元。本案由美国钢铁公司与钢铁工人联合会申诉。美国国际贸易委员会定于12月4日举行损害终裁听证。",
         "source": "USTR",
         "category": "中美博弈",
         "keywords": [
@@ -6697,7 +6698,8 @@
         "collection_method": "legacy",
         "column": "美国",
         "is_official": true,
-        "body_en": null
+        "body_en": null,
+        "repost_from": "MLex"
       },
       {
         "id": "wf1203_a19",
@@ -6905,11 +6907,11 @@
         "title_zh": "人工智能热潮回暖带动铜价三连涨",
         "summary": null,
         "summary_en": null,
-        "summary_zh": "铜价连续第三个交易日上涨，随着人工智能交易重获动能，市场对数据中心与电网建设所需铜需求的预期升温。同期美股随AI板块反弹走高，比特币则走弱。分析人士指出，AI基础设施投资周期正在成为基本金属需求的重要结构性支撑。（彭博社）",
+        "summary_zh": "铜价连续第三个交易日上涨，随着人工智能交易重获动能，市场对数据中心与电网建设所需铜需求的预期升温。同期美股随AI板块反弹走高，比特币则走弱。分析人士指出，AI基础设施投资周期正在成为基本金属需求的重要结构性支撑。",
         "source": "彭博社",
         "category": "AI·科技",
         "keywords": [],
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3376608/china-rejects-criticism-over-london-embassy-row-accuses-britain-failing-security",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
         "priority_score": 80,
         "is_summit_level": false,
         "importance": "中",
@@ -7037,19 +7039,20 @@
         "title_zh": "沃尔福德警告：德国选择党对情报机构的敌意正在削弱反间谍能力",
         "summary": null,
         "summary_en": null,
-        "summary_zh": "德国安全部门在调查一起涉嫌为外国从事无人机情报活动案件时，政界人士警告，德国选择党（AfD）长期对联邦情报机构的敌意与削减倾向正在削弱德国的反间谍能力。报道称，无人机相关的工业间谍与破坏活动已成为欧洲安全部门关注的新重点。（金融时报）",
+        "summary_zh": "德国安全部门在调查一起涉嫌为外国从事无人机情报活动案件时，政界人士警告，德国选择党（AfD）长期对联邦情报机构的敌意与削减倾向正在削弱德国的反间谍能力。报道称，无人机相关的工业间谍与破坏活动已成为欧洲安全部门关注的新重点。",
         "source": "金融时报",
-        "category": "地区局势",
+        "category": "中欧与盟友",
         "keywords": [],
         "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
-        "priority_score": 80,
+        "priority_score": 72,
         "is_summit_level": false,
         "importance": "中",
         "collectedAt": "2026-12-03 09:30:00",
         "collection_method": "legacy",
         "column": "欧洲",
         "is_official": false,
-        "body_en": null
+        "body_en": null,
+        "note": "原文FT付费墙，URL待核"
       },
       {
         "id": "wf1203_b12",
