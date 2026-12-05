@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-04T09:24:22.668329+08:00",
-    "window_start": "2026-12-01",
-    "window_end": "2026-12-04",
+    "generated": "2026-12-05T19:21:14.225570+08:00",
+    "window_start": "2026-12-02",
+    "window_end": "2026-12-05",
     "collection_method": "auto + agent",
-    "candidate_count": 14
+    "candidate_count": 17
   },
   "modules": {
     "personnel": {
@@ -432,6 +432,38 @@
               "url": "https://www.mfa.gov.cn/wjbxw_new/202611/t20261113_12059144.shtml"
             }
           ]
+        },
+        {
+          "country": "",
+          "event_type": "人事变化",
+          "current_status": "",
+          "event_date": "2026-12-05",
+          "person_name": "",
+          "description": "外交部亚洲司司长沈敏娟会见新任巴基斯坦驻华大使阿萨德（2026-12-05）",
+          "sources": [
+            {
+              "title": "外交部·司局级新闻",
+              "url": "./202612/t20261205_12073724.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "429ea39cbc00"
+        },
+        {
+          "country": "",
+          "event_type": "人事变化",
+          "current_status": "",
+          "event_date": "2026-12-04",
+          "person_name": "",
+          "description": "蒙古驻华大使在京签署国际调解院公约（2026-12-04）",
+          "sources": [
+            {
+              "title": "外交部·司局级新闻",
+              "url": "./202612/t20261204_12073487.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "fb5b92304873"
         }
       ]
     },
@@ -3719,6 +3751,57 @@
             "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261201_12070971.shtml",
             "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261202_12071773.shtml"
           ]
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-04",
+          "description": "波兰总理图斯克将访华",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087974.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "5c6fac66482f"
+        },
+        {
+          "country": "德国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-04",
+          "description": "德国外长瓦德富尔将访华（2026-12-04）",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外事日程",
+              "url": "./202612/t20261204_12073293.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "cab863f831b0"
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-04",
+          "description": "波兰总理图斯克将访华（2026-12-04）",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外事日程",
+              "url": "./202612/t20261204_12073285.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "5abe9500d630"
         }
       ]
     },
@@ -4657,6 +4740,26 @@
             "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261203_12072584.shtml",
             "https://3w.huanqiu.com/a/de583b/4UHayI1vgO2"
           ]
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-03",
+          "description": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087964.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "9a9edc9b24ea"
         }
       ]
     }
@@ -4669,10 +4772,10 @@
     "【通道与缺口】外交部「外事日程」本轮零新增（最新仍为12月2日贝泰尔访华公告）；「部领导活动」最新12月3日（王沪宁陪同金正恩访津、王毅同贝泰尔会谈）；「外交部新闻」最新12月2日；递交国书副本最新仍为11月30日埃及、尼泊尔批次，12月1日至3日零新增；驻沪穗总领事本轮零新增；外交部例行记者会12月3日已发布（毛宁主持）；商务部12月3日15时例行发布会仅答入世25周年与境外安全管理指南两问，全程未涉中美经贸议题。"
   ],
   "data_summary": {
-    "外交代表人事变化": "19项",
+    "外交代表人事变化": "21项",
     "驻沪穗总领事人事": "16项",
-    "高级官员访华": "75项",
-    "中美互动": "25项"
+    "高级官员访华": "78项",
+    "中美互动": "26项"
   },
   "supplementary_notes": [
     "【本轮新增与回填】新增 1 条——evt-uscn-025 美国会两党就《联网汽车安全法案》达成协议、众议院下周表决永久禁止中国汽车（📅预告·单方）。回填 4 条——evt-visit-070 金正恩国事访问（phase 由进行中改为已发生：12月3日离津、12月4日凌晨返朝、欢送人员、朝中社评价、外交部12月3日定调）；evt-visit-071 贝泰尔访华（保持进行中，补12月4日状态与《人民日报》刊期）；evt-uscn-022 黄仁勋国会质询（phase 由进行中改为已发生：12月3日参议院公开听证全文要点、责任归属问答、中方回应）；evt-uscn-002 主线扩为十四条（商务部12月3日发布会零涉中美、外交部两问、谢锋文章框架补齐、状态小结、下一节点）。另删除不属四模块的裸候选 2 条（中国政府中东问题特使翟隽会见科威特驻华大使法萨姆、马达加斯加驻华大使在京签署国际调解院公约，均为礼节性会见与签约，非人事变化）。全板 135 项：人事 19＋领事 16＋访华 75＋中美 25。",
