@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-05T19:40:00+08:00",
-    "window_start": "2026-12-02",
-    "window_end": "2026-12-05",
+    "generated": "2026-12-07T09:41:16.673624+08:00",
+    "window_start": "2026-12-04",
+    "window_end": "2026-12-07",
     "collection_method": "auto + agent",
-    "candidate_count": 17
+    "candidate_count": 9
   },
   "modules": {
     "personnel": {
