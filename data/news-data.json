@@ -5699,7 +5699,7 @@
         "summary_en": null,
         "summary_zh": "路透社 12 月 7 日台北独家报道，台湾经济部 6 日深夜表示正与美国合作，调查高端 AI 服务器经第三国非法转运至中国大陆的案件，称对此\"高度关切\"，已有数起案件进入司法调查程序。台湾经济部并称正研议扩大出口管制清单，今年已举办 18 场合规宣导说明会。此案紧接英伟达 CEO 黄仁勋上周接受美国议员质询之后——英伟达已表示正在审查可能的出口管制违规行为，并重新评估在台湾的部分受控产品出货。今年 8 月，台湾检方已就非法出口 AI 服务器起诉 9 人，其中包括英伟达与美超微员工。",
         "source": "路透社",
-        "category": "AI·科技",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://finwire.io/news/stock-markets-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
         "priority_score": 93,
@@ -5709,7 +5709,12 @@
         "collection_method": "legacy",
         "column": "美国",
         "is_official": null,
-        "body_en": null
+        "body_en": null,
+        "urls": [
+          "https://www.straitstimes.com/asia/east-asia/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
+          "https://www.asiaone.com/asia/taiwan-working-us-investigate-transshipment-ai-servers-china"
+        ],
+        "repost_from": "海峡时报（转载路透社）"
       },
       {
         "id": "wf1207a_04",
@@ -5721,7 +5726,7 @@
         "summary_en": null,
         "summary_zh": "彭博社报道，台北股市 12 月 7 日重挫 5%，加权指数开盘走低，早盘最低 38905.65 点、下跌 2057.81 点，失守 4 万点整数关口与月线支撑；台积电早盘最低 2165 元新台币、跌幅逾 4%，联发科跌逾 3%，台达电与日月光投控跌逾 6%，联电、南亚科跌逾 7%。触发因素是英伟达在向美国证交会递交的延迟申报文件中称，正重新评估在台湾的部分受控产品出货是否符合美国法规及其会计影响。中央社引述法人分析，英伟达推迟提交 10-Q 季报并重查台湾出货，叠加美联储本周可能升息，压制多方动能。另据台媒，台湾服务器厂目前仅针对美国新纳入管制的泰国、新加坡、马来西亚、印尼及巴西五国暂停受控产品出货，其余订单正常；华硕、仁宝 6 日均发布重大讯息否认被要求暂停出货。",
         "source": "彭博社",
-        "category": "AI·科技",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
         "priority_score": 93,
@@ -5820,14 +5825,14 @@
       {
         "id": "wf1207a_03",
         "date": "2026-12-06",
-        "title": "路透独家：美两党议员质疑卢特尼克出口管制监管失职，或推动移交权限",
+        "title": "美两党议员质疑卢特尼克出口管制监管失职，或推动移交商务部权限",
         "title_en": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
-        "title_zh": "路透独家：美两党议员质疑卢特尼克出口管制监管失职，或推动移交权限",
-        "summary": "路透社 12 月 6 日报道，美国共和、民主两党参议员表示国会须更仔细审查英伟达涉华业务及商务部长卢特尼克对出口管制的监管。共和党参议员肯尼迪在 CNN《国情咨文》中称\"商务部为何允许这些芯片流入中国？卢特尼克必须给个交代\"，并称若解释不充分，国会可能把出口管制监督权从商务部移交财政部长贝森特或国务卿鲁比奥。民主党参议员范霍伦称商务部上月将新加坡云服务商 Megaspeed 列入实体清单前，曾忽视其涉嫌转运美国技术的预警信号，他准备支持冻结对商务部拨款。参院银行委员会主席斯科特表示将要求英伟达董事会成员出席作证；该委员会正推进跨党法案，拟限制对华先进芯片及芯片制造设备出口，并要求美国产芯片具备追踪功能。卢特尼克将于 12 月 17 日出席听证。司法部长布兰奇称，目前尚无证据显示英伟达或其 CEO 有违法行为。",
+        "title_zh": "美两党议员质疑卢特尼克出口管制监管失职，或推动移交商务部权限",
+        "summary": "路透社 12 月 6 日报道，美国共和、民主两党参议员表示国会须更仔细审查英伟达涉华业务及商务部长卢特尼克对出口管制的监管。共和党参议员肯尼迪在 CNN《国情咨文》中称“商务部为何允许这些芯片流入中国？卢特尼克必须给个交代”，并称若解释不充分，国会可能把出口管制监督权从商务部移交财政部长贝森特或国务卿鲁比奥。民主党参议员范霍伦称商务部上月将新加坡云服务商 Megaspeed 列入实体清单前，曾忽视其涉嫌转运美国技术的预警信号，他准备支持冻结对商务部拨款。参院银行委员会主席斯科特表示将要求英伟达董事会成员出席作证；该委员会正推进跨党法案，拟限制对华先进芯片及芯片制造设备出口，并要求美国产芯片具备追踪功能。卢特尼克将于 12 月 17 日出席听证。司法部长布兰奇称，目前尚无证据显示英伟达或其 CEO 有违法行为。",
         "summary_en": null,
         "summary_zh": "路透社 12 月 6 日报道，美国共和、民主两党参议员表示国会须更仔细审查英伟达涉华业务及商务部长卢特尼克对出口管制的监管。共和党参议员肯尼迪在 CNN《国情咨文》中称\"商务部为何允许这些芯片流入中国？卢特尼克必须给个交代\"，并称若解释不充分，国会可能把出口管制监督权从商务部移交财政部长贝森特或国务卿鲁比奥。民主党参议员范霍伦称商务部上月将新加坡云服务商 Megaspeed 列入实体清单前，曾忽视其涉嫌转运美国技术的预警信号，他准备支持冻结对商务部拨款。参院银行委员会主席斯科特表示将要求英伟达董事会成员出席作证；该委员会正推进跨党法案，拟限制对华先进芯片及芯片制造设备出口，并要求美国产芯片具备追踪功能。卢特尼克将于 12 月 17 日出席听证。司法部长布兰奇称，目前尚无证据显示英伟达或其 CEO 有违法行为。",
         "source": "路透社",
-        "category": "AI·科技",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
         "priority_score": 92,
@@ -5837,29 +5842,18 @@
         "collection_method": "legacy",
         "column": "美国",
         "is_official": null,
-        "body_en": null
-      },
-      {
-        "id": "wf1207a_25",
-        "date": "2026-12-06",
-        "title": "纽时：卢特尼克因英伟达对华出口面临共和党内部倒戈压力",
-        "title_en": "GOP lawmakers turn up pressure on Lutnick to answer on China chip exports",
-        "title_zh": "纽时：卢特尼克因英伟达对华出口面临共和党内部倒戈压力",
-        "summary": "据《纽约时报》12 月 6 日报道，美国商务部长卢特尼克正面临跨党派议员要求其解释先进半导体如何绕过严格出口管制流入中国的压力。议员们上月公布机密信息显示，商务部已批准向中国企业出售 80 余万颗 AI 芯片，其中部分企业与军方有关联。参议院银行委员会成员肯尼迪称\"卢特尼克必须作出解释，否则国会可能收回其出口管制权限，交给贝森特或鲁比奥\"；参议员蒂利斯更进一步称\"他的所作所为无法辩护，他必须走人\"。报道称，这是特朗普内阁成员少见地遭到本党议员公开批评，凸显共和党内部在技术管制路线上的裂痕。特朗普 12 月 4 日称银行委员会授权传票\"有点侮辱性，但让他们发吧\"。",
-        "summary_en": null,
-        "summary_zh": "据《纽约时报》12 月 6 日报道，美国商务部长卢特尼克正面临跨党派议员要求其解释先进半导体如何绕过严格出口管制流入中国的压力。议员们上月公布机密信息显示，商务部已批准向中国企业出售 80 余万颗 AI 芯片，其中部分企业与军方有关联。参议院银行委员会成员肯尼迪称\"卢特尼克必须作出解释，否则国会可能收回其出口管制权限，交给贝森特或鲁比奥\"；参议员蒂利斯更进一步称\"他的所作所为无法辩护，他必须走人\"。报道称，这是特朗普内阁成员少见地遭到本党议员公开批评，凸显共和党内部在技术管制路线上的裂痕。特朗普 12 月 4 日称银行委员会授权传票\"有点侮辱性，但让他们发吧\"。",
-        "source": "纽约时报",
-        "category": "AI·科技",
-        "keywords": [],
-        "url": "https://www.inquirer.com/news/nation-world/howard-lutnick-commerce-secretary-repubican-critics-huang-nvidia-trump-tillis-kennedy-subpoena-20261206.html",
-        "priority_score": 91,
-        "is_summit_level": false,
-        "importance": "中",
-        "collectedAt": "2026-12-07 09:30:00",
-        "collection_method": "legacy",
-        "column": "美国",
-        "is_official": null,
-        "body_en": null
+        "body_en": null,
+        "urls": [
+          "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
+          "https://www.inquirer.com/news/nation-world/howard-lutnick-commerce-secretary-repubican-critics-huang-nvidia-trump-tillis-kennedy-subpoena-20261206.html",
+          "https://www.reuters.com/world/us/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06"
+        ],
+        "items": [
+          {
+            "media": "路透社",
+            "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal"
+          }
+        ]
       },
       {
         "id": "wf1207_03",
@@ -5927,7 +5921,7 @@
         "summary_en": null,
         "summary_zh": "新华社联合国 12 月 5 日电，美国等 13 国当日发表所谓中国新疆、香港、西藏人权状况联合声明。中国常驻联合国代表团发言人当天发表谈话，指美方\"伙同个别国家出于政治目的发表所谓联合声明，炮制散播虚假信息，无端攻击中国人权状况\"，中方强烈不满、坚决反对、严正拒绝。发言人指出，中国等 89 个国家同日发表联合声明，反对将人权问题政治化和双重标准，重申新疆、香港、西藏事务是中国内政，反对以人权为借口干涉别国内政，强调国际社会应坚持多边主义。发言人还表示，个别西方国家在跨大西洋奴隶贸易中扮演不光彩角色、二战期间犯下侵略罪行且不思悔改，如今打着人权幌子滥施单边制裁。",
         "source": "综合",
-        "category": "中美博弈",
+        "category": "中国外交",
         "keywords": [],
         "url": "https://english.news.cn/20261206/4854fc21b4a0471cbfa15439edafe62e/c.html",
         "priority_score": 90,
@@ -5949,7 +5943,7 @@
         "summary_en": null,
         "summary_zh": "路透社报道，美国 11 月 19 日生效的芯片出口管制新规正促使银行加大对借款人审查力度，并推迟部分贷款银团组建计划。新规要求企业在向印尼、马来西亚、新加坡、泰国和巴西出口特定先进芯片前须取得许可，部分情况下向总部位于中国的企业远程提供大规模算力的亚洲公司也须申请许可。报道称，新规已引发贷款银行对印尼新型云平台 Zankore 的质询——该公司 9 月签署最高 31 亿美元优先定期贷款，用于资助基于英伟达 GPU 的云基础设施，花旗、荷兰国际集团、法国外贸银行与新加坡大华银行等贷方正询问芯片能否合法运往印尼并用于远程供算，并评估许可被延迟、拒绝或撤销的可能，其贷款银团组建已停滞。2026 年亚太数据中心融资达 369 亿美元，同比增长 45%。",
         "source": "路透社",
-        "category": "AI·科技",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.reuters.com/technology/banks-tighten-scrutiny-asian-data-centre-loans-after-us-chip-rules-2026-12-06",
         "priority_score": 90,
@@ -5971,7 +5965,7 @@
         "summary_en": null,
         "summary_zh": "《台北时报》12 月 6 日头条报道，英伟达表示正在重新评估在台湾的部分产品出货是否符合美国法律法规，并在监管文件中披露因发现财务报告内部控制存在\"重大缺陷\"而推迟季报，缺陷包括高管未按公司行为准则与利益冲突政策申报可能引发利益冲突的关系。报道引述彭博社上月消息，两家中国企业将英伟达 Blackwell 芯片安装在上海一座与黄乐（Alice Huang）关联的数据中心，其中一台 GB300 NVL72 整柜经序列号追溯至台湾技嘉科技；技嘉称该机柜 2025 年底凭台湾出口许可发往一名马来西亚客户，全程合法。报道称，英伟达截至 10 月 25 日止三个月来自总部设在台湾的客户营收达 303 亿美元，占其总销售 1158 亿美元的四分之一以上。台湾经济部表示正研议扩大对先进芯片等高科技产品的出口管制。",
         "source": "综合",
-        "category": "AI·科技",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
         "priority_score": 90,
@@ -5993,7 +5987,7 @@
         "summary_en": null,
         "summary_zh": null,
         "source": "路透社",
-        "category": "地区局势",
+        "category": "中国外交",
         "keywords": [
           "SIPRI",
           "军工营收",
@@ -6010,7 +6004,11 @@
         "collection_method": "legacy",
         "column": "中国",
         "is_official": null,
-        "body_en": null
+        "body_en": null,
+        "urls": [
+          "https://www.straitstimes.com/asia/east-asia/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown"
+        ],
+        "repost_from": "海峡时报（转载路透社）"
       },
       {
         "id": "wf1207_20",
@@ -6018,7 +6016,7 @@
         "title": "FT 社评：美国不应把芯片管制对准盟友",
         "title_en": "America must not turn its chip controls on allies",
         "title_zh": "FT 社评：美国不应把芯片管制对准盟友",
-        "summary": "英国《金融时报》12 月 6 日发表社评，批评华盛顿在收紧对华半导体管制时把管制范围外溢到盟友身上。文章认为，美国 11 月生效的远程算力新规将新加坡、马来西亚、印尼、泰国、巴西列为高转运风险国并附加许可要求，实际上把合规成本转嫁给盟友的数据中心运营商与金融机构，已导致亚洲多个数据中心融资被冻结。社评主张，若管制对象从“中国最终用户”泛化为“任何可能触及中国的算力交易”，将损害美国与盟友的科技联盟基础，削弱管制联盟的可持续性。文章建议美方以更精确的最终用途核查替代大范围国别许可。",
+        "summary": "英国《金融时报》12 月 6 日发表社评，批评华盛顿在收紧对华半导体管制时把管制范围外溢到盟友身上。文章认为，美国 11 月 19 日生效的远程算力新规将新加坡、马来西亚、印尼、泰国、巴西列为高转运风险国并附加许可要求，实际上把合规成本转嫁给盟友的数据中心运营商与金融机构，已导致亚洲多个数据中心融资被冻结——路透社 12 月 6 日报道称，印尼新型云平台 Zankore 最高 31 亿美元的贷款银团组建已经停滞，贷方要求借款方证明已获美国许可。社评主张，若管制对象从“中国最终用户”泛化为“任何可能触及中国的算力交易”，将损害美国与盟友的科技联盟基础，削弱管制联盟的可持续性；建议以更精确的最终用途核查替代大范围国别许可。",
         "summary_en": null,
         "summary_zh": null,
         "source": "金融时报",
@@ -6050,7 +6048,7 @@
         "summary_en": null,
         "summary_zh": "中国海警局 12 月 6 日公布菲律宾海警船蓄意干扰中方海洋调查作业的现场视频。海警局新闻发言人姜略表示，12 月 5 日中国\"探索二号\"科考船在南海东沙以东海域开展海洋调查作业，其间菲海警 9701 号船不顾中方多次警告蓄意抵近，严重威胁作业安全；中国海警中建舰依据《海警法》采取喊话提醒、航路管制、水炮喷射等必要措施，操作正当合法、专业规范。同日中国驻菲律宾大使馆就美驻菲使馆涉南海错误言论表态，强烈谴责美方无视中国科考船在中方管辖海域开展调查的基本事实，指美国不是南海问题当事方却选边站队、挑拨是非，并指出美方至今未批准《联合国海洋法公约》却动辄以《公约》评判中方行为。菲律宾外交部 12 月 6 日则称已就水炮事件向中方提出外交抗议，声称事发海域属菲专属经济区。",
         "source": "综合",
-        "category": "中美博弈",
+        "category": "地区局势",
         "keywords": [],
         "url": "https://www.thepaper.cn/newsDetail_forward_34640471",
         "priority_score": 89,
@@ -6091,44 +6089,16 @@
         "body_en": null
       },
       {
-        "id": "wf1207_14",
-        "date": "2026-12-06",
-        "title": "美议员质疑卢特尼克监管失职，英伟达丑闻牵出商务部内部问责",
-        "title_en": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
-        "title_zh": "美议员质疑卢特尼克监管失职，英伟达丑闻牵出商务部内部问责",
-        "summary": "路透社 12 月 6 日报道，美国国会议员就英伟达芯片流向争议质疑商务部长霍华德·卢特尼克的监管责任，追问商务部工业与安全局在出口许可审批与最终用途核查上是否存在失职。此前有报道称卢特尼克曾对收紧对华芯片管制持保留态度，与白宫内部强硬派立场相左。此番问责发生在黄仁勋闭门作证笔录公开之后，使出口管制执行链条上的部门责任成为国会审视重点。",
-        "summary_en": null,
-        "summary_zh": null,
-        "source": "路透社",
-        "category": "AI·科技",
-        "keywords": [
-          "卢特尼克",
-          "商务部",
-          "英伟达",
-          "出口管制",
-          "国会问责"
-        ],
-        "url": "https://www.reuters.com/world/us/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "importance": "中",
-        "collectedAt": "2026-12-07 09:30:00",
-        "collection_method": "legacy",
-        "column": "美国",
-        "is_official": null,
-        "body_en": null
-      },
-      {
         "id": "wf1207_15",
         "date": "2026-12-06",
-        "title": "中国海警向南海菲律宾船只发射水炮，黄岩岛一线再度紧张",
+        "title": "南海水炮对峙：菲方提出外交抗议，中方公布现场视频并驳斥美方表态",
         "title_en": "China fires water cannon at Philippine vessel in South China Sea",
-        "title_zh": "中国海警向南海菲律宾船只发射水炮，黄岩岛一线再度紧张",
-        "summary": "路透社 12 月 6 日报道，中国海警在南海对一艘菲律宾船只发射水炮。事件发生在中菲围绕南沙群岛及黄岩岛主权与补给作业长期对峙的背景下，是近期双方海上摩擦的又一次升级。菲方通常将此类行动称为“侵略性”操作并向中方提出抗议，中方则主张相关海域属中国管辖，海警执法属依法维权。该事件与中国海警 12 月 5 日至 6 日在钓鱼岛领海驱离日本渔船形成同一时段的两线海上摩擦态势。",
+        "title_zh": "南海水炮对峙：菲方提出外交抗议，中方公布现场视频并驳斥美方表态",
+        "summary": "中国海警局 12 月 6 日公布菲律宾海警船蓄意干扰中方海洋调查作业的现场视频。海警局新闻发言人姜略表示，12 月 5 日中国“探索二号”科考船在南海东沙以东海域开展海洋调查作业，其间菲海警 9701 号船不顾中方多次警告蓄意抵近，严重威胁作业安全；中国海警中建舰依据《海警法》采取喊话提醒、航路管制、水炮喷射等必要措施，操作正当合法、专业规范。菲律宾外交部 12 月 6 日称已就此向中方提出外交抗议，菲方称事发海域属其专属经济区，中国科考船未获授权从事海洋科学研究，并称中国海警船一度逼近菲巡逻舰“马格巴努亚号”约 73 米。同日中国驻菲律宾大使馆就美驻菲使馆涉南海言论表态，指美国不是南海问题当事方却选边站队、挑拨是非，并指出美方至今未批准《联合国海洋法公约》却动辄以《公约》评判中方行为。",
         "summary_en": null,
         "summary_zh": null,
-        "source": "路透社",
-        "category": "中欧与盟友",
+        "source": "综合",
+        "category": "地区局势",
         "keywords": [
           "南海",
           "菲律宾",
@@ -6137,14 +6107,28 @@
           "海上摩擦"
         ],
         "url": "https://www.reuters.com/world/asia-pacific/china-fires-water-cannon-philippine-vessel-south-china-sea-2026-12-06",
-        "priority_score": 88,
+        "priority_score": 89,
         "is_summit_level": false,
         "importance": "中",
         "collectedAt": "2026-12-07 09:30:00",
         "collection_method": "legacy",
         "column": "中国",
         "is_official": null,
-        "body_en": null
+        "body_en": null,
+        "urls": [
+          "https://www.reuters.com/world/asia-pacific/china-fires-water-cannon-philippine-vessel-south-china-sea-2026-12-06",
+          "https://www.thepaper.cn/newsDetail_forward_34640471"
+        ],
+        "items": [
+          {
+            "media": "路透社",
+            "title": "China fires water cannon at Philippine vessel in South China Sea"
+          },
+          {
+            "media": "综合",
+            "title": "中国海警公布菲蓄意干扰海洋调查视频"
+          }
+        ]
       },
       {
         "id": "wf1207a_06",
@@ -6156,7 +6140,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 5 日报道，随着自主导航与无人系统技术推进，中国正探索三体船（trimaran，三船体舰艇）的多种军事用途。卫星图像显示一艘新型三体船。分析人士指出，相较传统单体船，三体船中央船体细长、两侧各有一个较小的稳定浮体，高速航行阻力更低、甲板空间更大，可搭载更多武器与传感器，但内部空间较小。中国的地理条件与试验意愿可能使其倾向选择成本相对低廉、可执行多种任务并可大批量建造的多任务平台。文章称，这一技术路线正在重新定义军舰如何设计、配备人员与武器。",
         "source": "南华早报",
-        "category": "其他",
+        "category": "地区局势",
         "keywords": [],
         "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
         "priority_score": 88,
@@ -6171,52 +6155,43 @@
       {
         "id": "wf1207a_30",
         "date": "2026-12-06",
-        "title": "BBC：黄仁勋的参议院质询，或许只是大科技公司面临审查的序幕",
+        "title": "英伟达风波延烧：黄仁勋将面对更多国会质询，司法部称暂无犯罪证据",
         "title_en": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-        "title_zh": "BBC：黄仁勋的参议院质询，或许只是大科技公司面临审查的序幕",
-        "summary": "BBC 12 月 6 日发表分析，认为英伟达 CEO 黄仁勋在参议院银行委员会的公开听证只是大科技公司面临更严格国会审查的开端。分析指出，议员们对黄仁勋关于芯片如何流入中国、与黄乐（Alice Huang）关系的回答不以为意，跨党派的不满情绪正在升温；12 月 10 日他还将出席众议院情报委员会机密听证。报道认为，这一风波叠加 AI 变现疑虑与出口管制立法推进，将令科技巨头在华盛顿的处境更加艰难。",
+        "title_zh": "英伟达风波延烧：黄仁勋将面对更多国会质询，司法部称暂无犯罪证据",
+        "summary": "BBC 12 月 6 日发表分析，认为英伟达 CEO 黄仁勋在参议院银行委员会的公开听证只是大科技公司面临更严格国会审查的开端；议员们对其关于芯片如何流入中国、与黄乐（Alice Huang）关系的回答不以为意，跨党派不满正在升温，12 月 10 日他还将出席众议院情报委员会机密听证。彭博社同日报道，随着丑闻发酵，黄仁勋将面对更多国会质询，围绕最先进芯片是否经第三地流入中国、客户尽职调查是否充分的追问成为华盛顿审查焦点。与之形成对照的是，美国司法部长布兰奇 12 月 6 日表示，司法部没有证据表明英伟达或其 CEO 实施了犯罪，并称对英伟达的调查“是因为他们是谁”——显示行政与立法部门在处置上存在明显温差。",
         "summary_en": null,
         "summary_zh": "BBC 12 月 6 日发表分析，认为英伟达 CEO 黄仁勋在参议院银行委员会的公开听证只是大科技公司面临更严格国会审查的开端。分析指出，议员们对黄仁勋关于芯片如何流入中国、与黄乐（Alice Huang）关系的回答不以为意，跨党派的不满情绪正在升温；12 月 10 日他还将出席众议院情报委员会机密听证。报道认为，这一风波叠加 AI 变现疑虑与出口管制立法推进，将令科技巨头在华盛顿的处境更加艰难。",
-        "source": "BBC",
+        "source": "综合",
         "category": "中美博弈",
         "keywords": [],
         "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-        "priority_score": 88,
+        "priority_score": 91,
         "is_summit_level": false,
         "importance": "中",
         "collectedAt": "2026-12-07 09:30:00",
         "collection_method": "legacy",
         "column": "美国",
         "is_official": null,
-        "body_en": null
-      },
-      {
-        "id": "wf1207_16",
-        "date": "2026-12-06",
-        "title": "中国海警驱离进入钓鱼岛领海的日本渔船“鹤丸”号",
-        "title_en": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua",
-        "title_zh": "中国海警驱离进入钓鱼岛领海的日本渔船“鹤丸”号",
-        "summary": "中国海警局新闻发言人姜略 12 月 6 日表示，12 月 5 日至 6 日，日本渔船“鹤丸”号非法进入中国钓鱼岛领海，中国海警舰艇依法对其采取必要管控措施并警告驱离。姜略强调，钓鱼岛及其附属岛屿是中国固有领土，敦促日方立即停止在该海域的一切侵权挑衅行径，中国海警将持续在钓鱼岛及其附属岛屿领海内开展维权执法，维护国家主权和海洋权益。国防部网站同步发布了中英文版本。这是近期中日围绕钓鱼岛海域摩擦的最新一起，与高市早苗政府上台后中日关系持续低温相互叠加。",
-        "summary_en": null,
-        "summary_zh": null,
-        "source": "路透社",
-        "category": "中欧与盟友",
-        "keywords": [
-          "钓鱼岛",
-          "中国海警",
-          "日本渔船",
-          "鹤丸号",
-          "中日关系"
+        "body_en": null,
+        "urls": [
+          "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+          "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia",
+          "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions"
         ],
-        "url": "https://www.reuters.com/world/asia-pacific/china-coast-guard-expels-japanese-fishing-boat-disputed-waters-says-xinhua-2026-12-06",
-        "priority_score": 87,
-        "is_summit_level": false,
-        "importance": "中",
-        "collectedAt": "2026-12-07 09:30:00",
-        "collection_method": "legacy",
-        "column": "中国",
-        "is_official": null,
-        "body_en": null
+        "items": [
+          {
+            "media": "BBC",
+            "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming"
+          },
+          {
+            "media": "彭博社",
+            "title": "Nvidia’s Huang to Confront More Questions"
+          },
+          {
+            "media": "彭博社",
+            "title": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime"
+          }
+        ]
       },
       {
         "id": "wf1207_17",
@@ -6284,7 +6259,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 6 日报道，在马尼拉国家人类学博物馆，一块用棕榈叶纤维编织的席子上织着\"美菲 1945 年胜利\"字样，说明标签称其纪念\"美国人解放菲律宾\"。文章以此切入分析：植根于复杂历史，菲律宾与美国的同盟关系在南海争端升级背景下更显紧迫，而马尼拉同时被特朗普政府的贸易与安全议程与中国的经济引力两头拉扯。报道认为，马尼拉正试图在\"旧盟友\"与\"新条款\"之间重新校准，包括对美关税安排、军事基地使用以及与中国在南海的对峙成本。",
         "source": "南华早报",
-        "category": "中美博弈",
+        "category": "地区局势",
         "keywords": [],
         "url": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
         "priority_score": 87,
@@ -6390,7 +6365,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 5 日报道，中国国家航天局（CNSA）通报，天问二号探测器已从地球准卫星小行星 2016 HO3 采集到首批样本。探测器于 12 月 5 日短暂着陆小行星表面完成采样，这是中国深空探测的一项里程碑，标志其加入美国与日本之列，成为能够带回原始太空岩石的国家——这些岩石被认为保存着太阳系早期形成的线索。探测器将继续采样与观测，随后于 2027 年 4 月启程返回地球。",
         "source": "南华早报",
-        "category": "中国外交",
+        "category": "AI·科技",
         "keywords": [],
         "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3",
         "priority_score": 86,
@@ -6412,7 +6387,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 7 日上海报道，在特斯拉与 SpaceX 潜在合并、马斯克整合其商业帝国的背景下，关于特斯拉上海超级工厂前途的猜测再度升温。行业官员与分析师认为，马斯克关闭或出售该工厂的可能性很小，因其在生产中地位关键；种种迹象显示，特斯拉仍在推进中国业务，等待完全自动驾驶（FSD）导航软件正式推送。浙江一家汽车电路板工厂负责人钱康（音）表示，\"如果特斯拉处置上海工厂，将失去约一半的全球产量，出售看起来并非迫近之事\"。报道并提到，上海工厂 10 月在华交付量同比大幅下滑。",
         "source": "南华早报",
-        "category": "全球多边",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
         "priority_score": 86,
@@ -6434,7 +6409,7 @@
         "summary_en": null,
         "summary_zh": "白宫 12 月 5 日发布消息，总统特朗普与商界及科技界领袖共同出席台积电（TSMC）亚利桑那州大规模扩建项目动工仪式。白宫称该笔 3650 亿美元投资是美国史上最大规模的外国直接投资，全部建成后厂区将包含多座晶圆厂与先进封装设施，创造超过 10 万个直接就业岗位，其中建筑业岗位 4.3 万个、新增技师与工程师 1.8 万个。白宫强调，美国虽发明了半导体技术，却因多年产业外移与政策软弱几乎丧失本土制造能力，本届政府正把这一关键产业迁回本土，以确保在智能手机、计算机、医疗器械、国防武器与超级智能（SI）等领域的芯片供应安全。",
         "source": "白宫",
-        "category": "AI·科技",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
         "priority_score": 86,
@@ -6512,7 +6487,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 5 日报道，台湾金门县长当选人陈玉珍在当选后仅两天即前往北京会见大陆官员，提出一份经济诉求清单。这位国民党籍民代当选县长，是国民党在此次选举中少有的亮点。她提出的主张包括增加大陆游客赴金门旅游、为金门制造商品争取免税待遇。报道称，当多数台湾政治人物还在处理选举结果与感谢选民时，陈玉珍已在北京握手洽谈。",
         "source": "南华早报",
-        "category": "中国外交",
+        "category": "地区局势",
         "keywords": [],
         "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing",
         "priority_score": 85,
@@ -6556,7 +6531,7 @@
         "summary_en": null,
         "summary_zh": "彭博社报道，海外交易员正越来越多地采取保护措施，以防范人民币兑美元进一步下跌，反映出市场对美国加息预期升温以及中国试图放缓人民币升值的判断。报道称，离岸人民币近月走强后，期权与远期市场对冲成本上升，交易员担忧涨势已接近阶段性顶部。中国 12 月 7 日人民币兑美元中间价报 6.7073，较上一交易日调贬 23 个基点。",
         "source": "彭博社",
-        "category": "其他",
+        "category": "中美博弈",
         "keywords": [],
         "url": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
         "priority_score": 85,
@@ -6662,7 +6637,7 @@
         "summary_en": null,
         "summary_zh": "彭博社 12 月 7 日报道，日本存储芯片厂商铠侠（Kioxia）宣布将回购最多约 2.2 万亿日元（约 137 亿美元）股份，以抵消计划在美上市可能带来的股权稀释，消息公布后股价一度上涨 12%。报道称，回购规模最多相当于公司股份的 25%，与最高 100 亿美元的潜在 ADS 发行同步推进。铠侠股价自 6 月高点已下跌逾七成。此次回购发生在存储芯片价格波动、AI 服务器需求重塑 NAND 供需格局之际。",
         "source": "彭博社",
-        "category": "全球多边",
+        "category": "AI·科技",
         "keywords": [],
         "url": "https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans",
         "priority_score": 84,
@@ -6684,7 +6659,7 @@
         "summary_en": null,
         "summary_zh": "彭博社报道，马来西亚林吉特面临跌破一年低点的风险，原因是美国关税威胁、更严格的芯片管制以及市场对美联储加息的押注共同压制人气。报道称，美国 11 月 19 日生效的新规将马来西亚列入高风险国家名单，向该国出口特定先进芯片须申请许可，同时要求数据中心核实客户与最终用户，令当地数据中心与 AI 基础设施投资前景承压。",
         "source": "彭博社",
-        "category": "AI·科技",
+        "category": "全球多边",
         "keywords": [],
         "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
         "priority_score": 83,
@@ -6721,34 +6696,6 @@
         "collectedAt": "2026-12-07 09:30:00",
         "collection_method": "legacy",
         "column": "欧洲",
-        "is_official": null,
-        "body_en": null
-      },
-      {
-        "id": "wf1207_27",
-        "date": "2026-12-06",
-        "title": "中情局局长：普京至少到冬末才会考虑乌克兰和平协议",
-        "title_en": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-        "title_zh": "中情局局长：普京至少到冬末才会考虑乌克兰和平协议",
-        "summary": "美国中央情报局局长约翰·拉特克利夫 12 月 5 日在加州西米谷里根国防论坛上表示，俄罗斯总统普京至少要到明年春天才可能考虑以外交方式结束乌克兰战争。拉特克利夫称，克里姆林宫准备打穿整个冬季，而乌克兰在坚守阵地；但随着更多俄罗斯人看到乌方远程打击命中莫斯科与圣彼得堡的目标，普京可能被迫回到谈判桌。他引述普京的说法称“这个冬天乌克兰将倒下”，并认为若未实现，“即便他也将不得不考虑现在不愿考虑的外交选项”。",
-        "summary_en": null,
-        "summary_zh": null,
-        "source": "卫报",
-        "category": "地区局势",
-        "keywords": [
-          "拉特克利夫",
-          "普京",
-          "乌克兰",
-          "和平谈判",
-          "中情局"
-        ],
-        "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-        "priority_score": 82,
-        "is_summit_level": false,
-        "importance": "中",
-        "collectedAt": "2026-12-07 09:30:00",
-        "collection_method": "legacy",
-        "column": "地区热点",
         "is_official": null,
         "body_en": null
       },
@@ -6790,7 +6737,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 7 日报道，一种来自沙漠地衣的基因正帮助小麦、水稻和玉米抵御干旱。该地衣可耐受戈壁沙漠酷热、南极荒原以及低至零下 196 摄氏度的低温。毛虎德教授团队在 11 月 25 日发表于《自然》期刊的论文中指出，\"该地衣真菌基因在缺水条件下使 5 个小麦品种的小区产量提高 19.4% 至 32.8%，在温室与多田块环境中使水稻、玉米单株产量提高 19.7% 至 42.4%\"。团队已成功将该耐逆基因导入小麦、水稻与玉米。在全球粮食收成面临威胁、人口逼近 100 亿的背景下，这一成果具有潜在意义。",
         "source": "南华早报",
-        "category": "其他",
+        "category": "AI·科技",
         "keywords": [],
         "url": "https://www.scmp.com/news/china/science/article/3376642/diehard-desert-lichen-gene-boosts-wheat-yield-one-third-western-china-trial",
         "priority_score": 82,
@@ -6883,14 +6830,14 @@
       {
         "id": "wf1207a_11",
         "date": "2026-12-05",
-        "title": "卫报：浙江高速隧道货车起火致 26 人死亡",
+        "title": "福建高速隧道货车起火致 26 人死亡",
         "title_en": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-        "title_zh": "卫报：浙江高速隧道货车起火致 26 人死亡",
-        "summary": "《卫报》12 月 5 日报道，据中国官方媒体消息，福建一条高速公路隧道内一辆货车起火，造成 26 人死亡。南华早报同一事件报道称，事故另造成多人受伤，救援人员在充满浓烟的隧道内搜救。当地应急管理部门已就起火原因展开调查。这是近期中国公路运输领域伤亡较为严重的单起事故之一。",
+        "title_zh": "福建高速隧道货车起火致 26 人死亡",
+        "summary": "《卫报》与 BBC 12 月 5 日均报道，据中国官方媒体消息，福建一条高速公路隧道内一辆货车起火，造成 26 人死亡。报道称事故另造成多人受伤，浓烟导致隧道内能见度骤降、救援工作一度受阻，伤者已送医救治。当地应急管理部门已就起火原因展开调查，这是近期中国公路运输领域伤亡较为严重的单起事故之一。",
         "summary_en": null,
         "summary_zh": "《卫报》12 月 5 日报道，据中国官方媒体消息，福建一条高速公路隧道内一辆货车起火，造成 26 人死亡。南华早报同一事件报道称，事故另造成多人受伤，救援人员在充满浓烟的隧道内搜救。当地应急管理部门已就起火原因展开调查。这是近期中国公路运输领域伤亡较为严重的单起事故之一。",
-        "source": "卫报",
-        "category": "其他",
+        "source": "综合",
+        "category": "地区局势",
         "keywords": [],
         "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
         "priority_score": 80,
@@ -6900,7 +6847,21 @@
         "collection_method": "legacy",
         "column": "其他",
         "is_official": null,
-        "body_en": null
+        "body_en": null,
+        "urls": [
+          "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+        ],
+        "items": [
+          {
+            "media": "卫报",
+            "title": "Twenty-six killed in China after truck catches fire in expressway tunnel"
+          },
+          {
+            "media": "BBC",
+            "title": "Highway tunnel fire in China kills 26, state media reports"
+          }
+        ]
       },
       {
         "id": "wf1207a_16",
@@ -6912,7 +6873,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 6 日报道，渣打银行香港分行因升级网络安全系统，暂停部分网上银行服务。此前一周，香港多家机构遭受 AI 驱动的网络攻击，约 300 家机构向有关部门申请安全扫描。渣打表示服务暂停属预防性措施，正与监管机构保持沟通。彭博社同日报道称，渣打因安全加固出现大规模服务中断。",
         "source": "南华早报",
-        "category": "中国外交",
+        "category": "AI·科技",
         "keywords": [],
         "url": "https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity",
         "priority_score": 80,
@@ -6934,7 +6895,7 @@
         "summary_en": null,
         "summary_zh": "BBC 12 月 5 日报道，据中国官方媒体报道，一条高速公路隧道内发生火灾，造成 26 人死亡。报道援引当地应急部门消息，事故系货车起火引发，浓烟导致隧道内能见度骤降，救援工作一度受阻。中国官方媒体称，伤者已送医救治，事故原因正在调查。",
         "source": "BBC",
-        "category": "其他",
+        "category": "地区局势",
         "keywords": [],
         "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
         "priority_score": 79,
@@ -6984,7 +6945,7 @@
         "summary_en": null,
         "summary_zh": "南华早报 12 月 7 日报道，香港黄金交易所将放宽会员资格，允许内地及海外企业以附属会员身份加入。报道称，此举旨在扩大香港作为区域黄金交易与定价中心的参与者基础，配合香港建设国际黄金枢纽的政策方向，也为内地机构参与国际黄金市场提供合规通道。",
         "source": "南华早报",
-        "category": "中国外交",
+        "category": "中欧与盟友",
         "keywords": [],
         "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377010/hong-kong-gold-exchange-admit-chinese-overseas-firms-associate-members",
         "priority_score": 78,
