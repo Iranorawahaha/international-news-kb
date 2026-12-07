@@ -104,28 +104,69 @@ CATEGORY_MAPPING = {
     "美国内政": "其他",
 }
 
-# 来源字段值映射（基于飞书表实际选项）
-# 飞书表可用：路透社、BBC、南华早报、卫报、CNN、纽约时报、半岛电视台、华盛顿邮报、美联社、人民网、外交部、环球网、国际在线、其他
+# 来源字段值映射（基于飞书表实际选项，2026-12-07 校准）
+# 飞书表 32 个选项：路透社/BBC/南华早报/卫报/CNN/纽约时报/华尔街日报/半岛电视台/Politico/华盛顿邮报/美联社/
+#   人民网/外交部/环球网/国际在线/其他/白宫/美国国务院/美国国防部(war.gov)/美国财政部/美国商务部/USTR/
+#   新华网/Asia Times/The Information/华盛顿审查者报/韩国中央日报/金融时报/NSA/FBI/CISA/
+#   Export Compliance Daily/彭博社/科学美国人
 SOURCE_MAPPING = {
     "路透社": "路透社",
+    "Reuters": "路透社",
     "BBC News": "BBC",
     "BBC": "BBC",
     "南华早报": "南华早报",
+    "SCMP": "南华早报",
     "卫报": "卫报",
+    "The Guardian": "卫报",
     "CNN": "CNN",
     "纽约时报": "纽约时报",
+    "华尔街日报": "华尔街日报",
     "半岛电视台": "半岛电视台",
+    "Politico": "Politico",
+    "PoliticoEU": "Politico",       # 欧洲版归入 Politico 选项
     "华盛顿邮报": "华盛顿邮报",
     "美联社": "美联社",
+    "彭博社": "彭博社",
+    "Bloomberg": "彭博社",
+    "金融时报": "金融时报",
+    "FT": "金融时报",                # 缩写归一
+    "白宫": "白宫",
+    "美国国务院": "美国国务院",
+    "美国国防部(war.gov)": "美国国防部(war.gov)",
+    "美国财政部": "美国财政部",
+    "美国商务部": "美国商务部",
+    "USTR": "USTR",
+    "The Information": "The Information",
+    "Asia Times": "Asia Times",
     "人民网": "人民网",
     "人民网-国际": "人民网",
     "外交部": "外交部",
     "中国外交部": "外交部",
     "环球网": "环球网",
     "国际在线": "国际在线",
-    "新华网": "其他",
+    "新华网": "新华网",
     "中国日报网": "其他",
-    "韩国中央日报": "其他",
+    "韩国中央日报": "韩国中央日报",
+    # 多源综合条（urls 合并自多家媒体）无单一来源 → 归入「其他」，避免 800030005 not_found
+    "综合": "其他",
+}
+
+# 飞书单选字段合法值集合（与上表选项一致；新增选项时须同步）
+VALID_SOURCES = {
+    "路透社", "BBC", "南华早报", "卫报", "CNN", "纽约时报", "华尔街日报", "半岛电视台",
+    "Politico", "华盛顿邮报", "美联社", "人民网", "外交部", "环球网", "国际在线", "其他",
+    "白宫", "美国国务院", "美国国防部(war.gov)", "美国财政部", "美国商务部", "USTR",
+    "新华网", "Asia Times", "The Information", "华盛顿审查者报", "韩国中央日报",
+    "金融时报", "NSA/FBI/CISA", "Export Compliance Daily", "彭博社", "科学美国人",
+}
+
+VALID_CATEGORIES = {
+    "中美关系", "地缘政治", "全球经济", "科技竞争", "安全冲突", "地区动态",
+    "中东局势", "其他", "移民危机", "自然灾害", "美国政治", "社会", "文化",
+    "环保", "经济金融", "安全", "科技", "俄乌冲突", "亚洲", "欧洲", "中国社会",
+    "军事国防", "台海局势", "媒体自由", "科技主权", "美国", "国际政治", "外交",
+    "经贸制裁", "经贸", "军事", "国际", "军事安全", "地区热点", "AI科技",
+    "国防安全", "外交资讯", "欧洲安全", "科技产业", "英国政治", "中国", "中东", "台海",
 }
 
 
@@ -185,7 +226,8 @@ def convert_article_to_record(article, archived_date=None):
     
     # 标题
     record["英文标题"] = article.get('title_en', '') or ''
-    record["中文标题"] = article.get('title', '') or ''
+    # 中文标题优先取 title_zh（综合条/部分外媒稿的 title 是英文原文，直接取会写进英文字符串）
+    record["中文标题"] = (article.get('title_zh') or article.get('title') or '').strip()
     
     # 摘要（截断到合理长度）
     summary = article.get('summary', '') or ''
@@ -194,10 +236,15 @@ def convert_article_to_record(article, archived_date=None):
     # 来源（应用映射确保值在选项列表中）
     source_raw = article.get('source', '') or '其他'
     record["来源"] = SOURCE_MAPPING.get(source_raw, source_raw)
+    # 兜底：未知来源统一落「其他」，防止单个非法值导致整批 200 条 800030005 全失败
+    if record["来源"] not in VALID_SOURCES:
+        record["来源"] = "其他"
 
     # 分类（应用映射确保值在选项列表中）
     category_raw = article.get('category', '') or '其他'
     record["分类"] = CATEGORY_MAPPING.get(category_raw, category_raw)
+    if record["分类"] not in VALID_CATEGORIES:
+        record["分类"] = "其他"
     
     # 关键词（转为字符串）
     keywords = article.get('keywords', [])
@@ -347,8 +394,14 @@ def deduplicate_articles(articles, existing_keys):
     dup_titles = []
 
     for art in articles:
-        title_key = (art.get('title', '') or '')[:30].strip()
-        source_key = (art.get('source', '') or '').strip()
+        _t = art.get('title_zh') or art.get('title') or ''
+        title_key = _t[:30].strip()
+        # ⚠️ 必须用「映射后」的来源值构造键，与飞书表中实际存储值一致；
+        # 直接用原始 source（如「综合」「FT」）会导致键永远对不上 → 重复判断失效 → 每次重跑都重复写入
+        source_key = (SOURCE_MAPPING.get((art.get('source', '') or '').strip(), '') or
+                      (art.get('source', '') or '').strip()).strip()
+        if source_key not in VALID_SOURCES:
+            source_key = "其他"
         unique_key = (title_key, source_key)
 
         if unique_key in existing_keys:
@@ -411,44 +464,58 @@ def sync_to_feishu(articles, dry_run=False):
             print(f"   ... 还有 {len(records)-3} 条")
         return len(records)
     
-    # 写入临时JSON文件到项目data目录（必须使用相对路径）
+    # ⭐ 飞书 base +record-batch-create 单次上限 200 条（API 800010701），必须分片提交
+    BATCH_SIZE = 200
+    chunks = [records[i:i + BATCH_SIZE] for i in range(0, len(records), BATCH_SIZE)]
+    if len(chunks) > 1:
+        print(f"\n  📦 共 {len(records)} 条，按飞书单批上限 {BATCH_SIZE} 条拆分为 {len(chunks)} 批提交")
+
     temp_file = os.path.join(PROJECT_DIR, 'data', 'tmp_sync.json')
-    with open(temp_file, 'w', encoding='utf-8') as f:
-        json.dump({"create_records": records}, f, ensure_ascii=False)
+    total_created = 0
+    failed_batches = 0
 
     try:
-        # 调用 lark-cli 批量创建记录（使用 @ 前缀 + 相对路径）
-        cmd = [
-            'lark-cli', 'base', '+record-batch-create',
-            '--base-token', FEISHU_BASE_TOKEN,
-            '--table-id', FEISHU_TABLE_ID,
-            '--json', '@./data/tmp_sync.json',  # 必须是相对路径
-            '--as', 'user'
-        ]
-        
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
-        
-        # 清理临时文件
-        os.unlink(temp_file)
-        
-        if result.returncode == 0:
-            output = json.loads(result.stdout) if result.stdout.startswith('{') else {}
-            created_count = output.get('data', {}).get('created_count', len(records))
-            print(f"  ✅ 成功同步 {created_count} 条记录到飞书")
-            return created_count
-        else:
-            print(f"  ❌ 同步失败:")
-            print(f"     stdout: {result.stdout[:500]}")
-            print(f"     stderr: {result.stderr[:500]}")
-            return 0
-            
+        for idx, chunk in enumerate(chunks, 1):
+            with open(temp_file, 'w', encoding='utf-8') as f:
+                json.dump({"create_records": chunk}, f, ensure_ascii=False)
+
+            # 调用 lark-cli 批量创建记录（使用 @ 前缀 + 相对路径）
+            cmd = [
+                'lark-cli', 'base', '+record-batch-create',
+                '--base-token', FEISHU_BASE_TOKEN,
+                '--table-id', FEISHU_TABLE_ID,
+                '--json', '@./data/tmp_sync.json',  # 必须是相对路径
+                '--as', 'user'
+            ]
+
+            result = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+
+            if result.returncode == 0:
+                output = json.loads(result.stdout) if result.stdout.startswith('{') else {}
+                created_count = output.get('data', {}).get('created_count', len(chunk))
+                total_created += created_count
+                if len(chunks) > 1:
+                    print(f"  ✅ 第 {idx}/{len(chunks)} 批：{created_count} 条")
+                else:
+                    print(f"  ✅ 成功同步 {created_count} 条记录到飞书")
+            else:
+                failed_batches += 1
+                print(f"  ❌ 第 {idx}/{len(chunks)} 批失败（{len(chunk)} 条）:")
+                print(f"     stdout: {result.stdout[:400]}")
+                print(f"     stderr: {result.stderr[:400]}")
+
+        if len(chunks) > 1 or failed_batches:
+            print(f"\n  📊 合计写入 {total_created}/{len(records)} 条"
+                  f"{f'，失败 {failed_batches} 批' if failed_batches else ''}")
+        return total_created
+
     except Exception as e:
         print(f"  ❌ 同步异常: {e}")
     finally:
         # 清理临时文件
         if os.path.exists(temp_file):
             os.unlink(temp_file)
-    return 0
+    return total_created
 
 
 def main():
