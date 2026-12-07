@@ -7695,5 +7695,31 @@
     "priority_score": 84,
     "keywords": [],
     "collectedAt": "2026-12-05 09:30:00"
+  },
+  {
+    "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+    "title_en": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+    "title_zh": "美国常驻联合国代表沃尔兹与司法部长布兰奇上周末电视节目为特朗普政绩辩护",
+    "summary": "白宫 12 月 6 日发布：美国常驻联合国代表迈克·沃尔兹与司法部长托德·布兰奇当日分别接受周日政治谈话节目采访，围绕移民执法、治安与对外政策等议题为特朗普政府任内成绩作辩护，并将近期政策成果归因于总统本人推动。",
+    "summary_en": "This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump’s historic record straight to the American people on the",
+    "summary_zh": "白宫 12 月 6 日发布：美国常驻联合国代表迈克·沃尔兹与司法部长托德·布兰奇当日分别接受周日政治谈话节目采访，围绕移民执法、治安与对外政策等议题为特朗普政府任内成绩作辩护，并将近期政策成果归因于总统本人推动。",
+    "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+    "date": "2026-12-06",
+    "source": "白宫",
+    "category": "美国内政",
+    "column": "美国",
+    "priority_score": 72,
+    "is_summit_level": true,
+    "importance": "⭐元首级",
+    "keywords": [
+      "白宫",
+      "沃尔兹",
+      "布兰奇",
+      "周日节目",
+      "特朗普政绩"
+    ],
+    "is_official": true,
+    "collectedAt": "2026-12-07 09:30:00",
+    "collection_method": "us_official"
   }
 ]
