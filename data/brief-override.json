@@ -1,34 +1,27 @@
 {
  "date": "2026-12-07",
  "skip_diplo": true,
- "coverage_note": "本期为 12 月 6 日至 7 日合刊（12 月 6 日休刊）",
+ "coverage_note": "本期为 12 月 6 日至 7 日合刊（12 月 6 日休刊）· 本版为当日终版，按看板定稿数据重编",
  "intl_include": [
-  "https://www.reuters.com/world/asia-pacific/china-coast-guard-expels-japanese-fishing-boat-disputed-waters-says-xinhua-2026-12-06",
-  "https://www.reuters.com/world/asia-pacific/north-korea-says-china-summit-concludes-most-significant-year-bilateral-ties-2026-12-06",
   "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9",
-  "https://www.scmp.com/news/china/military/article/3377033/china-unveils-drone-terminator-machine-shotgun-eve-zhuhai-air-show",
   "https://www.scmp.com/news/china/diplomacy/article/3377012/china-hands-over-military-facility-fiji-after-australia-defence-pact-takes-effect",
-  "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
-  "https://www.reuters.com/world/us/us-senate-democratic-leader-chuck-schumer-retire-2028-2026-12-06",
-  "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council"
+  "https://www.scmp.com/news/china/military/article/3377033/china-unveils-drone-terminator-machine-shotgun-eve-zhuhai-air-show",
+  "https://www.reuters.com/world/asia-pacific/north-korea-says-china-summit-concludes-most-significant-year-bilateral-ties-2026-12-06",
+  "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected"
  ],
  "intl_exclude_urls": [
-  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
-  "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
-  "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-  "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-  "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
-  "https://www.bbc.com/news/articles/india-chipmaking-ambitions",
-  "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-  "https://www.aljazeera.com/news/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries",
-  "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-  "https://www.reuters.com/world/us/us-defense-chief-presses-massive-pentagon-spending-boost-2026-12-06",
   "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
   "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
   "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
   "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-  "https://www.reuters.com/world/us/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
-  "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html"
+  "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
+  "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+  "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+  "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+  "https://finwire.io/news/stock-markets-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
+  "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+  "https://english.news.cn/20261206/4854fc21b4a0471cbfa15439edafe62e/c.html",
+  "https://www.thepaper.cn/newsDetail_forward_34640471"
  ],
  "intl_custom": [
   {
@@ -54,7 +47,7 @@
    "summary": "中国天基武器试验自路透社 12 月 4 日独家披露后持续发酵。路透引述四名知情人士称，中方今年 10 月下旬在距地面约 200 公里的近地轨道上，由卫星发射弹体尝试拦截一枚自地面发射的导弹；五角大楼一名官员随后向《纽约时报》证实美方知悉此事，纽时 12 月 5 日报道将其定性为北京正在构建威胁美国国家安全利益的能力，并联系美国“金穹”天基拦截计划讨论太空军事化走向。12 月 6 日，美军印太司令部司令塞缪尔·帕帕罗在加利福尼亚州西米谷里根国防论坛上首次公开表态，称对中国“从太空使用武器”的“胆大妄为”感到意外，指中方试图“掩盖”此次行动，并称中国不断增长的空间战能力构成华盛顿必须应对的新军事挑战。中国国防部与驻美使馆此前未回应置评。（综合南华早报、纽约时报）"
   },
   {
-   "title": "综合：美司法部长称英伟达与黄仁勋「无犯罪证据」，国会转追商务部监管责任",
+   "title": "综合：英伟达调查行政立法两线并行——司法部称无犯罪证据，国会转追商务部监管责任",
    "title_en": "US attorney general says no evidence Nvidia or Huang committed crimes as Congress turns to Commerce oversight",
    "category": "中美博弈",
    "source": "综合",
@@ -62,7 +55,8 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
     "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-    "https://www.reuters.com/world/us/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
+    "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
+    "https://www.bbc.co.uk/news/articles/cmlywz07290po",
     "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html"
    ],
    "items": [
@@ -76,47 +70,47 @@
     },
     {
      "media": "路透社 · 商务部问责",
-     "title": "美议员质疑卢特尼克监管失职，英伟达丑闻牵出商务部内部问责"
+     "title": "美两党议员质疑卢特尼克出口管制监管失职，或推动移交商务部权限"
+    },
+    {
+     "media": "英国广播公司 · 趋势判断",
+     "title": "BBC：参院质询只是预演，大型科技公司面临更严国会审查"
     },
     {
      "media": "纽约时报 · 解释性报道",
      "title": "纽时：英伟达芯片案延伸追问——中国公民是否须向党“全部交代”"
     }
    ],
-   "summary": "英伟达芯片流向争议在 12 月 6 日出现行政与立法两个方向的并行进展。行政一侧，美国司法部长托德·布兰奇明确表示，司法部没有证据表明英伟达或其首席执行官黄仁勋实施了犯罪，并称美方对英伟达展开调查“是因为他们是谁”，被外界解读为调查动因更多来自企业在 AI 芯片领域的垄断性地位与对华销售争议，而非具体违法事实。立法一侧的追问并未停止：彭博社报道黄仁勋自争议爆发以来一直试图控制危机，但随着丑闻发酵将面对更多国会质询；路透社报道国会议员转而质疑商务部长卢特尼克的监管责任，追问工业与安全局在出口许可审批与最终用途核查上是否存在失职，使问责焦点从企业延伸到出口管制执行链条。《纽约时报》则从案件中涉及的中国籍人士配合调查问题切入，讨论跨境司法协助与个人义务的边界。上述进展均发生在黄仁勋 12 月 1 日出席众议院外交事务委员会闭门作证、众院随后公布 253 页笔录之后。（综合彭博社、路透社、纽约时报）"
-  }
- ],
- "dom_exclude_urls": [
-  "https://www.zaobao.com/news/china/story20261206-10113097",
-  "https://www.zaobao.com/news/china/story20261206-10112617"
- ],
- "dom_custom": [
-  {
-   "title": "公安部原党委委员、副部长孟庆丰接受审查调查，曾参与“猎狐”境外追逃",
-   "category": "人事任免",
-   "source": "人民网/新华社",
-   "urls": [
-    "http://society.people.com.cn/n1/2026/1206/c1008-40846553.html"
-   ],
-   "summary": "据中央纪委国家监委网站 12 月 6 日通报，公安部原党委委员、副部长孟庆丰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查，新华社同日播发该消息，人民网 12 月 6 日 16 时 14 分转载。据公开报道，孟庆丰退休已逾六年半，任内曾负责“猎狐”境外追逃追赃专项行动。此次通报是近期公安系统又一名被查的原副部级领导干部。"
+   "summary": "英伟达芯片流向争议在 12 月 6 日呈现行政与立法两个方向的并行进展。行政一侧，美国司法部长托德·布兰奇明确表示，司法部没有证据表明英伟达或其首席执行官黄仁勋实施了犯罪，并称美方对英伟达展开调查“是因为他们是谁”，被外界解读为调查动因更多来自企业在 AI 芯片领域的垄断性地位与对华销售争议，而非具体违法事实。立法一侧的追问并未停止：彭博社报道黄仁勋自争议爆发以来一直试图控制危机，但随着丑闻发酵将面对更多国会质询；路透社报道两党议员转而质疑商务部长卢特尼克的监管责任，追问工业与安全局在出口许可审批与最终用途核查上是否存在失职，甚至提出将部分权限移交其他部门，使问责焦点从企业延伸到出口管制执行链条。BBC 同日分析认为，黄仁勋在参议院银行委员会的公开听证只是预演，议员们对其关于芯片如何流入中国、与黄乐（Alice Huang）关系的回答并不满意，跨党派不满正在升温，12 月 10 日他还将出席众议院情报委员会机密听证。《纽约时报》则从案件中涉及的中国籍人士配合调查问题切入，讨论跨境司法协助与个人义务的边界。（综合彭博社、路透社、英国广播公司、纽约时报）"
   },
   {
-   "title": "“海马”号完成第 1000 潜次作业，作业能力提升至 6000 米级",
-   "category": "经贸动向",
-   "source": "央视新闻",
+   "title": "综合：英伟达重评台湾受控产品出货，台股单日暴跌 5% 失守 4 万点，台湾方面与美方启动联合调查",
+   "title_en": "Nvidia re-evaluates Taiwan shipments as Taipei stocks tumble and Taiwan joins US transshipment probe",
+   "category": "中美博弈",
+   "source": "综合",
+   "priority_score": 1000,
    "urls": [
-    "https://news.cctv.com/2026/12/06/ARTISy0qJXmRM43LxtjqhmrJ261206.shtml"
+    "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+    "https://finwire.io/news/stock-markets-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960"
    ],
-   "summary": "自然资源部 12 月 5 日发布消息，我国自主研制的首台 4500 米级深海遥控潜水器“海马”号近日在南海完成第 1000 潜次作业任务，执行任务的“海洋地质二号”科考船已返回广州南沙科考码头。该装备 2008 年立项、国产化率目标 90%，2014 年下潜至4502 米通过海试验收，2015 年正式投用，年均下潜近百次。团队带头人、中国地质调查局广州海洋局正高级工程师陈宗恒介绍，“海马”号目前作业能力已提升至 6000 米级，整体性能达世界先进水平，具备 10 吨级独立打捞能力，可在海底完成结壳取样、海底钻探等精细作业，其家族已从 1 台发展到 3 台。"
-  },
-  {
-   "title": "东北全面振兴十年累计进出口近 12 万亿元",
-   "category": "经贸动向",
-   "source": "央视新闻",
-   "urls": [
-    "https://news.cctv.com/2026/12/07/ARTICuQWTjZhI4mht0ThdZ6d261207.shtml"
+   "items": [
+    {
+     "media": "彭博社 · 市场冲击",
+     "title": "英伟达重评台湾受控产品出货，台股开盘暴跌逾 2000 点失守 4 万点"
+    },
+    {
+     "media": "路透社 · 台湾方面与美方联合调查",
+     "title": "台湾地区经济主管部门证实正与美方联合调查 AI 服务器经第三地转运中国"
+    },
+    {
+     "media": "台北时报 · 出货链溯源",
+     "title": "《台北时报》：英伟达合规审查指向台湾出货，对台营收占其总销售逾四分之一"
+    }
    ],
-   "summary": "央视 12 月 7 日报道，沈阳海关数据显示，东北全面振兴建设十年来累计进出口近 12 万亿元，呈现增长平稳、结构趋好、动能向新的发展态势。报道称，加快东北老工业基地全面振兴是完善我国对外开放战略布局的重要部署，全面深化改革、扩大开放是振兴东北老工业基地的治本之策。"
+   "summary": "英伟达在向美国证券交易委员会递交的延迟申报文件中称，正重新评估在台湾的部分受控产品出货是否符合美国法规及其会计影响，这一披露在 12 月 7 日直接冲击台北股市：加权指数早盘最低 38905.65 点、下跌 2057.81 点，重挫 5%，失守 4 万点整数关口与月线支撑，台积电早盘最低 2165 元新台币、跌幅逾 4%，台达电与日月光投控跌逾 6%，联电、南亚科跌逾 7%；台湾地区服务器厂商目前仅针对美国新纳入管制的泰国、新加坡、马来西亚、印尼及巴西五国暂停受控产品出货，华硕、仁宝 6 日均发布重大讯息否认被要求暂停出货。台湾地区经济主管部门 12 月 6 日深夜证实，正与美国主管部门合作调查高端 AI 服务器经第三国非法转运至中国大陆的情况，称已有多起案件进入司法调查程序，并重申正研议扩大出口管制范围、年内已举办 18 场宣导会；此前 8 月台湾地区检方已起诉 9 人，包括英伟达与超微（Super Micro）员工。《台北时报》12 月 6 日头条则追溯出货链：两家中国企业将英伟达 Blackwell 芯片安装在上海一座与黄乐（Alice Huang）关联的数据中心，其中一台 GB300 NVL72 整柜经序列号追溯至技嘉科技，技嘉称该机柜 2025 年底凭台湾地区出口许可发往一名马来西亚客户；报道并披露英伟达截至 10 月 25 日止三个月来自总部设在台湾的客户营收达 303 亿美元，占其总销售 1158 亿美元的四分之一以上。（综合彭博社、路透社、台北时报）"
   }
- ]
+ ],
+ "dom_exclude_urls": [],
+ "dom_custom": []
 }
