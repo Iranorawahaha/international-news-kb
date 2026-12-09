@@ -1,116 +1,118 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "skip_diplo": true,
- "coverage_note": "本期为 12 月 6 日至 7 日合刊（12 月 6 日休刊）· 本版为当日终版，按看板定稿数据重编",
+ "coverage_note": "本期为 12 月 8 日至 9 日合刊（12 月 8 日休刊，本期补足两日要闻）",
  "intl_include": [
-  "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9",
-  "https://www.scmp.com/news/china/diplomacy/article/3377012/china-hands-over-military-facility-fiji-after-australia-defence-pact-takes-effect",
-  "https://www.scmp.com/news/china/military/article/3377033/china-unveils-drone-terminator-machine-shotgun-eve-zhuhai-air-show",
-  "https://www.reuters.com/world/asia-pacific/north-korea-says-china-summit-concludes-most-significant-year-bilateral-ties-2026-12-06",
-  "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected"
+  "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+  "https://www.scmp.com/news/china/military/article/3377361/china-reveals-cloud-shadow-strike-drones-can-be-built-cars-15-minutes-or-less"
  ],
  "intl_exclude_urls": [
-  "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
-  "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-  "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
-  "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-  "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
-  "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-  "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-  "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-  "https://finwire.io/news/stock-markets-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
-  "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
-  "https://english.news.cn/20261206/4854fc21b4a0471cbfa15439edafe62e/c.html",
-  "https://www.thepaper.cn/newsDetail_forward_34640471"
+  "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+  "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+  "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
+  "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df",
+  "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
  ],
  "intl_custom": [
   {
-   "title": "综合：中国天基武器试验引美方连环表态，太平洋司令帕帕罗称「胆大妄为」",
-   "title_en": "China's space-based weapon test draws US pushback as Pacific commander calls it 'brazen'",
+   "title": "综合：美司法部起诉麦格士佩相关高管，英伟达芯片走私案进入刑事程序",
+   "title_en": "US indicts Megaspeed-linked executive in US$2.5bn Nvidia chip-smuggling case",
    "category": "中美博弈",
    "source": "综合",
    "priority_score": 1000,
+   "summary": "美国司法部 12 月 8 日解封更新起诉书，指控一名中国籍科技高管代表新加坡麦格士佩（Megaspeed）公司，串通一名华裔美国人和一名台湾商人，将搭载英伟达高端芯片的服务器经第三地转运至中国，涉案金额约 25 亿美元，这是黄仁勋承认存在芯片走私后美方公布的首批刑事指控。同日《纽约时报》援引美方情报称，麦格士佩内部不止黄乐一人与中国国家安全部有过接触，关系深于此前公开认知。英伟达总法律顾问蒂姆·泰特在国会闭门听证中承认，公司收购一家以色列企业时与中方存在“非公开”约定，国会已于 12 月 7 日公开证词记录。彭博社指出，新起诉书把焦点转向公司高层对走私行为的知情程度——高端芯片是否就在管理层眼皮底下流向中国，成为后续听证与立法推进的核心争点。（纽约时报/BBC/彭博社/南华早报）",
    "urls": [
-    "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
-    "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html"
+    "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+    "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+    "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss"
    ],
    "items": [
     {
-     "media": "南华早报 · 军方首度公开回应",
-     "title": "美太平洋司令帕帕罗称中国卫星武器试验“胆大妄为”，首度公开回应天基拦截"
+     "media": "纽约时报",
+     "title": "美司法部起诉涉 Megaspeed 中国籍高管，指控走私 25 亿美元英伟达芯片"
     },
     {
-     "media": "纽约时报 · 美方官员确认",
-     "title": "纽时：美国官员称中国试射太空武器，太空军备竞赛叙事升温"
+     "media": "纽约时报",
+     "title": "纽时：Megaspeed 多名员工与中国国安部接触，关系深于已知"
+    },
+    {
+     "media": "BBC",
+     "title": "英伟达总法律顾问国会作证：收购以色列公司时与中方有非公开协议"
+    },
+    {
+     "media": "彭博社",
+     "title": "彭博：司法部新起诉书把焦点转向英伟达高层知情程度"
     }
-   ],
-   "summary": "中国天基武器试验自路透社 12 月 4 日独家披露后持续发酵。路透引述四名知情人士称，中方今年 10 月下旬在距地面约 200 公里的近地轨道上，由卫星发射弹体尝试拦截一枚自地面发射的导弹；五角大楼一名官员随后向《纽约时报》证实美方知悉此事，纽时 12 月 5 日报道将其定性为北京正在构建威胁美国国家安全利益的能力，并联系美国“金穹”天基拦截计划讨论太空军事化走向。12 月 6 日，美军印太司令部司令塞缪尔·帕帕罗在加利福尼亚州西米谷里根国防论坛上首次公开表态，称对中国“从太空使用武器”的“胆大妄为”感到意外，指中方试图“掩盖”此次行动，并称中国不断增长的空间战能力构成华盛顿必须应对的新军事挑战。中国国防部与驻美使馆此前未回应置评。（综合南华早报、纽约时报）"
+   ]
   },
   {
-   "title": "综合：英伟达调查行政立法两线并行——司法部称无犯罪证据，国会转追商务部监管责任",
-   "title_en": "US attorney general says no evidence Nvidia or Huang committed crimes as Congress turns to Commerce oversight",
-   "category": "中美博弈",
+   "title": "综合：美方就 AI 安全密集发声，NSA 称外国行为体正瞄准美国 AI 企业",
+   "title_en": "NSA says foreign actors target US AI companies as Anthropic tightens model access",
+   "category": "AI·科技",
    "source": "综合",
    "priority_score": 1000,
+   "summary": "美国人工智能安全议题在 12 月 8 日至 9 日集中升温。美国国家安全局表示，外国行为体正“积极瞄准”美国主要人工智能企业，试图获取模型权重、训练数据与关键算法，手段包括针对研究人员的社会工程、供应链渗透与云环境入侵。Anthropic 同日宣布禁止用户使用其聊天机器人 Claude 从事破解互联网安全通信与交易加密的研究，相关条款已写入使用政策；有报道称美国国家安全局正在考虑限制“AI 辅助密码学研究”。微软总裁布拉德·史密斯警告，世界不应等到“真正灾难性的事件”发生才采取行动，呼吁建立类似航空业的安全事故报告机制、并要求前沿模型开发者承担责任。三方表态指向同一判断：AI 能力的扩散速度快于防护体系的建设速度。（金融时报/BBC/卫报）",
    "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
-    "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-    "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
-    "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-    "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html"
+    "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df",
+    "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+    "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
    ],
    "items": [
     {
-     "media": "彭博社 · 司法部定调",
-     "title": "司法部长布兰奇：无证据显示黄仁勋或英伟达犯罪，调查“只因他们是谁”"
+     "media": "金融时报",
+     "title": "美国家安全局称外国行为体正“积极瞄准”美国主要 AI 企业"
     },
     {
-     "media": "彭博社 · 国会追问",
-     "title": "彭博社：黄仁勋丑闻加深，将面对更多国会质询"
+     "media": "BBC",
+     "title": "Anthropic 收紧新模型开放范围，网络安全界警告 AI 攻击风险上升"
     },
     {
-     "media": "路透社 · 商务部问责",
-     "title": "美两党议员质疑卢特尼克出口管制监管失职，或推动移交商务部权限"
+     "media": "卫报",
+     "title": "Anthropic 禁止用 Claude 破解加密系统，美国家安全局酝酿限制"
     },
     {
-     "media": "英国广播公司 · 趋势判断",
-     "title": "BBC：参院质询只是预演，大型科技公司面临更严国会审查"
-    },
-    {
-     "media": "纽约时报 · 解释性报道",
-     "title": "纽时：英伟达芯片案延伸追问——中国公民是否须向党“全部交代”"
+     "media": "BBC",
+     "title": "微软警告：AI 安全问题上世界“时间已经不多”"
     }
-   ],
-   "summary": "英伟达芯片流向争议在 12 月 6 日呈现行政与立法两个方向的并行进展。行政一侧，美国司法部长托德·布兰奇明确表示，司法部没有证据表明英伟达或其首席执行官黄仁勋实施了犯罪，并称美方对英伟达展开调查“是因为他们是谁”，被外界解读为调查动因更多来自企业在 AI 芯片领域的垄断性地位与对华销售争议，而非具体违法事实。立法一侧的追问并未停止：彭博社报道黄仁勋自争议爆发以来一直试图控制危机，但随着丑闻发酵将面对更多国会质询；路透社报道两党议员转而质疑商务部长卢特尼克的监管责任，追问工业与安全局在出口许可审批与最终用途核查上是否存在失职，甚至提出将部分权限移交其他部门，使问责焦点从企业延伸到出口管制执行链条。BBC 同日分析认为，黄仁勋在参议院银行委员会的公开听证只是预演，议员们对其关于芯片如何流入中国、与黄乐（Alice Huang）关系的回答并不满意，跨党派不满正在升温，12 月 10 日他还将出席众议院情报委员会机密听证。《纽约时报》则从案件中涉及的中国籍人士配合调查问题切入，讨论跨境司法协助与个人义务的边界。（综合彭博社、路透社、英国广播公司、纽约时报）"
-  },
-  {
-   "title": "综合：英伟达重评台湾受控产品出货，台股单日暴跌 5% 失守 4 万点，台湾方面与美方启动联合调查",
-   "title_en": "Nvidia re-evaluates Taiwan shipments as Taipei stocks tumble and Taiwan joins US transshipment probe",
-   "category": "中美博弈",
-   "source": "综合",
-   "priority_score": 1000,
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-    "https://finwire.io/news/stock-markets-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
-    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960"
-   ],
-   "items": [
-    {
-     "media": "彭博社 · 市场冲击",
-     "title": "英伟达重评台湾受控产品出货，台股开盘暴跌逾 2000 点失守 4 万点"
-    },
-    {
-     "media": "路透社 · 台湾方面与美方联合调查",
-     "title": "台湾地区经济主管部门证实正与美方联合调查 AI 服务器经第三地转运中国"
-    },
-    {
-     "media": "台北时报 · 出货链溯源",
-     "title": "《台北时报》：英伟达合规审查指向台湾出货，对台营收占其总销售逾四分之一"
-    }
-   ],
-   "summary": "英伟达在向美国证券交易委员会递交的延迟申报文件中称，正重新评估在台湾的部分受控产品出货是否符合美国法规及其会计影响，这一披露在 12 月 7 日直接冲击台北股市：加权指数早盘最低 38905.65 点、下跌 2057.81 点，重挫 5%，失守 4 万点整数关口与月线支撑，台积电早盘最低 2165 元新台币、跌幅逾 4%，台达电与日月光投控跌逾 6%，联电、南亚科跌逾 7%；台湾地区服务器厂商目前仅针对美国新纳入管制的泰国、新加坡、马来西亚、印尼及巴西五国暂停受控产品出货，华硕、仁宝 6 日均发布重大讯息否认被要求暂停出货。台湾地区经济主管部门 12 月 6 日深夜证实，正与美国主管部门合作调查高端 AI 服务器经第三国非法转运至中国大陆的情况，称已有多起案件进入司法调查程序，并重申正研议扩大出口管制范围、年内已举办 18 场宣导会；此前 8 月台湾地区检方已起诉 9 人，包括英伟达与超微（Super Micro）员工。《台北时报》12 月 6 日头条则追溯出货链：两家中国企业将英伟达 Blackwell 芯片安装在上海一座与黄乐（Alice Huang）关联的数据中心，其中一台 GB300 NVL72 整柜经序列号追溯至技嘉科技，技嘉称该机柜 2025 年底凭台湾地区出口许可发往一名马来西亚客户；报道并披露英伟达截至 10 月 25 日止三个月来自总部设在台湾的客户营收达 303 亿美元，占其总销售 1158 亿美元的四分之一以上。（综合彭博社、路透社、台北时报）"
+   ]
   }
  ],
- "dom_exclude_urls": [],
- "dom_custom": []
+ "dom_exclude_urls": [
+  "https://tv.cctv.com/2026/12/08/VIDEo72pbGpJw7Z45VSKbqhV261208.shtml",
+  "https://www.gov.cn/yaowen/liebiao/202612/content_7088144.htm",
+  "https://tv.cctv.com/2026/12/08/VIDEdVsfRLQ3vFvwTFPX7xKG261208.shtml",
+  "https://news.cctv.com/2026/12/08/ARTIYAE8YrpMw3vb21Nb1FWH261208.shtml",
+  "https://news.cctv.com/2026/12/09/ARTIkI8Xh2i0yLzbGvCBGMBH261209.shtml",
+  "https://news.cctv.com/2026/12/09/ARTIFNcknjINrOIb56LAiOSB261209.shtml",
+  "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195474.html",
+  "https://www.mfa.gov.cn/web/wjdt_674879/202612/t20261208_12074955.shtml"
+ ],
+ "dom_custom": [
+  {
+   "title": "习近平出席中国文联十二大、中国作协十一大开幕式并讲话",
+   "category": "元首动态",
+   "source": "综合",
+   "summary": "中国文联第十二次全国代表大会、中国作协第十一次全国代表大会 12 月 8 日在京开幕，习近平出席开幕式并讲话，李强、赵乐际等出席。讲话回顾五年来文艺工作成效，指出文化自信更加坚定、文艺创作更加繁荣、文艺惠民更加深入、文化影响更加广泛，并对文艺战线提出五点希望：一是讴歌时代、书写人民，把弘扬真善美作为创作主旋律，抵制历史虚无主义和拜金主义等不良倾向；二是深入生活、精耕细作，破解有数量缺质量、有“高原”缺“高峰”问题；三是遵循规律、优化环境，促进人才辈出、坚持德艺双馨；四是深化改革、改进管理，破除唯票房唯流量，研究人工智能对文艺创作提出的新课题；五是以艺通心、美美与共，推动中华文化更好走向世界。讲话要求各级党委和政府贯彻党的文艺路线方针政策，选优配强文艺单位领导班子。（中国政府网）",
+   "urls": [
+    "https://tv.cctv.com/2026/12/08/VIDEo72pbGpJw7Z45VSKbqhV261208.shtml",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088144.htm"
+   ],
+   "items": [
+    {
+     "media": "中国政府网·要闻",
+     "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当"
+    },
+    {
+     "media": "中国政府网·要闻",
+     "title": "习近平：在中国文联十二大、中国作协十一大开幕式上的讲话"
+    }
+   ]
+  }
+ ],
+ "dom_order": [
+  "https://tv.cctv.com/2026/12/08/VIDEo72pbGpJw7Z45VSKbqhV261208.shtml"
+ ]
 }
