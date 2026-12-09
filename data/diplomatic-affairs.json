@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-07T09:41:16.673624+08:00",
-    "window_start": "2026-12-04",
-    "window_end": "2026-12-07",
+    "generated": "2026-12-09T11:09:49.525869+08:00",
+    "window_start": "2026-12-06",
+    "window_end": "2026-12-09",
     "collection_method": "auto + agent",
-    "candidate_count": 9
+    "candidate_count": 8
   },
   "modules": {
     "personnel": {
@@ -432,6 +432,22 @@
               "url": "https://www.mfa.gov.cn/wjbxw_new/202611/t20261113_12059144.shtml"
             }
           ]
+        },
+        {
+          "country": "",
+          "event_type": "人事变化",
+          "current_status": "",
+          "event_date": "2026-12-08",
+          "person_name": "",
+          "description": "​外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆（2026-12-08）",
+          "sources": [
+            {
+              "title": "外交部·司局级新闻",
+              "url": "./202612/t20261208_12074955.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "2d73b14280c2"
         }
       ]
     },
@@ -3822,6 +3838,91 @@
             "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261201_12070971.shtml",
             "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261202_12071773.shtml"
           ]
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-08",
+          "description": "【视频】习近平会见波兰总理",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://tv.cctv.com/2026/12/08/VIDEcYNFaAqrVIZ6UrUvfevs261208.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "bd00e9aa11a3"
+        },
+        {
+          "country": "美国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-08",
+          "description": "【视频】何立峰会见美国默沙东公司董事会主席兼首席执行官",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://tv.cctv.com/2026/12/08/VIDE3p0QNrfQLtEwoJcH2xGe261208.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "428c40f4c641"
+        },
+        {
+          "country": "美国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-08",
+          "description": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088189.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "65f676d2ace6"
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-08",
+          "description": "习近平会见波兰总理图斯克",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088158.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "c534f6e84580"
+        },
+        {
+          "country": "法国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-07",
+          "description": "法国外交部长巴罗将访华（2026-12-07）",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外事日程",
+              "url": "./202612/t20261207_12074524.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "dd7624bb1f5f"
         }
       ]
     },
@@ -4829,6 +4930,26 @@
             "https://3w.huanqiu.com/a/de583b/4UHayI1vgO2",
             "https://news.qq.com/rain/a/20261205A06JPP00"
           ]
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-08",
+          "description": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒（2026-12-08）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261208_12075413.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "35cf383259eb"
         }
       ]
     }
@@ -4841,10 +4962,10 @@
     "【通道与缺口】外交部「外事日程」自12月4日两条公告后零新增；「部领导活动」最新12月5日（丁薛祥出席郑州论坛并会见与会外国领导人）；「外交部新闻」wjbxw_new 最新12月2日；例行记者会最新12月4日（郭嘉昆），12月5日周六休会、12月7日15时场次未开；递交国书副本最新仍为11月30日埃及、尼泊尔批次，12月1日至7日零新增；驻沪穗总领事第十八轮零新增；商务部下一场例行发布会12月10日。本轮基础采集9条候选、台账拦截5条，四大模块无达门槛新增事件。"
   ],
   "data_summary": {
-    "外交代表人事变化": "19项",
+    "外交代表人事变化": "20项",
     "驻沪穗总领事人事": "16项",
-    "高级官员访华": "77项",
-    "中美互动": "27项"
+    "高级官员访华": "82项",
+    "中美互动": "28项"
   },
   "supplementary_notes": [
     "【本轮新增与回填】新增 1 条——evt-uscn-027 美参议院银行委员会主席斯科特同意将三部对华芯片出口管制法案附入国防授权法案（✅已发生·单方立法进程）。回填 4 条——evt-visit-072 图斯克（📅→🟢，访问期首日、人民日报12月7日刊「今起对我国进行正式访问」、代表团构成与波方议题）；evt-visit-073 瓦德富尔（📅→🟢，德方两条主线与预计议题、机制沿革与经贸基本面）；evt-visit-071 贝泰尔（🟢→✅，访问期届满、论坛14项成果、全程未获更高层级会见）；evt-uscn-025 涉华联网汽车法案（补充表决程序、实施时间表、罚则与豁免通道）。主线 evt-uscn-002 追加第 12-07 回填段（㉖至㉛）。基础采集9条候选、台账拦截5条，四大模块无达门槛新增事件。",
