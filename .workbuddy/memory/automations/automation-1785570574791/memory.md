@@ -649,3 +649,9 @@
 - 开工自检改为：`nc -z 127.0.0.1 7890` + `curl -x http://127.0.0.1:7890 -m 15 -o /dev/null -w "%{http_code}" https://github.com`，200 才继续；`lsof` 查 root 内核端口无效，改用 `netstat -an | grep "\.7890"`
 - **节点无法用 HTTP API 切换**（9097 不通）→ 遇节点劣化只能请用户在 Verge UI 切换，或临时把 `external-controller` 打开；不要再写 `PUT /proxies/...` 的自动换节点逻辑
 - **urllib 原生可用**（Verge 下验证 whitehouse.gov 200/262KB）→ `fetch_us_official.py` / `fetch_bloomberg_rss.py` / `fetch_paywall_sources.py` 直接跑即可，无需 monkeypatch；Reuters 401 属官网反爬，非代理问题
+
+## 2026-12-09 控制器恢复（覆盖上面「9097/节点不可脚本化」条目）
+- 已通过 `verge.yaml: enable_external_controller: true` + `config.yaml: external-controller: 127.0.0.1:9090` 恢复 **9090 控制器**（`curl -H "Authorization: Bearer set-your-secret" http://127.0.0.1:9090/proxies` 可读可写）→ 以后刷新遇节点劣化**可自行切节点**，无需用户手动
+- 节点切换：`~/bin/proxy-node.sh list|status|<序号>`（组名 🧱 GFW，当前 SG-M1）
+- TUN：`~/bin/proxy-tun.sh on|off|status`。但**TUN 转发实测仍不通**（11-30 遗留的 198.18 僵尸路由 + 自环），不要在日常刷新里开 TUN；需要 TUN 时先请用户跑一次性 sudo 清理
+- ⚠️ 系统 DNS 绝不可设为 127.0.0.1（mihomo 未监听 :53 时会全网断），当前正确值 114.114.114.114 / 223.5.5.5
