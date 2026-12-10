@@ -655,3 +655,38 @@
 - 节点切换：`~/bin/proxy-node.sh list|status|<序号>`（组名 🧱 GFW，当前 SG-M1）
 - TUN：`~/bin/proxy-tun.sh on|off|status`。但**TUN 转发实测仍不通**（11-30 遗留的 198.18 僵尸路由 + 自环），不要在日常刷新里开 TUN；需要 TUN 时先请用户跑一次性 sudo 清理
 - ⚠️ 系统 DNS 绝不可设为 127.0.0.1（mihomo 未监听 :53 时会全网断），当前正确值 114.114.114.114 / 223.5.5.5
+
+## 2026-12-09 16:20 TUN 根因破案与修复（结论：可正常开关 TUN 了）
+- **真凶不是"僵尸路由"，是活着的华为内网准入 SASE 客户端**：`REDpassAgent.app` + `com.eagleyun.sase.helper`（PID 常驻）+ `EagleCloud/config`，它持有 `utun0 (10.251.1.1)` 并强占 `198.18.0.0/16`。Verge TUN 的 fake-ip 默认也用 198.18 → 撞车 → TUN 全 000。删 198.18 必秒重建。
+- **Apnetwork / REDpass 不可卸**（公司内网准入）。正解 = 共存。
+- **修复**：`profiles/Merge.yaml` 注入 `dns.fake-ip-range: 198.19.0.0/16`（避开 198.18）；Verge 实际生效文件是 `clash-verge.yaml`，不是 `config.yaml`。
+- **验证**：开 TUN google=302/baidu=200 全通；关 TUN 干净恢复；SASE 198.18 保留。`~/bin/test-tun.sh` 可安全复测（失败自动回滚）。
+- 顺带禁用 `local.mihomo.tun` 与 ClashX helper 两个旧 daemon（备份 `/tmp/net-cleanup-backup-1209/`）。
+- ⚠️ 别再手动 `route delete 198.18` 或删 utun0 的 IP —— 会触发 DNS resolver 残留 `10.251.1.1` 导致全网断。
+
+## 2026-12-09 16:45 小红书 REDpass 已卸载（前一条"华为"判断作废）
+- 真凶是**小红书 XHS 企业零信任（云枢/REDpass，引擎厂商杭州鹰云）**，2023-11 装入，与华为、与 Apnetwork 均无关。Apnetwork = AP NETWORK PTY LTD（澳洲），独立 App。
+- 换 WiFi 无效（4 个 daemon RunAtLoad+KeepAlive，不依赖网络）。
+- 已完整卸载：4 daemon bootout+disable+移 plist、进程全灭、程序/配置移入 `~/NetBackup-XHS-20261209/`、pkg 注销、登录项「云枢」删除。回滚 `~/bin/xhs-restore-1209.sh`。
+- 🔴 卸载后 `resolver #1=10.251.1.1` 残留会全网断 DNS，根因在 configd 动态存储 `State:/Network/Service/com.eagleyun.sase/DNS`，须 scutil remove 该 key + killall -HUP configd。
+- 验收：utun0/198.18 全清、DNS 114+223、baidu 200、7890 出口 SG-M1、TUN 开关实测 SUCCESS。
+
+## 2026-12-10 刷新（周四，覆盖 12-09 09:30~12-10 09:30，V2.17）
+- **网络**：开工 7890 与直连 GitHub 均 200；**收尾 push 阶段节点劣化**（SG-M1 对 GitHub 000）→ `proxy-node.sh 5` 切 JP-Z1 后 curl 200，但 **git 的 LibreSSL 仍 SSL_ERROR_SYSCALL**（curl 通、git 不通的典型分离）→ 用 `git -c http.proxy= -c https.proxy= push`（直连）一次推送成功 `26ad6f1..7f076ee`。**教训重申：git 读的是全局 http.proxy，节点劣化时直连往往比代理更稳**
+- 官方源**第 90 次源组丢失**（直出 33 条：白宫3/国务院2/财政部0）→ 备份 + URL 键合并恢复 **390 条六源齐全**；窗口内 5 条新稿全为非涉华（DOJ 继任令、DEI 采购、国会法案签署、墨西哥 CJNG 制裁、使团中心地块）且 2 条模板摘要 → **按 V2.13.1 整条剔除，官方今日贡献 0 条**（与 12-09 一致）；商务部 WebFetch 与代理 curl **均 403**（Azure Application Gateway），USTR 最新 12-07、war.gov 12-09 无涉华
+- **RSS 通道 20 通道**：bbc/scmp91/5/2/nyt/alj/wapo/wapo_tech/politico2/wsj/ft 全 200；**卫报连续第 11 日 403**（9 字节）；**Politico 主 feed 403 但 `rss.politico.com/politics-news.xml` 200**；WSJ 仍 2025-01 僵尸稿 0 条可用；FT RSS 25 条全为 12-10 真稿（可直用标题+描述）；SCMP 三频道 89→65 去重
+- **彭博 RSS**：首轮 urllib 在 politics/technology/economics 三 feed **SSL UNEXPECTED_EOF**（markets/industries 成功）→ 用「import 模块 + monkeypatch `fetch` 为 curl 子进程」重跑，**5 feed 全 200 → 27 候选 → 入库 4 条**（舆情/停摆/博通等低值筛除）；彭博正文 jina 只能拿到导航壳（付费墙），摘要靠 summary_en + WebSearch
+- **jina.ai 恢复可用**（12-07~09 连续 401 的 AS53667 封禁解除）：SCMP 12 篇正文 **11 成功**（首屏 2–4 段即 lede，质量最好）；**NYT 仍 CAPTCHA 空壳**、FT 仍 barrier page、Bloomberg 仍导航壳
+- **路透**：`fetch_paywall_sources.py` 给出 GN 线索；**「完整英文标题 + 无 site: 限制」WebSearch 精准命中 2 条官网 URL**（EU DiversifyEU 官方文、China executes 走 Internazionale 路透电头转载）；官网占比 1/2，反查清单 1 条
+- 交叉验证 3 组 + NDAA 定向：**命中本窗口最大政策增量——NDAA 妥协文本纳入 AI Overwatch / Chip Security / MATCH / BLADE 四项对华出口管制法案（含远程算力许可、DUV 维保许可）**，中文源铺天盖地但英文仅 Taipei Times（彭博电头）有全文 → 作为 wf1210_03 收录并标 repost_from；CXMT/1260H 仍无窗口内新动作（仍为 6-08 版）；3D NAND 设计技术管制仍是 10-16 草案（旧闻）
+- 今日版面 **26 条 / 7 源**（南华15/彭博4/路透2/FT2/纽时1/华邮1/BBC1）；中美博弈9/AI科技4/全球多边4/中欧与盟友3/中国外交2/地区局势2/美国内政2；≥88 共 9、元首级 0、repost 2、官方 0
+- 校验全绿：cAt≠今日 0 · date<昨天 0 · 历史URL重复 0 · 版面内URL/标题重复 0 · 空字段 0 · title≠title_zh 0 · 模板摘要 0 · 裸实体 0 · 非标准栏目 0 · 彭博 4/4 全今日 · JS 0 错误 · **线上 md5 830c8bcd 与本地完全一致（7 关键词命中）**
+- 飞书：`--auto` 内 `--today` 同步 6 条 + 手工全量补跑新增 20 条（共 26），均成功；表总量 2997 条 / 2614 唯一键
+- git：`26ad6f1`（--auto 233条）→ `7f076ee`（栏目回写 13 条 + 池/HTML 定稿）
+- **本轮新经验（务必固化）**：
+  ① 🔴 **`--auto` 整合层栏目错位连续第 4 轮复发（12-04 49条/12-05 13条/12-07 13条/12-09 13条 → 本轮 13 条）**：把 Nvidia/NDAA/Rubio/物理 AI 全塞进「AI·科技」，把「其他」当垃圾桶（珠海潜艇、中国信用抛售）→ **已确认是稳定可预期的系统性缺陷，不再是偶发**，收尾必须按池 url→category 全量回写（本轮 13/26 命中），无法修补只能重生成 HTML
+  ② **`update-news.sh --auto` 仍不提交 `data/news-webfetch.json` / `us-official.json`**（第 N 次验证）→ 收尾必须精确 `git add` 这两个池文件
+  ③ **新发现：门户 `index.html` 的 `PLACEHOLDERS.intlToday` 是硬编码陈旧值「47」**（HEAD~5 起四版未变，脚本 `update_portal_stats.py` 只写 `newsToday` 不写 `intlToday`）→ 门户"今日"数字长期失真，但**属既有脚本缺陷、非本轮引入**，按「不改脚本逻辑」纪律仅记录不改
+  ④ **`今日更新 N 条` 头部计数口径 = date==today**，若当日多为 date=昨日则显示数远小于版面数（本轮 6 vs 26）→ **汇报与校验一律以 `archive[today]` 长度为版面真值，勿被头部数字误导**
+  ⑤ **git 与 curl 的 TLS 命运分裂**：同一节点 curl GitHub 200 而 `git push` 报 `LibreSSL SSL_ERROR_SYSCALL` → 先试 `git -c http.proxy= -c https.proxy=` 直连，比反复换节点有效
+  ⑥ **jina.ai 可用性按月波动**（12-07~09 封禁、12-10 恢复）→ 每次失败不必判死，但 NYT(CAPTCHA)/FT(barrier)/Bloomberg(导航壳) 三类即便 200 也拿不到正文，摘要须走 RSS description + WebSearch
