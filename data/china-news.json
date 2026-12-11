@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "lastUpdated": "2026-12-11 10:03",
+  "lastUpdated": "2026-12-11 10:20",
   "retentionDays": 7,
   "archive": {
     "2026-12-05": [
@@ -957,92 +957,15 @@
     ],
     "2026-12-11": [
       {
-        "title": "不断开创文艺事业繁荣发展新局面——学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话精神",
-        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088313.htm",
+        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
         "date": "2026-12-10",
         "source": "中国政府网·要闻",
         "category": "元首动态",
         "priority_score": 100,
         "is_summit_level": true,
-        "summary": "新华社北京12月9日电 题：不断开创文艺事业繁荣发展新局面——学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话精神 习近平总书记日前在中国文联十二大、中国作协十一大开幕式上发表重要讲话，充分肯定五年来文艺事业取得的新成就，向文艺战线和广大文艺工作者提出5点希望。谆谆嘱托、殷殷期待，彰显习近平总书记对…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "习近平总书记重要讲话为我国文艺事业繁荣发展指明方向",
-        "url": "https://news.cctv.com/2026/12/10/ARTI6cg1pMpautEljzpZUwAn261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "元首动态",
-        "priority_score": 100,
-        "is_summit_level": true,
-        "summary": "新时代新征程，党和人民对文艺战线和广大文艺工作者寄予厚望。希望大家坚定文化自信，矢志创新创造，努力实干担当，为建设社会主义文化强国、铸就中华文化新辉煌作出新的更大贡献！",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "习近平致电祝贺佛得角总统内韦斯连任",
-        "url": "https://www.zaobao.com/news/china/story20261210-10134405",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "元首动态",
-        "priority_score": 100,
-        "is_summit_level": true,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "拾光纪·讲品位、讲格调、讲责任，总书记希望文艺工作者做这样的人",
-        "url": "https://news.cctv.com/2026/12/10/ARTIXuifdxI420sYQP1sNOHZ261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "元首动态",
-        "priority_score": 100,
-        "is_summit_level": true,
-        "summary": "赞同阎肃同志谈到的强军“风花雪月”、讲述作家柳青和农民打成一片的故事......“讲品位、讲格调、讲责任”，习近平总书记勉励文艺工作者做这样的人。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "此行间·面对人工智能技术带来的新课题，总书记对文艺创作提出这些希望",
-        "url": "https://news.cctv.com/2026/12/10/ARTIvLoMIV3O3kX9vj6aQY2d261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "元首动态",
-        "priority_score": 100,
-        "is_summit_level": true,
-        "summary": "参与者越多，手段越先进，越要强调深入生活、精耕细作，越要防止心浮气躁、粗制滥造。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "李强出席中央经济工作会议并讲话",
-        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm",
-        "date": "2026-12-10",
-        "source": "中国政府网·要闻",
-        "category": "高层动态",
-        "priority_score": 95,
-        "is_summit_level": false,
-        "summary": "12月9日至10日，中央经济工作会议在北京举行。中共中央政治局常委李强出席会议并讲话。 主办单位：国务院办公厅 运行维护单位：中国政府网运行中心 网站标识码bm01000001 京ICP备05070218号 京公网安备11010202000001号 主办单位：国务院办公厅 运行维护单位：中国政府网运行中心 网站标识码b…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "李鸿忠会见“2026中国中东欧政党对话”外方代表",
-        "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195813.html",
-        "date": "2026-12-11",
-        "source": "人民日报",
-        "category": "高层动态",
-        "priority_score": 95,
-        "is_summit_level": false,
-        "summary": "新华社北京12月10日电&nbsp;&nbsp;中共中央政治局委员、全国人大常委会副委员长李鸿忠10日在京会见出席“2026中国中东欧政党对话”的外方代表。 李鸿忠表示，在习近平主席和中东欧各国领导人共同引领下，中国同中东欧国家双边关系和区域合作取得长足发展。中方愿同中东欧国家落实好双方领导人共识，深化政党、立法机构等…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "王毅会见慕尼黑安全会议主席伊辛格（2026-12-10）",
-        "url": "https://www.mfa.gov.cn/web/wjdt_674879/202612/t20261210_12077152.shtml",
-        "date": "2026-12-10",
-        "source": "外交部",
-        "category": "高层动态",
-        "priority_score": 95,
-        "is_summit_level": false,
-        "summary": "您访问的页面不存在或已删除",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "中央经济工作会议12月9日至10日在北京举行，习近平出席会议并发表重要讲话，李强作总结讲话。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，强调坚持稳中求进工作总基调，把扩大内需和就业优先战略摆在突出位置，实施更加积极有效的财政政策和适度宽松的货币政策，并围绕培育内需、推动产业转型、统筹发展和安全、高水平开放、民生保障及近中远期问题作出系统部署。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
         "title": "王毅分别同法国外长、慕安会主席会谈会见",
@@ -1052,206 +975,19 @@
         "category": "高层动态",
         "priority_score": 95,
         "is_summit_level": false,
-        "summary": "新华社北京12月10日电（记者 冯歆然）中共中央政治局委员、外交部长王毅10日在北京同法国外长巴罗举行会谈。 王毅表示，国际社会对大国之间加强协作抱有更高期待。中国始终从战略高度和长远角度看待和推进中法关系，愿继续同法方一道，密切各层级对话，促进航空航天、贸易投资、金融等领域务实合作，进一步加强人文交流。 巴罗表示，法…",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "12月10日，中共中央政治局委员、外交部长王毅在北京同法国外长巴罗举行会谈，并会见慕尼黑安全会议主席伊辛格。王毅表示，中方始终从战略高度和长远角度看待中法关系，愿同法方密切各层级对话，深化航空航天、贸易投资、金融等领域合作；强调相互依存不是威胁，希望欧方坚持开放合作，避免正常合作泛安全化、政治化。巴罗表示法方坚持一个中国政策，愿通过对话磋商妥处分歧。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "王毅同法国外长巴罗会谈（2026-12-10）",
-        "url": "https://www.mfa.gov.cn/web/wjdt_674879/202612/t20261210_12077154.shtml",
-        "date": "2026-12-10",
-        "source": "外交部",
+        "title": "李鸿忠会见“2026中国中东欧政党对话”外方代表",
+        "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195813.html",
+        "date": "2026-12-11",
+        "source": "人民日报",
         "category": "高层动态",
         "priority_score": 95,
         "is_summit_level": false,
-        "summary": "您访问的页面不存在或已删除",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "王毅：愿同法国坚守多边主义 也为中欧关系发展发挥积极作用",
-        "url": "https://www.zaobao.com/news/china/story20261211-10137793",
-        "date": "2026-12-11",
-        "source": "联合早报",
-        "category": "高层动态",
-        "priority_score": 95,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "彭丽媛身穿军装出席中国文联全国代表大会",
-        "url": "https://www.zaobao.com/news/china/story20261210-10134206",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "元首动态",
-        "priority_score": 92,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "中央经济工作会议在北京举行",
-        "url": "https://tv.cctv.com/2026/12/10/VIDEkGA20IPCRLZ3UyLncvIB261210.shtml",
-        "date": "2026-12-10",
-        "source": "中国政府网·要闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "中央经济工作会议在北京举行。 中央经济工作会议在北京举行 习近平发表重要讲话 李强作总结讲话 赵乐际王沪宁蔡奇丁薛祥李希出席会议 央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "中央经济工作会议定调明年经济工作",
-        "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088363.htm",
-        "date": "2026-12-11",
-        "source": "中国政府网·要闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "主办单位：国务院办公厅 运行维护单位：中国政府网运行中心 网站标识码bm01000001 京ICP备05070218号 京公网安备11010202000001号 主办单位：国务院办公厅 运行维护单位：中国政府网运行中心 网站标识码bm01000001 京ICP备05070218号 京公网安备11010202000001…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "中央经济工作会议：做好2027年经济工作，要把握好这些重大问题",
-        "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088348.htm",
-        "date": "2026-12-10",
-        "source": "中国政府网·要闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "中央经济工作会议12月9日至10日在北京举行。 主办单位：国务院办公厅 运行维护单位：中国政府网运行中心 网站标识码bm01000001 京ICP备05070218号 京公网安备11010202000001号 主办单位：国务院办公厅 运行维护单位：中国政府网运行中心 网站标识码bm01000001 京ICP备05070…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "中央经济工作会议：明年把扩大内需和就业优先摆在突出位置",
-        "url": "https://www.zaobao.com/news/china/story20261210-10135791",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "五中全会精神在基层丨党建扎根楼门 办好民生实事",
-        "url": "https://news.cctv.com/2026/12/10/ARTIehbiOfKYzw0AIL4okELV261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "皑皑白雪中，党员和志愿者们清出的一条条小路，正是党建扎根楼门、快速响应群众诉求的生动缩影。一件件群众期盼被收集汇总，纳入党建引领美丽社区建设重点任务清单，并逐一谋划破解。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "从中央经济工作会议看2027年经济工作如何发力",
-        "url": "https://news.cctv.com/2026/12/11/ARTI125gRiRFiQ3PZziw3kfR261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "“我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，安全屏障持续筑牢，社会大局保持稳定，实现‘十五五’良好开局。”会议这样总结今年经济工…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神",
-        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088373.htm",
-        "date": "2026-12-11",
-        "source": "中国政府网·要闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "新华社北京12月10日电 题：坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 新华社记者赵晓辉、申铖、刘慧 中央经济工作会议12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话。会议期间，部分与会同志接受新华社记者采访，畅谈对会议精神的学习认识和下一步工作打算。 大…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "增强新时代廉洁文化建设针对性有效性（学习贯彻党的二十届五中全会精神）",
-        "url": "https://news.cctv.com/2026/12/11/ARTIWnbIJBhmAFEMQLDKHRS3261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "重要会议",
-        "priority_score": 88,
-        "is_summit_level": false,
-        "summary": "党的二十届五中全会通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》，对加强新时代廉洁文化建设作出部署，要求创新廉洁宣传教育机制，增强针对性有效性，夯实崇廉拒腐思想根基。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "宇树科技王兴兴当选浙江省科协副主席",
-        "url": "https://www.zaobao.com/news/china/story20261210-10134854",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "人事任免",
-        "priority_score": 86,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "科技部新质生产力促进中心副主任刘志春接受纪律审查和监察调查",
-        "url": "https://news.cctv.com/2026/12/11/ARTI76nkjGm7WHqR0oIOrgS2261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "人事任免",
-        "priority_score": 86,
-        "is_summit_level": false,
-        "summary": "科技部新质生产力促进中心副主任刘志春涉嫌严重违纪违法，目前正接受中央纪委国家监委驻科技部纪检监察组纪律审查和福建省宁德市监察委员会监察调查。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "11月我国汽车产销量均实现环比增长 新能源汽车出口表现亮眼",
-        "url": "https://news.cctv.com/2026/12/10/ARTIHe8AtpnnlboSNJ88IJ9Q261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "部委动态",
-        "priority_score": 85,
-        "is_summit_level": false,
-        "summary": "12月10日，中国汽车工业协会对外发布数据显示，今年1—11月，我国汽车出口1030.3万辆，同比增长62.4%。此外，11月，我国汽车产销量环比均实现增长，其中新能源汽车销量占比持续提升。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "2026年12月10日外交部发言人毛宁主持例行记者会（2026-12-10）",
-        "url": "https://www.mfa.gov.cn/web/wjdt_674879/202612/t20261210_12076983.shtml",
-        "date": "2026-12-10",
-        "source": "外交部",
-        "category": "部委动态",
-        "priority_score": 85,
-        "is_summit_level": false,
-        "summary": "您访问的页面不存在或已删除",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "“入世”25年，中国经济总量增长11倍多，服务贸易增长13倍多",
-        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088379.htm",
-        "date": "2026-12-11",
-        "source": "中国政府网·要闻",
-        "category": "经贸动向",
-        "priority_score": 85,
-        "is_summit_level": false,
-        "summary": "“入世”25年，中国经济总量增长11倍多，服务贸易增长13倍多自身发展的同时，与世界共享机遇 2001年12月11日，中国正式成为世界贸易组织第143个成员。25年来，中国全面履行加入世贸组织承诺，在实现自身发展的同时与世界各国共享机遇、共促发展。 中国加入世贸组织以来“成绩单”怎样？如何进一步扩大高水平对外开放，维护…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "中国“入世”25周年 商务部回应贸易顺差与补贴质疑",
-        "url": "https://www.zaobao.com/news/china/story20261210-10135976",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "部委动态",
-        "priority_score": 85,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "商务部就欧盟发布“多元化欧盟”一揽子方案答记者问",
-        "url": "https://news.cctv.com/2026/12/10/ARTIvYfOA1MX5yv2j2JzZUNl261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "部委动态",
-        "priority_score": 85,
-        "is_summit_level": false,
-        "summary": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问。",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "中共中央政治局委员、全国人大常委会副委员长李鸿忠12月10日在京会见出席“2026中国中东欧政党对话”的外方代表。李鸿忠表示，中方愿同中东欧国家落实好双方领导人共识，深化政党、立法机构等交往，推动中国—中东欧国家合作和中欧关系健康稳定发展，并介绍了中共二十届五中全会主要情况。外方表示愿加强对话交流，促进各领域合作。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
         "title": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问",
@@ -1259,296 +995,153 @@
         "date": "2026-12-10",
         "source": "商务部",
         "category": "部委动态",
-        "priority_score": 85,
+        "priority_score": 88,
         "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "针对欧盟委员会发布“多元化欧盟”一揽子方案，商务部新闻发言人表示，欧方以增强经济安全、实现供应多元化为由提出多项经贸限制工具，将干扰正常贸易投资秩序、破坏公平竞争并影响产业链供应链稳定。中方强调相互依赖不是风险，脱钩断链只会损人不利己，希望欧方坚持自由贸易、保持市场开放，并将密切关注相关工具推进情况及对中方影响，坚决维护自身正当权益。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+        "title": "商务部就美国会将涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
         "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_e4767e6410fc44da95233ef8c9a28790.html",
         "date": "2026-12-10",
         "source": "商务部",
         "category": "部委动态",
-        "priority_score": 85,
+        "priority_score": 88,
         "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "商务部新闻发言人表示，美国国会《2027财年国防授权法案》审议文本纳入多项涉华消极法案，计划进一步加严芯片和算力对华出口管制、胁迫第三方配合美对华设限，并威胁施加制裁和限制。中方对此强烈不满、坚决反对，敦促美方遵守国际经贸规则，尊重市场规律和商业安排，及时停止错误做法；如美方一意孤行，中方必将坚决采取措施予以反制。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "外交部亚洲司司长沈敏娟同老挝外交部东盟司司长森达婉举行会谈（2026-12-10）",
-        "url": "https://www.mfa.gov.cn/web/wjdt_674879/202612/t20261210_12077202.shtml",
+        "title": "科技部新质生产力促进中心副主任刘志春接受纪律审查和监察调查",
+        "url": "https://news.cctv.com/2026/12/11/ARTI76nkjGm7WHqR0oIOrgS2261211.shtml",
+        "date": "2026-12-11",
+        "source": "央视新闻",
+        "category": "人事任免",
+        "priority_score": 87,
+        "is_summit_level": false,
+        "summary": "据中央纪委国家监委网站消息，科技部新质生产力促进中心副主任刘志春涉嫌严重违纪违法，目前正接受中央纪委国家监委驻科技部纪检监察组纪律审查和福建省宁德市监察委员会监察调查。",
+        "collectedAt": "2026-12-11 10:20:00"
+      },
+      {
+        "title": "国新办介绍中国加入世贸组织25周年有关情况",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088379.htm",
+        "date": "2026-12-11",
+        "source": "中国政府网·要闻",
+        "category": "经贸动向",
+        "priority_score": 85,
+        "is_summit_level": false,
+        "summary": "国务院新闻办公室12月10日举行新闻发布会介绍中国加入世贸组织25周年有关情况。25年来，中国经济总量增长11倍多，货物贸易增长11倍多，服务贸易增长13倍多，利用外资稳居发展中国家首位；关税总水平由15.3%降至7.3%，低于入世承诺。中方表示将继续维护多边贸易体制，推动世贸组织改革，扩大高水平对外开放，与各方共享发展机遇。",
+        "collectedAt": "2026-12-11 10:20:00"
+      },
+      {
+        "title": "2026年12月10日外交部发言人毛宁主持例行记者会",
+        "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261210_12076983.shtml",
         "date": "2026-12-10",
         "source": "外交部",
         "category": "部委动态",
         "priority_score": 85,
         "is_summit_level": false,
-        "summary": "您访问的页面不存在或已删除",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "外交部回应日本提出所谓“拒止能力”：必须高度警惕，坚决遏制",
-        "url": "https://news.cctv.com/2026/12/10/ARTISlCCQJaXqsylgsRdwEXq261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "部委动态",
-        "priority_score": 85,
-        "is_summit_level": false,
-        "summary": "毛宁表示，日方提出所谓“拒止能力”，将防御范围无限扩大，以“防御”为名提升进攻能力，降低战争门槛，目的是摆脱战后体制束缚，推动军力朝着进攻性、实战性、扩张性的方向发展，对于有关动向必须高度警惕，坚决遏…",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "外交部发言人毛宁在例行记者会上表示，中国已连续制定实施五期国家人权行动计划，愿同各方推动人权事业发展；对日本拟将“拒止能力”确立为防卫力量建设核心支柱，中方强调必须高度警惕、坚决遏止；针对美国众议院通过禁止进口中国汽车的法案，毛宁指出这种保护主义措施损害美国消费者利益，破坏全球产供链稳定。她还就中国台湾地区参与APEC、美国涉华人工智能法案等答问。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
         "title": "我国汽车1至11月出口量首次突破千万辆 新能源汽车占比过半",
         "url": "https://news.cctv.com/2026/12/10/ARTIXVLpwf6fHbDXr62Kdymu261210.shtml",
         "date": "2026-12-10",
         "source": "央视新闻",
+        "category": "经贸动向",
+        "priority_score": 85,
+        "is_summit_level": false,
+        "summary": "中国汽车工业协会12月10日发布数据，今年1至11月我国汽车出口1030.3万辆，同比增长62.4%，首次突破1000万辆，其中新能源汽车出口占比过半。11月汽车产销量环比均实现增长，新能源汽车销量占比持续提升，我国汽车出海实现数量和结构双突破。",
+        "collectedAt": "2026-12-11 10:20:00"
+      },
+      {
+        "title": "崇太长江隧道贯通 未来高铁约两分钟下穿长江",
+        "url": "https://news.cctv.com/2026/12/10/ARTIKgEkdeYIgc1HasKzeZI0261210.shtml",
+        "date": "2026-12-10",
+        "source": "央视新闻",
+        "category": "经贸动向",
+        "priority_score": 85,
+        "is_summit_level": false,
+        "summary": "12月10日，沪渝蓉高铁沪宁段关键控制性工程——崇太长江隧道在江苏太仓贯通。隧道全长14.25公里，连接上海崇明与江苏太仓，设计时速350公里，由国产世界最大直径高铁盾构机“领航号”独头掘进。建成运营后，高铁将首次实现过江不减速，并结束我国第三大岛崇明岛不通铁路的历史，助力长江经济带和长三角一体化发展。",
+        "collectedAt": "2026-12-11 10:20:00"
+      },
+      {
+        "title": "前11个月全国跨省异地就医直接结算3.4亿人次",
+        "url": "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=20261210736de2b793c14a88a704174edf7f1a03",
+        "date": "2026-12-10",
+        "source": "新华社",
         "category": "部委动态",
         "priority_score": 85,
         "is_summit_level": false,
-        "summary": "记者今天（10日）从中国汽车工业协会获悉，今年1至11月，我国汽车出口量首次突破1000万辆，其中新能源汽车出口占比过半，我国汽车出海实现了数量和结构的双突破。",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "国家医保局12月10日发布数据，今年1至11月全国跨省异地就医直接结算3.4亿人次，减少群众垫付2007.58亿元；同期职工医保个人账户资金省内共济574.78亿元。医保钱包2.0版上线后，职工医保个人账户全国跨省共济全面实现，截至12月7日跨省共济超434.28万人次、共济资金30.96亿元。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "农业农村现代化蹄疾步稳（开局之年看规划落实进度条）",
-        "url": "https://news.cctv.com/2026/12/10/ARTIbTC7XZhX3z2z6AULoxU8261210.shtml",
+        "title": "中国电商物流指数连续四个月环比上升",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088359.htm",
         "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "政策发布",
-        "priority_score": 80,
-        "is_summit_level": false,
-        "summary": "开局之年，我国农业农村发展保持稳中有进、稳中向好态势。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "国家体育总局印发《奥运争光计划纲要（2026-2035年）》",
-        "url": "https://news.cctv.com/2026/12/10/ARTICZFEGZjeXqTfpvBzl61W261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "政策发布",
-        "priority_score": 80,
-        "is_summit_level": false,
-        "summary": "国家体育总局近日印发《奥运争光计划纲要（2026-2035年）》。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "2026中国经济特别报道：努力为人民群众多办实事",
-        "url": "https://news.cctv.com/2026/12/10/ARTIgAyr5hlQxoF8hFi5mSZe261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
+        "source": "中国政府网·要闻",
         "category": "经贸动向",
-        "priority_score": 72,
+        "priority_score": 85,
         "is_summit_level": false,
-        "summary": "既要“有学上”，也要“上好学”。",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "中国物流与采购联合会12月10日发布，11月份中国电商物流指数为112.3点，环比回升0.2点，8月以来连续四个月保持环比上升。供给端库存周转率、物流时效、履约率、人员和实载率指数均有回升，物流时效指数升至104.5点、创2022年以来新高；家电、手机数码、服装服饰仍是消费基本盘，人工智能相关产品成为新热点。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "2027年经济工作怎么干？透过三个关键词划重点",
-        "url": "https://news.cctv.com/2026/12/10/ARTIK5wtBtQMM9XjowCnKAY6261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "中央经济工作会议12月9日至10日在北京举行。今天我们邀请到国家发展改革委国家信息中心研究员魏琪嘉。 我们关注到这次会议的几个关键词，一个是，“稳中求进”，坚持稳中求进工作总基调。第二个，“突出位置”…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "“习特四会”登场前 特朗普称美中将延长贸易休战",
-        "url": "https://www.zaobao.com/news/china/story20261210-10137101",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "一组权威数据 彰显中国经济强劲动力",
-        "url": "https://news.cctv.com/2026/12/11/ARTInPsPgfEoU5Tufs3iDlGr261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "透过数据看活力，12月10日，一组权威数据发布，彰显中国经济的强劲动力。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "一见·开局之年，经济稳健前行的方法论",
-        "url": "https://news.cctv.com/2026/12/10/ARTIbtrDg0WJUanaBIjskTHI261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "行至岁末，“十五五”开局之年的经济答卷正徐徐落笔。中共中央政治局12月7日召开会议，会议认为，我国经济稳健前行，动能向新、结构向优态势更趋明显。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "中国“入世”25年 经济总量增长超11倍",
-        "url": "https://news.cctv.com/2026/12/10/ARTIonxD4Y43toxVOS0E1kbP261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "国务院新闻办公室12月10日举行新闻发布会，介绍中国加入世贸组织25周年有关情况。25年来，中国经济总量增长11倍多，货物贸易增长11倍多，服务贸易增长13倍多；利用外资稳居发展中国家首位。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "全球能源市场遭遇剧烈冲击，中国为何稳得住？",
-        "url": "https://news.cctv.com/2026/12/10/ARTI0Py9b2b9hlNr4fXeKHFe261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "自2月底中东地缘冲突升级、霍尔木兹海峡航运受阻以来，全球超四分之一的海运原油、约两成液化天然气流通受阻，在全球能源市场的剧烈冲击之下，中国为何能够稳得住呢？",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "加入世贸组织25年来 中国经济总量增长超11倍",
-        "url": "https://news.cctv.com/2026/12/10/ARTI1BaSH8imIw82DPOegiCI261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "今天，国新办举行新闻发布会，介绍中国加入世贸组织25周年有关情况。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？",
-        "url": "https://www.zaobao.com/news/china/story20261210-10133617",
-        "date": "2026-12-10",
-        "source": "联合早报",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "坚定信心、攻坚克难 推动经济持续向新向优向好发展",
-        "url": "https://news.cctv.com/2026/12/10/ARTIJ5YrOSjVOmLOMdXqe63a261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "中央经济工作会议系统总结了2026年经济工作，分析当前经济形势，部署2027年经济工作。与会同志们表示，习近平总书记的重要讲话为做好明年经济工作指明了方向、提供了根本遵循。要切实把思想和行动统一到党中…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "定调2027，中国经济这样干！",
-        "url": "https://news.cctv.com/2026/12/11/ARTIgIXEDcrQtWlPFvah3ehM261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "12月10日闭幕的中央经济工作会议指出，要持续筑牢农业农村发展基础。专家表示，发展的形势越复杂，越要筑牢“三农”基本盘，增强发展底气和信心。",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "年终经济观察 | 外贸逆势增长的底气从何而来？一线见闻中找到答案",
-        "url": "https://news.cctv.com/2026/12/10/ARTIxlsbt9Zu1sFVwujRa4um261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "今年以来，尽管国际形势变乱交织，各种风险挑战层出不穷，但我国外贸顶住压力，有效应对了各种外部冲击挑战。今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。外贸持续保持较快增长的动…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "年终经济观察 | 更换赛道 “投资中国”发生新变化",
-        "url": "https://news.cctv.com/2026/12/11/ARTI6NC741iFiebvoqYCaY3i261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "2026年，尽管全球经济增长不确定性增大、地缘政治局势复杂多变，导致全球投资复苏动力不足，中国吸引外资总量也有所收缩，但是，在中国持续开放创新生态的吸引下，中国仍然成为全球投资主要目的地，引资结构持续…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "我国造船业持续领跑发展势头强劲 推动经济向新向优向好",
-        "url": "https://news.cctv.com/2026/12/10/ARTIItAO8dQaKtjXOOLfJiXz261210.shtml",
-        "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "造船业，是衡量制造业规模实力与技术水平的标杆产业。今年以来，中国造船业持续领跑全球市场，造船完工量、新接订单量、手持订单量三大核心指标全球份额均过半。临近年末，各大船厂依旧保持满负荷运转，一起来看记者…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "推动经济持续向新向优向好发展（谈体会 话落实）",
-        "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195804.html",
+        "title": "731部队从日企大量采购细菌战设备档案首次公开",
+        "url": "http://world.people.com.cn/n1/2026/1211/c1002-40849295.html",
         "date": "2026-12-11",
         "source": "人民日报",
-        "category": "经贸动向",
-        "priority_score": 72,
+        "category": "部委动态",
+        "priority_score": 85,
         "is_summit_level": false,
-        "summary": "12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 会议期间，部分与会同志接受了本报记者采访。大家表示，习近平总书记在会上发表的重要讲话高屋建瓴、立意深远、催人奋进，具有很强的政治性、理论性、针对性、指导性，为做好明年经…",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "哈尔滨市档案馆与侵华日军第七三一部队罪证陈列馆12月10日联合公布15件、75页罪证档案，形成于1940年至1942年，记录731部队通过日本特殊工业株式会社订购血清干燥机、高压灭菌器、药液喷雾车、野战细菌检索车等设备的往来信函及报价、付款、运输材料，揭示日本商界与军队在细菌战设备和细菌武器研制中的“军商协同犯罪”链条。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "李成钢：与其关注贸易赤字 不如关注信任赤字",
-        "url": "https://www.zaobao.com/news/china/story20261210-10135319",
+        "title": "世界首个350兆瓦压缩空气储能项目并网发电",
+        "url": "https://www.stdaily.com/web/gdxw/2026-12/10/content_627924.html",
         "date": "2026-12-10",
-        "source": "联合早报",
+        "source": "科技日报",
         "category": "经贸动向",
-        "priority_score": 72,
+        "priority_score": 85,
         "is_summit_level": false,
-        "summary": "",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "12月10日，世界首个350兆瓦级压缩空气储能电站“能储一号”在山东泰安肥城首次并网成功，正式接入山东电网。项目总投资21亿元，建设1台350兆瓦盐穴型非补燃式机组，日储能8小时、释能4小时，系统综合效率超过70%，年发电4.64亿千瓦时，可满足20万户家庭用电，标志着我国打通350兆瓦压气储能全套技术路线。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "玉渊谭天丨流向美国的算力金属为何流回中国？",
-        "url": "https://news.cctv.com/2026/12/10/ARTIppasa3h6PEi5EOFDXX8e261210.shtml",
+        "title": "国家体育总局印发《奥运争光计划纲要（2026—2035年）》",
+        "url": "https://www.gov.cn/lianbo/202612/content_7088358.htm",
         "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
+        "source": "中国政府网",
+        "category": "政策发布",
+        "priority_score": 80,
         "is_summit_level": false,
-        "summary": "12月6日，一艘16天前从美国洛杉矶港出发的集装箱船，抵达青岛港。谭主从海关独家了解，卸下的货物中就有从美国来的“算力金属”——铜。",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "国家体育总局日前印发《奥运争光计划纲要（2026—2035年）》，围绕完善竞技体育新型举国体制、优化项目结构布局等提出35条举措。纲要提出，到2035年实现奥运会等世界大赛成绩稳定保持世界前列，优势项目、基础大项、“三大球”以及夏季、冬季项目全面均衡发展，并部署优势项目荣耀、基础大项强基、“三大球”振兴、新兴项目突破和冬季项目跃升等工程。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "稳中求进 2027年经济工作这么干！",
-        "url": "https://jingji.cctv.com/2026/12/11/ARTIjpEbUgk9gKf2n9m4MMSH261211.shtml",
-        "date": "2026-12-11",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
-        "is_summit_level": false,
-        "summary": "中央经济工作会议12月9日至10日在北京举行，分析当前经济形势，部署2027年经济工作。会议强调，要坚持稳中求进工作总基调，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适…",
-        "collectedAt": "2026-12-11 10:03:00"
-      },
-      {
-        "title": "连跨两个万亿级台阶 苏州外贸首破4万亿元",
-        "url": "https://news.cctv.com/2026/12/10/ARTIBpVMcxAVsCkwzvgfmwUX261210.shtml",
+        "title": "自然资源部印发《关于进一步推进海域分层立体利用的通知》",
+        "url": "https://gi.mnr.gov.cn/202612/t20261210_2944567.html",
         "date": "2026-12-10",
-        "source": "央视新闻",
-        "category": "经贸动向",
-        "priority_score": 72,
+        "source": "自然资源部",
+        "category": "政策发布",
+        "priority_score": 80,
         "is_summit_level": false,
-        "summary": "这是苏州外贸进出口额单年首次突破4万亿元大关，实现了一年内连跨3万亿元、4万亿元两个万亿级台阶。",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "自然资源部发布《关于进一步推进海域分层立体利用的通知》，明确除填海造地用海外，新设立和续期的跨海桥梁、海上风电、海上光伏、温（冷）排水、养殖、海底电缆管道、海底隧道等7类用海活动原则上分层立体设权。通知从分类设权、规划引领、用海论证、审批、海域使用金征收、不动产登记和监管等方面提出要求，推进“一海多用”和海域三维地籍管理。",
+        "collectedAt": "2026-12-11 10:20:00"
       },
       {
-        "title": "韧性、增强、突破……多个关键词盘点我国前十个月制造业“账本”",
-        "url": "https://news.cctv.com/2026/12/10/ARTIFZpkLCtFJH6baHEtEdPu261210.shtml",
+        "title": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
+        "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=4453478260829858549&channelId=1119",
         "date": "2026-12-10",
         "source": "央视新闻",
         "category": "经贸动向",
         "priority_score": 72,
         "is_summit_level": false,
-        "summary": "制造业，是实体经济的基础，是国民经济平稳运行的“压舱石”。今年以来，我国制造业韧性持续显现，新动能对经济增长的贡献稳步增强。让我们翻开今年的制造业“大账本”，看看制造领域的新突破。",
-        "collectedAt": "2026-12-11 10:03:00"
+        "summary": "财政部会同农业农村部近日下达中央财政农业生产防灾救灾资金5.23亿元，重点支持内蒙古、西藏、青海等8个牧区省（自治区）开展越冬饲草料储备等工作，对购买、调运饲草料给予适当补助，帮助牧区增强防灾减灾能力，保障畜牧业生产平稳越冬。",
+        "collectedAt": "2026-12-11 10:20:00"
       }
     ]
   },
@@ -1560,11 +1153,11 @@
     "2026-12-05"
   ],
   "today": "2026-12-11",
-  "todayCount": 54,
+  "todayCount": 17,
   "stats": {
-    "totalArticles": 139,
+    "totalArticles": 102,
     "dateCount": 5,
     "latestDate": "2026-12-11",
-    "summitCount": 11
+    "summitCount": 7
   }
 }
