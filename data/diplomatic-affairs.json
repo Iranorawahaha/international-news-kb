@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-11T09:40:00+08:00",
-    "window_start": "2026-12-08",
-    "window_end": "2026-12-11",
-    "collection_method": "auto + agent (verified 2026-12-11)",
-    "candidate_count": 12
+    "generated": "2026-12-13T00:11:17.564263+08:00",
+    "window_start": "2026-12-10",
+    "window_end": "2026-12-13",
+    "collection_method": "auto + agent",
+    "candidate_count": 5
   },
   "modules": {
     "personnel": {
@@ -4975,6 +4975,46 @@
             "https://www.cna.com.tw/news/aopl/202612100024.aspx",
             "https://news.cnyes.com/news/id/6687562"
           ]
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-11",
+          "description": "王毅分别同法国外长、慕安会主席会谈会见",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088364.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "3ea12467bdfc"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-11",
+          "description": "王毅会见英国首相国家安全事务顾问鲍威尔（2026-12-11）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261211_12078169.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "c1567a6f3066"
         }
       ]
     }
@@ -4990,7 +5030,7 @@
     "外交代表人事变化": "19项",
     "驻沪穗总领事人事": "17项",
     "高级官员访华": "80项",
-    "中美互动": "27项"
+    "中美互动": "29项"
   },
   "supplementary_notes": [
     "【本轮新增与回填·12-09】新增3条——evt-visit-074 法国欧洲和外交部长巴罗12月10日至11日访华（📅预告，由裸候选 dd7624bb1f5f 立项，应王毅邀请，部长级达标）；evt-visit-075 智利参议长努涅斯12月8日会谈（✅已发生，赵乐际主持，立法机构首脑级、依人大渠道收录并显式标注职级）；evt-visit-076 中俄第二十一轮战略安全磋商与中俄蒙安全事务高级代表会晤（✅已发生，王毅-绍伊古、王毅会见蒙古国安会秘书宾巴扎尔格勒，由错分至中美桶的裸候选 35cf383259eb 纠正归并为访华模块）。回填3条——evt-visit-072 图斯克（🟢→✅，12月8日习近平会见、李强会谈签投资与产供链合作文件、赵乐际会见，访问期12月7日至9日收官）；evt-visit-073 瓦德富尔（🟢→✅，第九轮中德外交与安全战略对话成果、德方一个中国与不脱钩表态、12月8日毛宁评价）；evt-uscn-002 主线追加第12-09回填段（32至36）。基础采集8条候选（人事1、访华5、中美1，另有1条视频重复），6条判不合格删除、1条立项、1条并入076、2条跨窗口新增（智利参议长、中俄安全磋商）。",
