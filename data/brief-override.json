@@ -1,47 +1,91 @@
 {
- "date": "2026-12-10",
- "skip_diplo": true,
- "intl_include": [
-  "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
-  "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years",
-  "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
-  "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3"
- ],
- "intl_exclude_urls": [
-  "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c"
- ],
- "intl_custom": [
-  {
-   "title": "综合：英伟达芯片转运案多线发酵，10-Q 自曝传票、Megaspeed 否认、公司审查安全许可",
-   "title_en": "Nvidia discloses subpoena in delayed filing as Megaspeed denies, firm reviews security clearances",
-   "category": "中美博弈",
-   "source": "综合",
-   "priority_score": 1000,
-   "summary": "英伟达芯片转运调查在 12 月 9 日出现三条新进展。公司在赶在延期截止前补交的 10-Q 季报中首次自曝，已就新加坡云服务商 Megaspeed 相关芯片转运收到美国司法部传票，并警告因审查一名未披露客户经台湾的芯片交付是否违反出口管制，可能面临「重大」罚款并需重述此前财报；财报同时披露复职的黄仁勋同意年薪降至 1 美元、至 2028 财年放弃现金奖金。Megaspeed 同日发表声明正面否认，称从未授权中国商人邵树伟代表公司行事、从未指示任何人走私芯片，与司法部此前指控形成交锋。彭博社则报道，英伟达正就公司及员工持有的政府安全许可是否符合规程展开内部审查，国会追问持续升温，事件已从个人丑闻扩展至企业治理与国家安全层面。（金融时报/华盛顿邮报/彭博社）",
-   "urls": [
-    "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c",
-    "https://www.washingtonpost.com/technology/2026/12/09/megaspeed-denies-it-directed-man-smuggle-nvidia-chips-china/",
-    "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-reviews-security-clearance-compliance-after-huang-scandal"
-   ],
-   "items": [
+  "date": "2026-12-13",
+  "skip_diplo": true,
+  "coverage_note": "本期为周末合刊，覆盖 12 月 12 日（周六）至 13 日（周日）资讯",
+  "intl_exclude_urls": [
+    "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+    "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+    "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+    "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+    "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20",
+    "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+    "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
+    "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
+  ],
+  "intl_include": [
+    "https://www.scmp.com/news/china/diplomacy/article/3377832/china-and-britain-hold-diplomatic-and-military-talks-ties-thaw-ahead-g20",
+    "https://www.scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit",
+    "https://www.scmp.com/news/china/military/article/3377745/zhuhai-air-show-casic-offers-full-coastal-defence-package-space-missiles",
+    "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
+    "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+    "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand"
+  ],
+  "intl_custom": [
     {
-     "media": "金融时报",
-     "title": "英伟达延迟财报自曝遭传票调查，并预警可能面临巨额罚款和财报重述"
+      "title": "综合：习特会前瞻五侧面——习近平赴迈阿密G20阐述经济立场，关税、民意与多边博弈交织",
+      "title_en": "Five sides of the Xi-Trump summit preview: Xi to outline economic stance at Miami G20 as tariffs, public opinion and multilateral jostling converge",
+      "category": "中美博弈",
+      "source": "综合",
+      "priority_score": 1000,
+      "summary": "下周迈阿密G20峰会与今年第四次习特会临近，中美关系呈现多重侧面交织。行程安排上，中国外交部宣布习近平将于12月13日至16日赴美出席峰会并与特朗普会晤，特朗普称预计两国将延长明年1月到期的贸易休战、中方将增购大豆等产品，习近平将在会上阐述中国经济增长立场。经贸领域，美国贸易代表格里尔在《金融时报》撰文指责中国是「全球结构性产能过剩最大贡献者」，为会晤增添博弈色彩。关系展望上，美中关系全国委员会旗下布什基金会总裁费尔斯坦警告，两国国内政治变化正威胁打破一年多来的相对稳定，进入「未知水域」。民意层面，最新民调显示美国选民倾向以较不对抗方式对华接触，不愿因台湾问题开战。多边环境方面，分析人士认为在G20联合盟友对抗北京的尝试可能损害双边谈判，中美或优先维持稳定，欧盟或成变数。（南华早报）",
+      "urls": [
+        "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+        "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+        "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+        "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+        "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20"
+      ],
+      "items": [
+        {
+          "media": "南华早报 · 行程立场",
+          "title": "习近平确认赴迈阿密G20，将与特朗普举行今年第四次会晤并阐述经济立场"
+        },
+        {
+          "media": "南华早报 · 关税博弈",
+          "title": "美贸易代表格里尔指责中国「扭曲全球贸易」，称产能过剩最大推手"
+        },
+        {
+          "media": "南华早报 · 关系展望",
+          "title": "美改善关系基金会警告政治动态或冲击一年稳定局面"
+        },
+        {
+          "media": "南华早报 · 民意走向",
+          "title": "民调：美国选民希望接触北京而非因台湾开战，对华态度转暖"
+        },
+        {
+          "media": "南华早报 · 多边环境",
+          "title": "分析：美主导「对华贸易机器」打压在G20难成行，欧盟或成变数"
+        }
+      ]
     },
     {
-     "media": "华盛顿邮报",
-     "title": "Megaspeed 否认授权中国商人转运英伟达芯片，与美司法部指控正面交锋"
-    },
-    {
-     "media": "彭博社",
-     "title": "黄仁勋丑闻后英伟达审查政府安全许可合规，国会追问持续升温"
+      "title": "综合：习特会前善意信号交织——中国打击芬太尼贸易、增购美高粱，特朗普致电加快签证",
+      "title_en": "Goodwill gestures before Xi-Trump summit: China cracks down on fentanyl trade, resumes US sorghum buys, Trump fast-tracks visas",
+      "category": "中美博弈",
+      "source": "综合",
+      "priority_score": 1000,
+      "summary": "习特会前夕，中美双方密集释放缓和与善意信号。执法合作方面，据新华社援引公安部消息，中国在四起涉敏感化学品非法贸易案件中逮捕26名嫌疑人，其中一起涉及宣传销售芬太尼前体的公司，回应美方长期要求。经贸善意方面，中国本周订购美国高粱船货，打破数月采购停滞，呼应特朗普所称中方将增购大豆等农产品的表态，农产品采购是贸易休战协议核心内容。礼宾安排方面，特朗普表示已就纽约中国厨师梁杰才遇害一事与习近平通电话，并加快为其亲属赴美参加葬礼办理旅行许可，此举同样安排在两国领导人迈阿密会晤前夕。（彭博社／南华早报）",
+      "urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+        "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
+        "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
+      ],
+      "items": [
+        {
+          "media": "彭博社 · 执法合作",
+          "title": "习近平访美前中国披露芬太尼相关打击行动，公安部逮捕26人"
+        },
+        {
+          "media": "彭博社 · 经贸善意",
+          "title": "习特会前中国恢复采购美国高粱，打破数月停滞"
+        },
+        {
+          "media": "南华早报 · 礼宾善意",
+          "title": "特朗普致电习近平，加快为遇害中国厨师家属办理签证"
+        }
+      ]
     }
-   ]
-  }
- ],
- "dom_exclude_urls": [
-  "https://www.gov.cn/yaowen/liebiao/202612/content_7088267.htm",
-  "https://news.cctv.com/2026/12/09/ARTIEcplFv6UVGyekJU9O7oF261209.shtml",
-  "http://www.china-railway.com.cn/xwzx/ywsl/202612/t20261210_161922.html"
- ]
+  ],
+  "dom_exclude_urls": []
 }
