@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-13T10:09:14.037047+08:00",
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "generated": "2026-12-14T14:47:05.706047+08:00",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "collection_method": "auto + agent",
-    "candidate_count": 5
+    "candidate_count": 4
   },
   "modules": {
     "personnel": {
@@ -3991,6 +3991,40 @@
             "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261208_12075413.shtml",
             "https://politics.people.com.cn/n1/2026/1208/c1001-40847872.html"
           ]
+        },
+        {
+          "country": "德国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-14",
+          "description": "习近平会见德国总理默茨",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088688.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "751ee56b0da6"
+        },
+        {
+          "country": "欧盟",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-14",
+          "description": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088681.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "68b607625f2a"
         }
       ]
     },
@@ -5087,7 +5121,7 @@
   "data_summary": {
     "外交代表人事变化": "19项",
     "驻沪穗总领事人事": "17项",
-    "高级官员访华": "81项",
+    "高级官员访华": "83项",
     "中美互动": "28项"
   },
   "supplementary_notes": [
