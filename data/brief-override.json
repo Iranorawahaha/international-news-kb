@@ -1,91 +1,104 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "skip_diplo": true,
-  "coverage_note": "本期为周末合刊，覆盖 12 月 12 日（周六）至 13 日（周日）资讯",
-  "intl_exclude_urls": [
-    "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
-    "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-    "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
-    "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
-    "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20",
-    "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
-    "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
-    "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
+  "coverage_note": "本期为 12 月 14 日单日刊；今日看板刷新任务失败，已补采国际 RSS（331 条）与国内权威信源，重建 12-14 归档组。",
+  "intl_exclude_urls": [],
+  "intl_include": [],
+  "intl_custom": [],
+  "dom_exclude_urls": [
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088688.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088681.htm",
+    "https://news.cctv.com/2026/12/14/ARTIGXFGpmtXbcDo9kxOcsvx261214.shtml",
+    "https://www.zaobao.com/news/china/story20261213-10148670",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088687.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088640.htm",
+    "https://news.cctv.com/2026/12/14/ARTITxXx4aLsRsYheWEKbYAK261214.shtml",
+    "https://tv.cctv.com/2026/12/13/VIDEhcVWGjMKXT0r38ZVnQkF261213.shtml",
+    "https://www.zaobao.com/news/china/story20261214-10149910",
+    "https://www.zaobao.com/news/china/story20261214-10150042",
+    "https://news.cctv.com/2026/12/14/ARTI2XevwUndrvvet9AsSoXb261214.shtml",
+    "https://www.zaobao.com/news/china/story20261214-10150261",
+    "https://news.cctv.com/2026/12/14/ARTI5DDzPLZhcYiILVJ8PwKd261214.shtml",
+    "https://www.zaobao.com/news/china/story20261214-10150278",
+    "https://www.zaobao.com/news/china/story20261214-10150151",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088673.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088617.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088636.htm",
+    "https://news.cctv.com/2026/12/14/ARTIAt14fe3z4YM5qeqGKSpQ261214.shtml",
+    "https://news.cctv.com/2026/12/13/ARTItmyrbQKKFLOuXKzqXRm4261213.shtml",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088612.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088659.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088676.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088700.htm",
+    "https://news.cctv.com/2026/12/14/ARTIG0J7031iuL6nyqfpyj3F261214.shtml",
+    "https://news.cctv.com/2026/12/14/ARTIHDjLepjTFfaLFukYOzmh261214.shtml",
+    "https://news.cctv.com/2026/12/14/ARTIGqex8jEQs3RYsa0Jam3I261214.shtml",
+    "https://www.zaobao.com/news/china/story20261214-10149496",
+    "https://news.cctv.com/2026/12/14/ARTIXxdmFj4Zt4SojAmPeEtn261214.shtml",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088633.htm",
+    "https://www.zaobao.com/news/china/story20261213-10149029",
+    "https://www.zaobao.com/news/china/story20261214-10149506"
   ],
-  "intl_include": [
-    "https://www.scmp.com/news/china/diplomacy/article/3377832/china-and-britain-hold-diplomatic-and-military-talks-ties-thaw-ahead-g20",
-    "https://www.scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit",
-    "https://www.scmp.com/news/china/military/article/3377745/zhuhai-air-show-casic-offers-full-coastal-defence-package-space-missiles",
-    "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
-    "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
-    "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
-    "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand"
+  "dom_include": [
+    "https://news.cctv.com/2026/12/14/ARTIipcZKBRsZXJZMyyvtIrB261214.shtml",
+    "https://news.cctv.com/2026/12/14/ARTIiovXMXucIQkbNiGuyrfZ261214.shtml"
   ],
-  "intl_custom": [
+  "dom_custom": [
     {
-      "title": "综合：习特会前瞻五侧面——习近平赴迈阿密G20阐述经济立场，关税、民意与多边博弈交织",
-      "title_en": "Five sides of the Xi-Trump summit preview: Xi to outline economic stance at Miami G20 as tariffs, public opinion and multilateral jostling converge",
-      "category": "中美博弈",
+      "title": "综合：习近平出席G20展开元首外交——抵迈阿密、会默茨、晤冯德莱恩与科斯塔",
+      "title_en": "Xi's G20 head-of-state diplomacy: arrives in Miami, meets Merz, von der Leyen and Costa",
+      "category": "元首动态",
       "source": "综合",
-      "priority_score": 1000,
-      "summary": "下周迈阿密G20峰会与今年第四次习特会临近，中美关系呈现多重侧面交织。行程安排上，中国外交部宣布习近平将于12月13日至16日赴美出席峰会并与特朗普会晤，特朗普称预计两国将延长明年1月到期的贸易休战、中方将增购大豆等产品，习近平将在会上阐述中国经济增长立场。经贸领域，美国贸易代表格里尔在《金融时报》撰文指责中国是「全球结构性产能过剩最大贡献者」，为会晤增添博弈色彩。关系展望上，美中关系全国委员会旗下布什基金会总裁费尔斯坦警告，两国国内政治变化正威胁打破一年多来的相对稳定，进入「未知水域」。民意层面，最新民调显示美国选民倾向以较不对抗方式对华接触，不愿因台湾问题开战。多边环境方面，分析人士认为在G20联合盟友对抗北京的尝试可能损害双边谈判，中美或优先维持稳定，欧盟或成变数。（南华早报）",
+      "summary": "当地时间12月13日，国家主席习近平应美国总统特朗普邀请乘专机抵达迈阿密，出席二十国集团领导人第二十一次峰会，礼兵分列红毯两侧、美国政府高级官员热情迎接，此次出访正值中美关系关键阶段，习近平将于周一与特朗普举行年内第四次会晤。抵达当晚，习近平先后会见德国总理默茨与欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩。会见默茨时，习近平指出明年中德将迎来建交55周年，双方要稳定合作预期、拉长成果清单，中德作为世界第二、第三大经济体肩负以合作促发展重任；默茨表示德方坚定奉行一个中国政策。会见欧方领导人时，习近平就发展中欧关系提出三点主张，强调中国不是欧洲问题的制造者、而是帮助欧洲解决问题的同路人，欧盟「去风险」不应减合作、多元化不应「去中国化」，并罕见承认中欧贸易不平衡是发展中的问题、应通过对话实现向上平衡。欧方表示愿共同维护多边主义，携手应对气候变化、人工智能安全治理等全球挑战。（新华社／中国政府网）",
       "urls": [
-        "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
-        "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-        "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
-        "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
-        "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20"
+        "https://www.gov.cn/yaowen/liebiao/202612/content_7088640.htm",
+        "https://www.gov.cn/yaowen/liebiao/202612/content_7088688.htm",
+        "https://www.gov.cn/yaowen/liebiao/202612/content_7088681.htm"
       ],
       "items": [
         {
-          "media": "南华早报 · 行程立场",
-          "title": "习近平确认赴迈阿密G20，将与特朗普举行今年第四次会晤并阐述经济立场"
+          "media": "中国政府网 · 抵达",
+          "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会"
         },
         {
-          "media": "南华早报 · 关税博弈",
-          "title": "美贸易代表格里尔指责中国「扭曲全球贸易」，称产能过剩最大推手"
+          "media": "中国政府网 · 中德",
+          "title": "习近平会见德国总理默茨：稳定合作预期，拉长成果清单"
         },
         {
-          "media": "南华早报 · 关系展望",
-          "title": "美改善关系基金会警告政治动态或冲击一年稳定局面"
-        },
-        {
-          "media": "南华早报 · 民意走向",
-          "title": "民调：美国选民希望接触北京而非因台湾开战，对华态度转暖"
-        },
-        {
-          "media": "南华早报 · 多边环境",
-          "title": "分析：美主导「对华贸易机器」打压在G20难成行，欧盟或成变数"
+          "media": "中国政府网 · 中欧",
+          "title": "习近平会见科斯塔、冯德莱恩：多元化不应「去中国化」"
         }
       ]
     },
     {
-      "title": "综合：习特会前善意信号交织——中国打击芬太尼贸易、增购美高粱，特朗普致电加快签证",
-      "title_en": "Goodwill gestures before Xi-Trump summit: China cracks down on fentanyl trade, resumes US sorghum buys, Trump fast-tracks visas",
-      "category": "中美博弈",
+      "title": "综合：甘肃会宁5.8级地震救援全面展开——习近平作指示、响应升至二级、发改委拨1亿元",
+      "title_en": "Gansu 5.8-magnitude quake rescue: Xi issues directive, response raised to Level II, NDRC allocates 100 million yuan",
+      "category": "部委动态",
       "source": "综合",
-      "priority_score": 1000,
-      "summary": "习特会前夕，中美双方密集释放缓和与善意信号。执法合作方面，据新华社援引公安部消息，中国在四起涉敏感化学品非法贸易案件中逮捕26名嫌疑人，其中一起涉及宣传销售芬太尼前体的公司，回应美方长期要求。经贸善意方面，中国本周订购美国高粱船货，打破数月采购停滞，呼应特朗普所称中方将增购大豆等农产品的表态，农产品采购是贸易休战协议核心内容。礼宾安排方面，特朗普表示已就纽约中国厨师梁杰才遇害一事与习近平通电话，并加快为其亲属赴美参加葬礼办理旅行许可，此举同样安排在两国领导人迈阿密会晤前夕。（彭博社／南华早报）",
+      "summary": "12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震源深度10公里，造成重大人员伤亡和财产损失，甘肃白银、兰州、定西等地有较强震感。正在美国出席G20峰会的习近平立即作出重要指示，要求全力做好人员搜救、伤员救治，最大限度减少人员伤亡，密切监测震情和天气变化、防范次生灾害，抓紧调拨抢险救援物资、妥善安置受灾群众、确保温暖过冬；李强作出批示要求全面排查受灾情况、加强监测预警和科学施救。根据指示，国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应由三级提升至二级，并启动国家自然灾害救助二级应急响应，副总理刘国中率有关部门赶赴现场指导。国家发展改革委安排1亿元支持灾后应急恢复。多方救援力量已奔赴灾区，各项工作紧张有序进行。（新华社／央视新闻）",
       "urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
-        "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
-        "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
+        "https://www.gov.cn/yaowen/liebiao/202612/content_7088687.htm",
+        "https://news.cctv.com/2026/12/14/ARTIHDjLepjTFfaLFukYOzmh261214.shtml",
+        "https://news.cctv.com/2026/12/14/ARTIGqex8jEQs3RYsa0Jam3I261214.shtml"
       ],
       "items": [
         {
-          "media": "彭博社 · 执法合作",
-          "title": "习近平访美前中国披露芬太尼相关打击行动，公安部逮捕26人"
+          "media": "中国政府网 · 指示",
+          "title": "习近平对甘肃会宁5.8级地震作出重要指示：最大限度减少人员伤亡"
         },
         {
-          "media": "彭博社 · 经贸善意",
-          "title": "习特会前中国恢复采购美国高粱，打破数月停滞"
+          "media": "央视新闻 · 响应",
+          "title": "国家地震灾害应急响应由三级提升至二级"
         },
         {
-          "media": "南华早报 · 礼宾善意",
-          "title": "特朗普致电习近平，加快为遇害中国厨师家属办理签证"
+          "media": "央视新闻 · 资金",
+          "title": "国家发展改革委安排1亿元支持灾后应急恢复"
         }
       ]
     }
   ],
-  "dom_exclude_urls": []
+  "dom_order": [
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088640.htm",
+    "https://www.gov.cn/yaowen/liebiao/202612/content_7088687.htm"
+  ]
 }
