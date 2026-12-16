@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-15T09:57:23.254265+08:00",
-    "window_start": "2026-12-12",
-    "window_end": "2026-12-15",
+    "generated": "2026-12-16T10:17:19.399668+08:00",
+    "window_start": "2026-12-13",
+    "window_end": "2026-12-16",
     "collection_method": "auto + agent",
-    "candidate_count": 6
+    "candidate_count": 9
   },
   "modules": {
     "personnel": {
@@ -4103,6 +4103,57 @@
             "https://www.gov.cn/yaowen/liebiao/202612/content_7088902.htm",
             "https://www.cnr.cn/newscenter/native/gd/sz/20261214/t20261214_527903326.shtml"
           ]
+        },
+        {
+          "country": "巴西",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-16",
+          "description": "习近平会见巴西总统卢拉",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089061.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "a1730c20aab7"
+        },
+        {
+          "country": "法国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-15",
+          "description": "【视频】习近平会见法国总统",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://tv.cctv.com/2026/12/15/VIDELz6jJXhsLIemIoWqxAPQ261215.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "35bf908fcc5d"
+        },
+        {
+          "country": "英国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-15",
+          "description": "【视频】习近平会见英国首相",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://tv.cctv.com/2026/12/15/VIDEyHITGXNB5R4BeGxvlOYY261215.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "ba212e0e9879"
         }
       ]
     },
@@ -5280,7 +5331,7 @@
   "data_summary": {
     "外交代表人事变化": "19项",
     "驻沪穗总领事人事": "17项",
-    "高级官员访华": "85项",
+    "高级官员访华": "88项",
     "中美互动": "29项"
   },
   "supplementary_notes": [
