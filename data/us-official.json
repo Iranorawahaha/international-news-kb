@@ -7977,7 +7977,47 @@
       "is_summit_level": false,
       "is_official": true,
       "collectedAt": "2026-12-21 09:30:00"
+    },
+    {
+      "title": "特朗普签署公告调整无烟煤进口：援引232条款自2027年起征100%关税、盟友封顶15%",
+      "title_en": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+      "title_zh": "特朗普签署公告调整无烟煤进口：援引232条款自2027年起征100%关税、盟友封顶15%",
+      "summary": "特朗普12月21日签署总统公告，依据1962年《贸易扩展法》第232条，以无烟煤进口威胁国家安全为由，自2027年1月11日起对无烟煤进口普遍征收100%从价关税；日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国合计税率封顶15%，英国为10%。公告要求商务部长与贸易代表在180天内与贸易伙伴谈判，否则总统可采取进一步措施。无烟煤主要用于电弧炉炼钢。",
+      "summary_en": "Presidential Actions ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES Proclamations December 21, 2026 BY THE PRESIDENT OF THE UNITED STATES OF AMERICA",
+      "summary_zh": "特朗普12月21日签署总统公告，依据1962年《贸易扩展法》第232条，以无烟煤进口威胁国家安全为由，自2027年1月11日起对无烟煤进口普遍征收100%从价关税；日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国合计税率封顶15%，英国为10%。公告要求商务部长与贸易代表在180天内与贸易伙伴谈判，否则总统可采取进一步措施。无烟煤主要用于电弧炉炼钢。",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "date": "2026-12-21",
+      "source": "白宫",
+      "category": "美国",
+      "column": "美国",
+      "priority_score": 75,
+      "is_summit_level": false,
+      "importance": "中",
+      "keywords": [],
+      "is_official": true,
+      "collectedAt": "2026-12-22 09:30:00",
+      "collection_method": "us_official"
+    },
+    {
+      "title": "美国务院以\"中共胁迫与腐败\"为由，对伯利兹、牙买加、巴拿马、特立尼达和多巴哥相关人员实施签证限制",
+      "title_en": "Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere",
+      "title_zh": "美国务院以\"中共胁迫与腐败\"为由，对伯利兹、牙买加、巴拿马、特立尼达和多巴哥相关人员实施签证限制",
+      "summary": "美国国务卿鲁比奥12月21日宣布，依据移民法212(a)(3)(C)条款，对伯利兹、牙买加、巴拿马和特立尼达和多巴哥多名人员实施签证限制或吊销签证，指其代表中共在西半球从事宣传、渗透和腐败活动，涉及电信、能源、关键基础设施等领域。被点名者包括巴拿马海事局前局长、伯利兹亲共宣传人员、牙买加商人及特立尼达前国家安全部长等。国务院称将继续动用签证工具保护美国国家安全与西半球伙伴关系。",
+      "summary_en": "The Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party (CCP) to undermine America’s national security interests in our hemisphere. Our actions on nationals of Belize, Jamaica, Panama, and Trinidad and Tobago—steadfast partners of the United States—reaffirm our rejection of Beijing’s efforts to coerce and [&hellip;]",
+      "summary_zh": "美国国务卿鲁比奥12月21日宣布，依据移民法212(a)(3)(C)条款，对伯利兹、牙买加、巴拿马和特立尼达和多巴哥多名人员实施签证限制或吊销签证，指其代表中共在西半球从事宣传、渗透和腐败活动，涉及电信、能源、关键基础设施等领域。被点名者包括巴拿马海事局前局长、伯利兹亲共宣传人员、牙买加商人及特立尼达前国家安全部长等。国务院称将继续动用签证工具保护美国国家安全与西半球伙伴关系。",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+      "date": "2026-12-21",
+      "source": "美国国务院",
+      "category": "美国",
+      "column": "美国",
+      "priority_score": 75,
+      "is_summit_level": false,
+      "importance": "中",
+      "keywords": [],
+      "is_official": true,
+      "collectedAt": "2026-12-22 09:30:00",
+      "collection_method": "us_official"
     }
   ],
-  "updatedAt": 396
+  "updatedAt": 398
 }
