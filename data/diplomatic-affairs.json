@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-28T09:57:24.385582+08:00",
-    "window_start": "2026-12-25",
-    "window_end": "2026-12-28",
+    "generated": "2026-12-29T09:48:09.571528+08:00",
+    "window_start": "2026-12-26",
+    "window_end": "2026-12-29",
     "collection_method": "auto + agent",
-    "candidate_count": 0
+    "candidate_count": 3
   },
   "modules": {
     "personnel": {
@@ -4373,6 +4373,57 @@
             "https://www.huanqiu.com/article/4UbdMhsjqoS",
             "https://news.cri.cn/20261225/e84b9d4b-a25b-4803-a25f-88b9f5d88227.html"
           ]
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-28",
+          "description": "李强会见老挝总理沙伦赛",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089871.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "3347e7b21bb8"
+        },
+        {
+          "country": "越南",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-28",
+          "description": "李强会见越南总理黎明兴",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089870.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "f45a96801364"
+        },
+        {
+          "country": "泰国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-28",
+          "description": "李强会见泰国总理阿努廷",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089855.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "ac7a1a518f33"
         }
       ]
     },
@@ -5906,7 +5957,7 @@
   "data_summary": {
     "外交代表人事变化": "19项",
     "驻沪穗总领事人事": "19项",
-    "高级官员访华": "90项",
+    "高级官员访华": "93项",
     "中美互动": "31项"
   },
   "supplementary_notes": [
