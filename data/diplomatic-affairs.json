@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated": "2026-12-29T09:48:09.571528+08:00",
-    "window_start": "2026-12-26",
-    "window_end": "2026-12-29",
+    "generated": "2026-12-30T09:44:12.226895+08:00",
+    "window_start": "2026-12-27",
+    "window_end": "2026-12-30",
     "collection_method": "auto + agent",
-    "candidate_count": 3
+    "candidate_count": 19
   },
   "modules": {
     "personnel": {
@@ -4426,6 +4426,74 @@
               "url": "https://cpc.people.com.cn/BIG5/n1/2026/1229/c64094-40859694.html"
             }
           ]
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-29",
+          "description": "【视频】李强分别会见缅甸总统、柬埔寨首相",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://tv.cctv.com/2026/12/29/VIDExR2927xm47ffUv0SqOvW261229.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "552e3cf94aa0"
+        },
+        {
+          "country": "泰国",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-29",
+          "description": "【视频】李强分别会见泰国总理、越南总理、老挝总理",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://tv.cctv.com/2026/12/29/VIDEo2qCjjnQFMPYmruF3qvL261229.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "154226560bc2"
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-29",
+          "description": "李强会见柬埔寨首相洪玛奈",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089922.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "e6e757696d7e"
+        },
+        {
+          "country": "",
+          "person_name": "",
+          "position": "",
+          "event_date": "2026-12-29",
+          "description": "李强会见缅甸总统敏昂莱",
+          "ambassador_participation": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "中国政府网",
+              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089919.htm"
+            }
+          ],
+          "confirmed": false,
+          "id": "d341ad8edcc1"
         }
       ]
     },
@@ -5966,6 +6034,246 @@
             "https://www.chinanews.com/cj/2026/12-24/10754259.shtml",
             "https://english.www.gov.cn/news/202612/24/content_WS6b2cce2ac6d00ca5f9a0f182.html"
           ]
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：2027年将奋力书写中国特色大国外交新华章（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087930.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "a40e6c724781"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：中国的大国强国外交进入一个可以更有作为的新阶段（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087928.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "246797eba7cd"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：“中国之治”赢得世界认可（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087924.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "138cb779920a"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：中国高水平对外开放汇聚全球发展新动能（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087921.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "3f4de1fba569"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：四大全球倡议开辟引领全球治理新境界（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087919.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "9cd822d98792"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：中俄美元首会晤塑造大国关系新范式（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087917.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "4e5aa8588aaf"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：APEC深圳会议绘就亚太共同体建设新蓝图（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087915.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "50fa5bd83f08"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：2026年是中美关系史上具有历史性、标志性的年份（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087912.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "352f666872bb"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：人类命运共同体理念彰显出强大的生命力、感召力（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087909.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "84159b9c7195"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅：2026年中国外交工作各领域各方向卓有成效（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087904.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "c22a34309c51"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅谈2026年中国外交七大亮点（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087842.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "1f9661d2247d"
+        },
+        {
+          "country": "美国",
+          "cn_person": "",
+          "us_person": "",
+          "interaction_type": "",
+          "event_date": "2026-12-29",
+          "description": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言（2026-12-29）",
+          "mutual_confirmed": false,
+          "cn_emphasis": "",
+          "us_emphasis": "",
+          "outcomes": "",
+          "sources": [
+            {
+              "title": "外交部·外交动态",
+              "url": "./202612/t20261229_12087840.shtml"
+            }
+          ],
+          "confirmed": false,
+          "id": "6a6845c876c3"
         }
       ]
     }
@@ -5984,8 +6292,8 @@
   "data_summary": {
     "外交代表人事变化": "19项",
     "驻沪穗总领事人事": "19项",
-    "高级官员访华": "91项",
-    "中美互动": "31项"
+    "高级官员访华": "95项",
+    "中美互动": "43项"
   },
   "supplementary_notes": [
     "【12月29日补强·状态流转与新增轮】基础采集3条候选（政府网3+外交部0），均为12/28李强会见阿努廷、黎明兴、沙伦赛的通稿；AI核验删除3条裸候选并回填 evt-visit-085，新增1正式条目 evt-visit-087，条目总数由159增至160（人事19＋领事19＋访华91＋中美31）。核心更新：①evt-visit-085 澜湄会议🟢→✅（12/28举行、《桂林宣言》34条＋《澜湄合作2.0概念文件》＋9份成果文件、越南接任共同主席国、三场双边会见）；②新增 evt-visit-087 中柬泰三方领导人会晤（《桂林共识》，政府首脑级）；③evt-uscn-027 补外交部毛宁12/28就「拒签但放行」首次正式回应、涉台两问与自动成法程序核验；④evt-uscn-002 主线追加12/29段（含美对古巴打击背景，不单独立项）；⑤同步 highlights[:3]、data_summary。",
